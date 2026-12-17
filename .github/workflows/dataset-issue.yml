@@ -37,7 +37,6 @@ jobs:
       GH_REPO: ${{ github.repository }}
       ISSUE: ${{ github.event.issue.number }}
       BASE: ${{ github.event.repository.default_branch }}
-      OUT: ${{ runner.temp }}/dataset-issue
     steps:
       - uses: actions/checkout@v7
         with:
@@ -58,10 +57,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch --create "dataset-issue/$ISSUE"
+          OUT="$RUNNER_TEMP/dataset-issue"
           uv run scripts/python/dataset_issue.py run --out "$OUT"
 
       - name: Open or update the pull request
         run: |
+          OUT="$RUNNER_TEMP/dataset-issue"
           status=$(jq -r .status "$OUT/result.json")
           comment="$OUT/comment.md"
           branch="dataset-issue/$ISSUE"
