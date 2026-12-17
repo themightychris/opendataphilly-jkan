@@ -4,7 +4,7 @@
 # ///
 """Keep the dataset schema in step with the files it depends on.
 
-    uv run scripts/python/sync_dataset_schema.py          # rewrite both files
+    uv run scripts/python/sync_dataset_schema.py          # rewrite the files
     uv run scripts/python/sync_dataset_schema.py --check  # CI: exit 1 if stale
 
 1. Copies the allowed values for organization, category, license and
@@ -15,6 +15,8 @@
 2. Copies the whole schema into .gitsheets/datasets.toml, because gitsheets
    2.16 needs the schema inline in the sheet config (a `$ref` to a file does
    not resolve).
+3. Writes the dataset issue forms in .github/ISSUE_TEMPLATE/ (see
+   dataset_forms.py), whose dropdowns list the same allowed values.
 """
 import json
 import pathlib
@@ -22,6 +24,8 @@ import sys
 
 import tomli_w
 import yaml
+
+from dataset_forms import build_forms
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 SCHEMA = ROOT / "_data/schemas/dataset.schema.json"
@@ -63,6 +67,7 @@ outputs = {
     SCHEMA: json.dumps(schema, indent=2, ensure_ascii=False) + "\n",
     SHEET: SHEET_HEADER + "\n" + tomli_w.dumps(
         {"gitsheet": {**SHEET_CONFIG, "schema": schema}}),
+    **{ROOT / path: text for path, text in build_forms(schema).items()},
 }
 for path, text in outputs.items():
     if "--check" not in sys.argv:
