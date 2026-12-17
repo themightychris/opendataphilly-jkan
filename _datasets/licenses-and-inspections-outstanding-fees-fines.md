@@ -6,7 +6,6 @@ maintainer = "ligisteam@phila.gov"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-08-27"
 modified = "R/P1D"
-notes = "This dataset shows combined outstanding fee and fine totals for cases where an investigation has been completed and a balance is due. Records from this table can be joined to cases on jobid for more case details, including location."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-outstanding-fees-fines"
@@ -33,4 +32,4 @@ name = "L&I Outstanding Fees and Fines (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69d3d821a778ecdbc224c3c0/representationdetails/69d3d821a778ecdbc224c519/"
 +++
 
-
+This dataset shows combined outstanding fee and fine totals for cases where an investigation has been completed and a balance is due. Records from this table can be joined to cases on jobid for more case details, including location.

@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Portia Egan"
 maintainer_email = "portia.egan@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "DHCD supports the Energy Coordinating Agency’s (ECA) Neighborhood Energy Centers, through which residents can complete applications to seek bill payment assistance, learn how to conserve water, gas and electricity, and obtain energy counseling."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "neighborhood-energy-centers"
@@ -45,4 +44,4 @@ name = "Neighborhood Energy Centers (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/5cdace7d97ffd6000baedab5/representationdetails/5cdace7f97ffd6000baedab9/"
 +++
 
-
+DHCD supports the Energy Coordinating Agency’s (ECA) Neighborhood Energy Centers, through which residents can complete applications to seek bill payment assistance, learn how to conserve water, gas and electricity, and obtain energy counseling.

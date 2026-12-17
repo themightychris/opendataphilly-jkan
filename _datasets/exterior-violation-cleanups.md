@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "exterior-violation-cleanups"
@@ -45,4 +44,4 @@ name = "Exterior Violation Cleanups (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543866b20583086178c4f12/representationdetails/55438aae9b989a05172d0d49/"
 +++
 
-
+Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program.

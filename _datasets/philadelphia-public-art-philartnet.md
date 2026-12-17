@@ -5,7 +5,6 @@ created = "2014-12-08"
 license = "License Not Specified"
 maintainer_link = "https://bsky.app/profile/philartdotnet.bsky.social"
 metadata_modified = "2026-12-13"
-notes = "Philadelphia Public Art @philart.net includes photographs, descriptive information, and location information for artwork in Philadelphia. The artwork can be browsed by title, artist, year, people, landmark, architecture, size, content, tours, and exhibits. A search function is also available. An read-only, RESTful JSON API provides access to art and collections. The site is not affiliated with any non-profit, public, or governmental arts organization."
 organization = "Philart.net"
 schema = "philadelphia"
 slug = "philadelphia-public-art-philartnet"
@@ -38,4 +37,4 @@ name = "Philadelphia Public Art API"
 url = "https://www.philart.net/api.json"
 +++
 
-
+Philadelphia Public Art @philart.net includes photographs, descriptive information, and location information for artwork in Philadelphia. The artwork can be browsed by title, artist, year, people, landmark, architecture, size, content, tours, and exhibits. A search function is also available. An read-only, RESTful JSON API provides access to art and collections. The site is not affiliated with any non-profit, public, or governmental arts organization.

@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "epi@phila.gov"
 maintainer_email = "epi@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Tobacco Retailer Density Caps for each planning district included in the tobacco retailing regulations. This part of the regulation prohibits new tobacco retailer permits in capped planning districts. Capped districts refer to districts where there are 1 or more retailer(s) per 1,000 people present using daytime population estimates. For more information visit: [Tobacco Retailing](http://www.phila.gov/health/Commissioner/regulationtobaccoretailing.html).\r
-\r
-Visit the [OpenDataPhilly Discussion Group](http://www.phila.gov/data/discuss/)"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "tobacco-retailer-density-caps"
@@ -47,4 +43,6 @@ name = "Tobacco Retailer Density Caps (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6376a4753f9b210021ceca10/representationdetails/6376a4753f9b210021ceca1f/"
 +++
 
+Tobacco Retailer Density Caps for each planning district included in the tobacco retailing regulations. This part of the regulation prohibits new tobacco retailer permits in capped planning districts. Capped districts refer to districts where there are 1 or more retailer(s) per 1,000 people present using daytime population estimates. For more information visit: [Tobacco Retailing](http://www.phila.gov/health/Commissioner/regulationtobaccoretailing.html).
 
+Visit the [OpenDataPhilly Discussion Group](http://www.phila.gov/data/discuss/)

@@ -7,7 +7,6 @@ maintainer = ""
 maintainer_email = "info@pha.phila.gov"
 maintainer_phone = "215-684-4000"
 metadata_modified = "2026-12-13"
-notes = "The Philadelphia Housing Authority Housing Sites application is a map of public housing in the City of Philadelphia. The application enables users to filter results by type of development, number of bedrooms, and units with accessibility features. The information for each housing site includes the name, location, an image, and a link to a fact sheet with additional details. "
 organization = "Philadelphia Housing Authority"
 schema = "philadelphia"
 slug = "pha-housing-sites"
@@ -23,4 +22,4 @@ name = "Philadelphia Housing Authority Housing Sites"
 url = "https://www.pha.phila.gov/pha-sites/"
 +++
 
-
+The Philadelphia Housing Authority Housing Sites application is a map of public housing in the City of Philadelphia. The application enables users to filter results by type of development, number of bedrooms, and units with accessibility features. The information for each housing site includes the name, location, an image, and a link to a fact sheet with additional details. 

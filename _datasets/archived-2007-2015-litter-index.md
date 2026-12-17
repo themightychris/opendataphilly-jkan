@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The datasets below have been archived and will not receive further updates, but remain available for reference.  The up-to-date and more comprehensive [Litter Index is available here](https://www.opendataphilly.org/datasets/litter-index) and will be updated annually going forward. For those conducting analysis using Litter Index data, please be advised that the survey design between the 2007- 2015 data is vastly different from the 2017 data, so it would not make sense to compare the two. \r
-\r
-The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "archived-2007-2015-litter-index"
@@ -77,4 +73,6 @@ name = "Litter Index 2007-2014 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/56b3c3925ec09c0f2dac29ff/?view_287_per_page=25&view_287_page=1"
 +++
 
+The datasets below have been archived and will not receive further updates, but remain available for reference.  The up-to-date and more comprehensive [Litter Index is available here](https://www.opendataphilly.org/datasets/litter-index) and will be updated annually going forward. For those conducting analysis using Litter Index data, please be advised that the survey design between the 2007- 2015 data is vastly different from the 2017 data, so it would not make sense to compare the two. 
 
+The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia.

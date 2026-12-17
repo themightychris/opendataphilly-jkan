@@ -4,7 +4,6 @@ category = ["Environment", "Health / Human Services"]
 license = "City of Philadelphia License"
 maintainer = "Philadelphia Water Department"
 metadata_modified = "2026-04-03"
-notes = "An interactive map enabling property owners to look up the water service line material (lead, galvanized, non-lead, or incomplete records) information on each material, and additional resources."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-water-service-lines-app"
@@ -20,4 +19,4 @@ name = "Itneractive Map of Water Service Lines"
 url = "https://water.phila.gov/service-line/"
 +++
 
-
+An interactive map enabling property owners to look up the water service line material (lead, galvanized, non-lead, or incomplete records) information on each material, and additional resources.

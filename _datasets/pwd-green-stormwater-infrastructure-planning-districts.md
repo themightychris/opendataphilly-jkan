@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "District planning areas for Green City, Clean Waters stormwater management strategic planning."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-green-stormwater-infrastructure-planning-districts"
@@ -44,4 +43,4 @@ name = "GSI Planning Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/557f30c5dcec614c29ce8b6c/representationdetails/603500035a6419001b751794/"
 +++
 
-
+District planning areas for Green City, Clean Waters stormwater management strategic planning.

@@ -3,7 +3,8 @@
 Each dataset is one Markdown file in `_datasets/`, as before. The site,
 its URLs, `data.json` and the search index work the same way. What
 changed is the block at the top of each file: it is now TOML between
-`+++` lines instead of YAML between `---` lines.
+`+++` lines instead of YAML between `---` lines. The description (`notes`)
+is the Markdown text below that block.
 
 ```toml
 +++
@@ -11,7 +12,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Transportation"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-16"
-notes = "This becomes the description on the dataset page."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "bus-shelters"
@@ -23,12 +23,17 @@ format = "CSV"
 name = "Bus Shelters (CSV)"
 url = "https://example.org/bus-shelters.csv"
 +++
+
+This becomes the description on the dataset page. It is Markdown, so
+links, lists and **bold** work.
 ```
 
 - `slug` must match the file name (`_datasets/bus-shelters.md`). It is also
   the page address: `/datasets/bus-shelters/`.
 - Each `[[resources]]` block is one download link. Add another block for
   another link.
+- Everything after the closing `+++` is the description, `notes`. It is
+  still a required field, checked like the others.
 - Text goes in double quotes. Lists go in square brackets.
 - Dates are text in quotes, `"YYYY-MM-DD"`. `modified` may also be a
   repeat interval such as `"R/P1D"` (daily).
@@ -83,12 +88,13 @@ The `datasets` job in `.github/workflows/ci.yml` runs on every pull request:
 ## Previewing locally
 
 Nothing changes: `bundle install`, then `bundle exec jekyll serve`. The
-plugin in `_plugins/toml_front_matter.rb` lets Jekyll read the TOML block.
+plugin in `_plugins/toml_front_matter.rb` lets Jekyll read the TOML block,
+and gives it the text below the block as `notes`.
 
 ## Trade-offs
 
-This adds a second front matter format to a Jekyll site, an 84-line Ruby
-plugin (about 50 lines of code) that patches how Jekyll reads files (Jekyll has no official hook for
+This adds a second front matter format to a Jekyll site, a 119-line Ruby
+plugin (66 lines of code) that patches how Jekyll reads files (Jekyll has no official hook for
 this, so a future Jekyll release could break it), and a Node dev dependency
 for the checks. Contributors who know YAML have to learn a little TOML, and
 the GitHub web editor does not check TOML as you type. Decap CMS

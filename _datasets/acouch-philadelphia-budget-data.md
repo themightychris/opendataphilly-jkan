@@ -7,7 +7,6 @@ maintainer = "Aaron Couch"
 maintainer_link = "https://github.com/acouch"
 metadata_modified = "2026-06-04"
 modified = "2026-05-13"
-notes = "The budget data has beene extracted from PDF files of the budget in briefs from the City of Philadelphia as well as parsing scripts to convert them to machine-readable CSV files."
 organization = "Volunteer"
 schema = "philadelphia"
 slug = "acouch-philadelphia-budget-data"
@@ -252,4 +251,4 @@ name = "FY2016 Budget - Actual"
 url = "https://raw.githubusercontent.com/acouch/phila-budget-site/refs/heads/main/data/output/FY2016-actual.csv"
 +++
 
-
+The budget data has beene extracted from PDF files of the budget in briefs from the City of Philadelphia as well as parsing scripts to convert them to machine-readable CSV files.

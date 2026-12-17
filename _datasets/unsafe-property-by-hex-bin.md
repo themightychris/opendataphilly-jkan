@@ -5,13 +5,6 @@ license = "City of Philadelphia License"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-12-06"
 modified = "R/P1D"
-notes = """
-Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.\r
-
-Hex bin information:\r
-- Average area: 1126125 square feet\r
-- Average side length: 659 feet\r
-- Average diameter: 1317 feet"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "unsafe-property-by-hex-bin"
@@ -50,4 +43,9 @@ name = "L&I Unsafe Buildings (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69ebac3081ae98ade2769072/representationdetails/69ebac3281ae98ade2769fbd/"
 +++
 
+Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.
 
+Hex bin information:
+- Average area: 1126125 square feet
+- Average side length: 659 feet
+- Average diameter: 1317 feet

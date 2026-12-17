@@ -8,7 +8,6 @@ maintainer_email = "pkielty@pa.gov"
 maintainer_phone = "717-772-3305"
 metadata_modified = "2026-12-12"
 modified = "2026-07-01"
-notes = "PennDOT Transportation Improvement Projects as derived from the Multi-Modal Project Management System (MPMS)."
 organization = "PA Department of Transportation"
 schema = "philadelphia"
 slug = "pa-dot-transportation-improvement-projects"
@@ -53,4 +52,4 @@ name = "PA Transportation Improvement Projects Points Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PA_TransportationImprovementProjects_Point2026_07.xml"
 +++
 
-
+PennDOT Transportation Improvement Projects as derived from the Multi-Modal Project Management System (MPMS).

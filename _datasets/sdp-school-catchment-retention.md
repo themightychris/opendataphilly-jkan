@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-05-03"
 modified = "2025-10-01"
-notes = "Catchment retention data for district, charter, and alternative schools. The Catchment Retention Details report provides enrollment and catchment related details for each school for students enrolled on October 1 of that year. Data reflects students’ last recorded address in the District’s student information system at the time of the enrollment snapshot. Catchment retention counts are grouped by school or by catchment area for students enrolled on October 1 of that year."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-catchment-retention"
@@ -197,4 +196,4 @@ name = "School Catchment Retention Counts by Catchment - SY 2016-2017"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment_Counts/Catchment_Retention_Counts_by_Catchment_2016-2017.csv"
 +++
 
-
+Catchment retention data for district, charter, and alternative schools. The Catchment Retention Details report provides enrollment and catchment related details for each school for students enrolled on October 1 of that year. Data reflects students’ last recorded address in the District’s student information system at the time of the enrollment snapshot. Catchment retention counts are grouped by school or by catchment area for students enrolled on October 1 of that year.

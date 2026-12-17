@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner "
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Non Big Belly waste baskets maintained/collected by the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "wire-waste-baskets-trash-bins"
@@ -44,4 +43,4 @@ name = "Wire Waste Baskets (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44150/representationdetails/55438ad79b989a05172d0d8e/"
 +++
 
-
+Non Big Belly waste baskets maintained/collected by the City of Philadelphia.

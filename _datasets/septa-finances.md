@@ -7,7 +7,6 @@ maintainer = "SEPTA Planning Division"
 maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
-notes = "SEPTA financial data including expense by category and vendor and financial projections."
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-finances"
@@ -41,4 +40,4 @@ name = "SEPTA Detail of Expenses"
 url = "https://opendata.arcgis.com/api/v3/datasets/93939dee038c42c3a1889e1cca959aaf_0/downloads/data?format=csv&spatialRefId=4326"
 +++
 
-
+SEPTA financial data including expense by category and vendor and financial projections.

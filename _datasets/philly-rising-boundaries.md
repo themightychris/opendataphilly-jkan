@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Brian Ivey"
 maintainer_email = "jaclyn.boone@phila.gov"
 metadata_modified = "2026-12-15"
-notes = "The boundaries of the four designated pilot areas included in the Philly Rising program. Philly Rising focuses on areas with chronic quality of life concerns and works with residents and community groups to address neighborhood issues."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philly-rising-boundaries"
@@ -45,4 +44,4 @@ name = "Philly Rising Boundaries (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/56d07020dca5c8a55b04aafc/representationdetails/56d07020dca5c8a55b04aafe/?view_287_per_page=25&view_287_page=1"
 +++
 
-
+The boundaries of the four designated pilot areas included in the Philly Rising program. Philly Rising focuses on areas with chronic quality of life concerns and works with residents and community groups to address neighborhood issues.

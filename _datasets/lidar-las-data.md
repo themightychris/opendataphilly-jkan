@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Office of Innovation & Technology"
 maintainer_email = "maps@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "LiDAR and LAS data was gathered for the City of Philadelphia in April 2008, April 2010, 2015, April 2018, and 2022."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "lidar-las-data"
@@ -88,4 +87,4 @@ name = "2008  LiDAR - LAS Files (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e76/representationdetails/55438a809b989a05172d0cf6/"
 +++
 
-
+LiDAR and LAS data was gathered for the City of Philadelphia in April 2008, April 2010, 2015, April 2018, and 2022.

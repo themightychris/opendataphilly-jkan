@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer_email = "NOWdata@noaa.gov"
 maintainer_phone = "(609) 261-6600"
 metadata_modified = "2026-12-13"
-notes = "The purpose of this dataset is to record weather to help people get quick access to climate data. Additionally, this dataset is useful for background information or looking at yearly differences. "
 organization = "NOAA"
 schema = "philadelphia"
 slug = "nowdata-noaa-online-weather-data"
@@ -21,4 +20,4 @@ name = "Online Weather Data"
 url = "https://www.weather.gov/wrh/Climate?wfo=phi"
 +++
 
-
+The purpose of this dataset is to record weather to help people get quick access to climate data. Additionally, this dataset is useful for background information or looking at yearly differences. 

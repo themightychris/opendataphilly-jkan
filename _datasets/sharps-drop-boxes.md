@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This point layer contains the locations of sharps (needle) drop boxes in the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "sharps-drop-boxes"
@@ -44,4 +43,4 @@ name = "Sharps Drop Boxes (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5be0715cbcb5f50859f6266b/representationdetails/5be0715cbcb5f50859f6266f/"
 +++
 
-
+This point layer contains the locations of sharps (needle) drop boxes in the City of Philadelphia.

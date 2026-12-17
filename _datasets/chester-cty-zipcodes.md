@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2021-11-01"
 modified = "2021-11-01"
-notes = "Zip codes for Chester County and surrounding area.  Clipped from ESRI USA Zip Code Areas.  Zip code boundaries are from2020."
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-zipcodes"
@@ -37,4 +36,4 @@ name = "Zip Codes (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/98861f4883634b28a2dbe95e41f6deaf_0/about"
 +++
 
-
+Zip codes for Chester County and surrounding area.  Clipped from ESRI USA Zip Code Areas.  Zip code boundaries are from2020.

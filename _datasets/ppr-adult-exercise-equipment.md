@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Displays the locations of adult exercise equipment located within or are maintained by Philadelphia Parks and Recreation (PPR)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-adult-exercise-equipment"
@@ -45,4 +44,4 @@ name = "PPR Adult Exercise Equipment (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5ce2e5bf7be0b90007a9fd88/representationdetails/5ce2e5c07be0b90007a9fda0/"
 +++
 
-
+Displays the locations of adult exercise equipment located within or are maintained by Philadelphia Parks and Recreation (PPR).

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-10-03"
-notes = "Office of Homeless Services (OHS) Point-in-Time (PIT) zones for the Point-in-Time count of the number of people experiencing homelessness."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ohs-point-in-time-zones"
@@ -45,4 +44,4 @@ name = "OHS Point-in-Time (PIT) Zones (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6aa0616b96d10104db1f21dc/representationdetails/6aa0616b96d10104db1f21f4/"
 +++
 
-
+Office of Homeless Services (OHS) Point-in-Time (PIT) zones for the Point-in-Time count of the number of people experiencing homelessness.

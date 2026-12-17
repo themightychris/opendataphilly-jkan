@@ -3,9 +3,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Economy", "Real Estate / Land Records"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-13"
-notes = """
-This data set provides geographic boundaries and basic information for Philadelphia’s 15 Business Improvement Districts (BID) as well the University City District and Sports Complex District. More information available [here](https://www.phila.gov/departments/department-of-commerce/for-community-organizations/community-organization-support/)
-This data set may be helpful to property owners, property purchasers or title companies seeking to know if a property exists within a BID. Note that this dataset may include errors or outdated information. Therefore, it is strongly recommended that interested parties contact BID organizations directly with inquiries."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "business-improvement-districts"
@@ -43,4 +40,5 @@ name = "BID Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/66e9e4593f4f0c02f116a84e/representationdetails/66e9e45a3f4f0c02f116a879/"
 +++
 
-
+This data set provides geographic boundaries and basic information for Philadelphia’s 15 Business Improvement Districts (BID) as well the University City District and Sports Complex District. More information available [here](https://www.phila.gov/departments/department-of-commerce/for-community-organizations/community-organization-support/)
+This data set may be helpful to property owners, property purchasers or title companies seeking to know if a property exists within a BID. Note that this dataset may include errors or outdated information. Therefore, it is strongly recommended that interested parties contact BID organizations directly with inquiries.

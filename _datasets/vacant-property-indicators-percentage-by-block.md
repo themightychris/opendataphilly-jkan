@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "maps@phila.gov"
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Block by block percentages across Philadelphia showing the percentages of properties (buildings and lots) in each block considered likely to be vacant by the city's Vacant Property Indicators Model."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vacant-property-indicators-percentage-by-block"
@@ -104,4 +103,4 @@ name = "VPI Percentage by Block - Combined (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/589b73c13137e2175f6e3169/representationdetails/589b75c1418c8e8c5bc5aabf/"
 +++
 
-
+Block by block percentages across Philadelphia showing the percentages of properties (buildings and lots) in each block considered likely to be vacant by the city's Vacant Property Indicators Model.

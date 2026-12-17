@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-07"
 modified = "2026-12-07"
-notes = "Each point refers to a single location address.  Parcels with multiple addresses will have multiple points.  <font face='Avenir Next W01, Avenir Next W00, Avenir Next, Avenir, Helvetica Neue, sans-serif'><span style='font-size: 16px;'>  This is an updated layer with a new schema.</span></font>"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-site-address-points"
@@ -37,4 +36,4 @@ name = "Site Address Points (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/37aa8563d1fb415db286f06198b0140d_0/about"
 +++
 
-
+Each point refers to a single location address.  Parcels with multiple addresses will have multiple points.  <font face='Avenir Next W01, Avenir Next W00, Avenir Next, Avenir, Helvetica Neue, sans-serif'><span style='font-size: 16px;'>  This is an updated layer with a new schema.</span></font>

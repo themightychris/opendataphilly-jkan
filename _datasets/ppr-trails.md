@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Linear representation of Philadelphia Parks and Recreation (PPR) trails. Not designed for networking."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-trails"
@@ -45,4 +44,4 @@ name = "PPR Trails (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/604bd5dec5e166001b6a53de/representationdetails/604bd5dfc5e166001b6a53e2/"
 +++
 
-
+Linear representation of Philadelphia Parks and Recreation (PPR) trails. Not designed for networking.

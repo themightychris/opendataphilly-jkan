@@ -13,6 +13,11 @@
 #
 # Files with YAML front matter are read exactly as before. The TOML values
 # become the page's data, so layouts, defaults and permalinks work unchanged.
+#
+# When a gitsheets sheet keeps one of its fields in the body
+# ([gitsheet.format] body = "notes" in .gitsheets/<sheet>.toml), documents
+# under that sheet's root get the body back as that field (page.notes), the
+# way gitsheets reads it, and their own content is empty.
 # Needs the `tomlrb` gem in the Gemfile. Self-contained: copy this one file
 # into any site's _plugins/ folder.
 
@@ -27,6 +32,26 @@ module TomlFrontMatter
   def self.split(text)
     match = BLOCK.match(text) or return
     [liquid_safe(Tomlrb.parse(match[1])), match.post_match]
+  end
+
+  # The record field a gitsheets sheet keeps in the body, for a document
+  # under that sheet's root, from [gitsheet.format].body in
+  # .gitsheets/<sheet>.toml (nil when there is none). Read once per build.
+  def self.body_field(site, relative_path)
+    @sheets = nil if @sheets_for != site.source
+    @sheets_for = site.source
+    @sheets ||= Dir.glob(File.join(site.source, ".gitsheets", "*.toml")).map do |path|
+      config = Tomlrb.load_file(path).fetch("gitsheet", {})
+      ["#{config.fetch("root", ".").chomp("/")}/", config.dig("format", "body")]
+    end
+    root, field = @sheets.find { |r, _| relative_path.start_with?(r) }
+    field if root
+  end
+
+  # The body as gitsheets reads it: the blank line after the closing +++
+  # and the file's final newline are framing, not text.
+  def self.record_body(body)
+    body.delete_prefix("\n").delete_prefix("\n").delete_suffix("\n")
   end
 
   # tomlrb returns its own classes for dates without a time zone; Liquid
@@ -60,6 +85,16 @@ module TomlFrontMatter
       super
       data, body = TomlFrontMatter.split(content)
       return unless data
+
+      # A sheet that keeps a field in the body (here, notes) gets it back
+      # as that field, so templates read page.notes as before. The body then
+      # belongs to that field, so the document's own content is empty, as it
+      # was when the field sat in the front matter.
+      field = TomlFrontMatter.body_field(site, relative_path)
+      if field
+        data[field] = TomlFrontMatter.record_body(body)
+        body = ""
+      end
 
       self.content = body
       merge_data!(data, :source => "TOML front matter")

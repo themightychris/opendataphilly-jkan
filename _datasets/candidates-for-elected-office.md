@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Seth Bluestein"
 maintainer_email = "seth.bluestein@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Candidates for elected off from past elections since 2011 as well as candidates for the next election"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "candidates-for-elected-office"
@@ -26,4 +25,4 @@ name = "Candidates for Office in Next Election"
 url = "https://vote.phila.gov/voting/candidates-for-office/"
 +++
 
-
+Candidates for elected off from past elections since 2011 as well as candidates for the next election

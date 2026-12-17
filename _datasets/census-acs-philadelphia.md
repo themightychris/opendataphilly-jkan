@@ -7,67 +7,6 @@ maintainer_email = "census.ask@census.gov"
 maintainer_link = "https://www.census.gov/data/developers/about.html"
 metadata_modified = "2026-12-13"
 modified = "2026-01-29"
-notes = """
-Comprehensive access to American Community Survey (ACS) 5-Year Estimates
-for Philadelphia County, Pennsylvania. The ACS is the premier source for
-detailed demographic, social, economic, and housing data about communities
-across the United States.
-
-This dataset provides API access to 20,000+ variables covering topics
-including:
-
-- Demographics (age, race, ethnicity, citizenship)
-- Economics (income, poverty, employment, industry, occupation)
-- Housing (tenure, value, costs, conditions, utilities)
-- Education (enrollment, attainment)
-- Transportation (commute mode, travel time, vehicle availability)
-- Health Insurance coverage
-- Veterans and military service
-- Disability status
-- Language spoken at home
-- Ancestry and place of birth
-- Computer and internet access
-
-The ACS 5-Year Estimates combine 5 years of survey data to provide reliable
-estimates for small geographic areas. Data is updated annually (typically
-released in December). Census geography identifiers can be joined with
-Philadelphia boundary files for spatial analysis.
-
-Available Geography Levels:
-- County (Philadelphia County aggregate)
-- Census Tract (408 tracts)
-- Block Group (1,816 block groups)
-- County Subdivision
-
-Key Variable Examples:
-- B01003_001E: Total Population
-- B19013_001E: Median Household Income
-- B17001_002E: Population Below Poverty Level
-- B15003_022E: Bachelor's Degree or Higher
-- B25077_001E: Median Home Value
-- B25064_001E: Median Gross Rent
-- B08301: Means of Transportation to Work (multiple variables)
-- B03002: Hispanic/Latino Origin by Race (multiple variables)
-- B27001: Health Insurance Coverage (multiple variables)
-
-The API examples below use the 2024 (2020-2024) release. To access other
-years, replace "2024" in the URL with the desired year (available annually
-from 2009 to 2024).
-
-For complete variable lists and definitions, see the Census Variable Search
-Tool below.
-
-Since May 2026, the Census Data API requires a free API key on every data
-request; requests without an API key will redirect to a "missing key" page. Request a
-key at https://api.census.gov/data/key_signup.html, then replace YOUR_KEY
-at the end of each example URL below with your key. Variable lists and
-documentation pages do not need a key.
-
-For quick, keyless access, Census Reporter (https://censusreporter.org/), a
-third-party project, offers a free API serving the same ACS tables as JSON.
-Query by table ID (e.g. B03002) and geography ID, where 05000US42101 is
-Philadelphia County and 140|05000US42101 is every census tract in it. See
-the Census Reporter example below."""
 organization = "U.S. Census Bureau"
 schema = "philadelphia"
 slug = "census-acs-philadelphia"
@@ -180,4 +119,63 @@ name = "What is the American Community Survey?"
 url = "https://www.census.gov/programs-surveys/acs/about.html"
 +++
 
+Comprehensive access to American Community Survey (ACS) 5-Year Estimates
+for Philadelphia County, Pennsylvania. The ACS is the premier source for
+detailed demographic, social, economic, and housing data about communities
+across the United States.
 
+This dataset provides API access to 20,000+ variables covering topics
+including:
+
+- Demographics (age, race, ethnicity, citizenship)
+- Economics (income, poverty, employment, industry, occupation)
+- Housing (tenure, value, costs, conditions, utilities)
+- Education (enrollment, attainment)
+- Transportation (commute mode, travel time, vehicle availability)
+- Health Insurance coverage
+- Veterans and military service
+- Disability status
+- Language spoken at home
+- Ancestry and place of birth
+- Computer and internet access
+
+The ACS 5-Year Estimates combine 5 years of survey data to provide reliable
+estimates for small geographic areas. Data is updated annually (typically
+released in December). Census geography identifiers can be joined with
+Philadelphia boundary files for spatial analysis.
+
+Available Geography Levels:
+- County (Philadelphia County aggregate)
+- Census Tract (408 tracts)
+- Block Group (1,816 block groups)
+- County Subdivision
+
+Key Variable Examples:
+- B01003_001E: Total Population
+- B19013_001E: Median Household Income
+- B17001_002E: Population Below Poverty Level
+- B15003_022E: Bachelor's Degree or Higher
+- B25077_001E: Median Home Value
+- B25064_001E: Median Gross Rent
+- B08301: Means of Transportation to Work (multiple variables)
+- B03002: Hispanic/Latino Origin by Race (multiple variables)
+- B27001: Health Insurance Coverage (multiple variables)
+
+The API examples below use the 2024 (2020-2024) release. To access other
+years, replace "2024" in the URL with the desired year (available annually
+from 2009 to 2024).
+
+For complete variable lists and definitions, see the Census Variable Search
+Tool below.
+
+Since May 2026, the Census Data API requires a free API key on every data
+request; requests without an API key will redirect to a "missing key" page. Request a
+key at https://api.census.gov/data/key_signup.html, then replace YOUR_KEY
+at the end of each example URL below with your key. Variable lists and
+documentation pages do not need a key.
+
+For quick, keyless access, Census Reporter (https://censusreporter.org/), a
+third-party project, offers a free API serving the same ACS tables as JSON.
+Query by table ID (e.g. B03002) and geography ID, where 05000US42101 is
+Philadelphia County and 140|05000US42101 is every census tract in it. See
+the Census Reporter example below.

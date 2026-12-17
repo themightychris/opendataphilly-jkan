@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "andrew.newell@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locations of Philadelphia Fire Department stations. Data originates from the City of Philadelphia Fire Department."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "fire-department-facilities"
@@ -55,4 +54,4 @@ name = "Fire Department Facilities (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867120583086178c4f2b/representationdetails/55438abb9b989a05172d0d62/?view_287_per_page=25&view_287_page=1"
 +++
 
-
+Locations of Philadelphia Fire Department stations. Data originates from the City of Philadelphia Fire Department.

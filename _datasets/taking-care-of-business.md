@@ -3,9 +3,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Economy", "Real Estate / Land Records"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-13"
-notes = """
-Philadelphia Taking Care of Business (PHL TCB) Clean Corridors Program funds community-based nonprofits to sweep sidewalks and remove litter within neighborhood commercial corridors.
-PHL TCB seeks to 1-Maintain clean commercial districts, 2-Promote the economic success of neighborhood businesses by creating an inviting environment for shoppers, 3-Create work opportunities for Philadelphians, 4-Grow the capacity of local small businesses and organizations that provide cleaning services."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "taking-care-of-business"
@@ -43,4 +40,5 @@ name = "TCB Clean Corridors Program (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/66256b83105fb100283b593f/representationdetails/66256b83105fb100283b596a/"
 +++
 
-
+Philadelphia Taking Care of Business (PHL TCB) Clean Corridors Program funds community-based nonprofits to sweep sidewalks and remove litter within neighborhood commercial corridors.
+PHL TCB seeks to 1-Maintain clean commercial districts, 2-Promote the economic success of neighborhood businesses by creating an inviting environment for shoppers, 3-Create work opportunities for Philadelphians, 4-Grow the capacity of local small businesses and organizations that provide cleaning services.

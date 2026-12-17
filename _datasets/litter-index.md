@@ -3,7 +3,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Environment", "Health / Human Services"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-13"
-notes = "The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia. This data will be updated annually."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "litter-index"
@@ -108,4 +107,4 @@ name = "Litter Index Surveys 2017-2024 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f812bf15fcb6c6ed44110/representationdetails/5d0d32e0656a70000b75f3a0"
 +++
 
-
+The Litter Index is used to compare the relative cleanliness of different areas of the city of Philadelphia. This data will be updated annually.

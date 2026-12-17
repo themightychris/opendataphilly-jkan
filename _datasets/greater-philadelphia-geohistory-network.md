@@ -7,10 +7,6 @@ maintainer = ""
 maintainer_email = "research@philaathenaeum.org"
 maintainer_phone = "215-925-2688"
 metadata_modified = "2026-12-13"
-notes = """
-The Greater Philadelphia GeoHistory Network contains geographic materials connected to the history of Pennsylvania, New Jersey, and the City of Philadelphia. The available resources include aerial photographs, city directories, atlases, surveys, property maps, topographical maps, and transportation maps. An interactive map viewer enables users to view layers of historic maps at various transparencies in conjunction with a current streets overlay.\r
-\r
-The historic maps in the map viewer are available as tile services for appropriate projects - contact the project for further information."""
 organization = "Athenæum of Philadelphia"
 schema = "philadelphia"
 slug = "greater-philadelphia-geohistory-network"
@@ -38,4 +34,6 @@ name = "Greater Philadelphia GeoHistory Network: New Resources"
 url = "https://www.philageohistory.org/rdic-images/new-maps-feed.cfm"
 +++
 
+The Greater Philadelphia GeoHistory Network contains geographic materials connected to the history of Pennsylvania, New Jersey, and the City of Philadelphia. The available resources include aerial photographs, city directories, atlases, surveys, property maps, topographical maps, and transportation maps. An interactive map viewer enables users to view layers of historic maps at various transparencies in conjunction with a current streets overlay.
 
+The historic maps in the map viewer are available as tile services for appropriate projects - contact the project for further information.

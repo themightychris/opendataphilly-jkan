@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "anna.adams@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Proposed, adopted, and estimated operating budgets for City of Philadelphia government. The City's Fiscal Year begins July 1st and ends June 30th."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "city-operating-budget"
@@ -125,4 +124,4 @@ name = "FY2015 Current Estimate (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864f20583086178c4ea4/representationdetails/55438a939b989a05172d0d1f/"
 +++
 
-
+Proposed, adopted, and estimated operating budgets for City of Philadelphia government. The City's Fiscal Year begins July 1st and ends June 30th.

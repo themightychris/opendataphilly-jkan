@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-01-09"
 modified = "2026-12-04"
-notes = "Hospitals"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-hospitals"
@@ -37,4 +36,4 @@ name = "Hospitals (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/beb86449cb744a72a4985cb9fe85ceed_0/about"
 +++
 
-
+Hospitals

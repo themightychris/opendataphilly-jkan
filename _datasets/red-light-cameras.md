@@ -5,7 +5,6 @@ created = "2014-12-08"
 license = "City of Philadelphia License"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locations of red light cameras maintained by the Philadelphia Parking Authority."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "red-light-cameras"
@@ -33,4 +32,4 @@ name = "Red Light Cameras (API Documentation)"
 url = "https://cityofphiladelphia.github.io/carto-api-explorer/#red_light_camera_locations"
 +++
 
-
+Locations of red light cameras maintained by the Philadelphia Parking Authority.

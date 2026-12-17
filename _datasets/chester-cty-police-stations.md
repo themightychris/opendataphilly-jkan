@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2025-03-21"
 modified = "2025-03-21"
-notes = "Police Stations"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-police-stations"
@@ -37,4 +36,4 @@ name = "Police Stations (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/b8c621b0d8b645a7be41695188d826d6_0/about"
 +++
 
-
+Police Stations

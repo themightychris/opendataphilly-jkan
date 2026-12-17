@@ -7,10 +7,6 @@ maintainer = ""
 maintainer_email = "brian.ivey@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = """
-Please note that the enterprise zones expired in the early 2000s, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes.\r
-\r
-Data includes commercial and industrial zones, i.e. areas with specific federal enterprise zone designation meant to attract and support businesses in blighted areas. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "enterprise-zones"
@@ -32,4 +28,6 @@ name = "Enterprise Zones Text (Metadata)"
 url = "http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PhiladelphiaEnterpriseZones201201.xml"
 +++
 
+Please note that the enterprise zones expired in the early 2000s, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes.
 
+Data includes commercial and industrial zones, i.e. areas with specific federal enterprise zone designation meant to attract and support businesses in blighted areas. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout.

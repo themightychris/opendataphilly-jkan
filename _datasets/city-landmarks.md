@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "maps@phila.gov"
 maintainer_email = "maps@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "An inventory of cultural landmarks found within the borders of the City of Philadelphia. This data is used to populate the [City's basemap](https://opendataphilly.org/datasets/philadelphia-basemaps/)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "city-landmarks"
@@ -98,4 +97,4 @@ name = "City Landmarks Aliases (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5cb8880202af7336c3f3bf6e/representationdetails/5cb88968f2366d2ccf797f65/"
 +++
 
-
+An inventory of cultural landmarks found within the borders of the City of Philadelphia. This data is used to populate the [City's basemap](https://opendataphilly.org/datasets/philadelphia-basemaps/).

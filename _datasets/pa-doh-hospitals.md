@@ -8,7 +8,6 @@ maintainer_email = "RA-DHICONTACTUS@pa.gov"
 maintainer_phone = "717-782-2448"
 metadata_modified = "2026-12-13"
 modified = "2025-11-01"
-notes = 'The PA Hospitals layer contains the latitude and longitude coordinates of hospitals in Pennsylvania. A hospital is an institution in which sick or injured persons are given medical or surgical treatment. When possible, efforts were made to confirm the rooftop location of each hospital. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 organization = "PA Department of Health"
 schema = "philadelphia"
 slug = "pa-doh-hospitals"
@@ -35,4 +34,4 @@ name = "PA Hospitals Metadata"
 url = "https://pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospitals202511.xml"
 +++
 
-
+The PA Hospitals layer contains the latitude and longitude coordinates of hospitals in Pennsylvania. A hospital is an institution in which sick or injured persons are given medical or surgical treatment. When possible, efforts were made to confirm the rooftop location of each hospital. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").

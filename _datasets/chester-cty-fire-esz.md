@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-10-21"
 modified = "2026-10-21"
-notes = "Fire Emergency Service Zones and Fire Response Territories for Chester County, PA"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-fire-esz"
@@ -37,4 +36,4 @@ name = "Fire ESZ (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/f8cbf11f4dde4c87bc96173596550caa_1/about"
 +++
 
-
+Fire Emergency Service Zones and Fire Response Territories for Chester County, PA

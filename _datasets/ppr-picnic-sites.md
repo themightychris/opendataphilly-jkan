@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Displays the locations of picnic sites located within Philadelphia Parks and Recreation boundaries. Picnic sites are denoted as any location with a picnic table."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-picnic-sites"
@@ -45,4 +44,4 @@ name = "Picnic Sites (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5ce320f835d1480006084e0a/representationdetails/5ce320f835d1480006084e0e/"
 +++
 
-
+Displays the locations of picnic sites located within Philadelphia Parks and Recreation boundaries. Picnic sites are denoted as any location with a picnic table.

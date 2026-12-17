@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Office of Innovation & Technology"
 maintainer_email = "brian.ivey@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Data includes aerial photography of the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "aerial-photography"
@@ -749,4 +748,4 @@ name = "Aerial Photography (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864c20583086178c4e94/"
 +++
 
-
+Data includes aerial photography of the City of Philadelphia.

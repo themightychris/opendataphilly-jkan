@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Point location features for all PPR Program site locations. This dataset includes recreation centers, playgrounds, older adult centers, swimming pools, and environmental education centers."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-program-sites"
@@ -44,4 +43,4 @@ name = "PPR Program Sites (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/61e1923f91ab020021d65679/representationdetails/61e1924091ab020021d6567d/"
 +++
 
-
+Point location features for all PPR Program site locations. This dataset includes recreation centers, playgrounds, older adult centers, swimming pools, and environmental education centers.

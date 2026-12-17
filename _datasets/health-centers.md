@@ -6,7 +6,6 @@ maintainer = ""
 maintainer_email = ""
 maintainer_phone = "215-686-5259"
 metadata_modified = "2026-12-13"
-notes = "The location of primary care health centers."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "health-centers"
@@ -51,4 +50,4 @@ name = "Health Centers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867320583086178c4f36/representationdetails/55438ac19b989a05172d0d6c/"
 +++
 
-
+The location of primary care health centers.

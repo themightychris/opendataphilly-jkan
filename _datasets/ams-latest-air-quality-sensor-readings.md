@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "dphams_service_requests@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The latest air quality sensor readings managed by the Air Management Systems (AMS) division of the Philadelphia Department of Public Health (PDPH)"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ams-latest-air-quality-sensor-readings"
@@ -44,4 +43,4 @@ name = "Latest core site readings (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5554b3720eb18d837ab45ae2/representationdetails/626ae9dc25c384001f0247cd/"
 +++
 
-
+The latest air quality sensor readings managed by the Air Management Systems (AMS) division of the Philadelphia Department of Public Health (PDPH)

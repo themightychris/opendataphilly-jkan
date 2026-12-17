@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-05-03"
 modified = "2025-11-01"
-notes = "School- and District-level enrollment numbers as of Oct 1st. School data is sorted by school and grade. Student subgroups include All Students, Gender, Ethnicity, and EL, IEP, and CEP status. Student Ethnicity breakouts do not include students with unknown ethnicity; student Gender breakouts do not include non-binary students or students with unknown gender information. Note: School years prior to 2019-2020 do not include Charter Schools"
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-enrollment-and-demographics"
@@ -172,4 +171,4 @@ name = "District Enrollment - All Available Years"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Enrollment_Demographics_District/Enrollment_Demographics_All_Years_(District_NS).zip"
 +++
 
-
+School- and District-level enrollment numbers as of Oct 1st. School data is sorted by school and grade. Student subgroups include All Students, Gender, Ethnicity, and EL, IEP, and CEP status. Student Ethnicity breakouts do not include students with unknown ethnicity; student Gender breakouts do not include non-binary students or students with unknown gender information. Note: School years prior to 2019-2020 do not include Charter Schools

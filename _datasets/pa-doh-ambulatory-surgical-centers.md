@@ -8,7 +8,6 @@ maintainer_email = "RA-DHICONTACTUS@pa.go"
 maintainer_phone = "717-782-2448"
 metadata_modified = "2026-12-12"
 modified = "2025-09-01"
-notes = "Data includes location points of Pennsylvania ambulatory surgical centers, facilities for surgeries to be performed on a person who is admitted to and discharged from the location on the same day."
 organization = "PA Department of Health"
 schema = "philadelphia"
 slug = "pa-doh-ambulatory-surgical-centers"
@@ -36,4 +35,4 @@ name = "PA Ambulatory Service Centers HTML Metadata"
 url = "http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Ambulatory_Surgery_Centers202509.xml"
 +++
 
-
+Data includes location points of Pennsylvania ambulatory surgical centers, facilities for surgeries to be performed on a person who is admitted to and discharged from the location on the same day.

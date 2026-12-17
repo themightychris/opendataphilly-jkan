@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Qadeer Gulzari"
 maintainer_email = "qadeer.gulzari@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The City of Philadelphia is launching Boost Your Business, a fund for equitable business growth. Businesses owned by people of color face unique barriers in accessing resources and opportunities, which was only worsened by the COVID-19 pandemic. Boost Your Business will provide funding to help diverse entrepreneurs in Philadelphia scale their businesses."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "boost_business"
@@ -43,4 +42,4 @@ name = "Boost Your Business Program (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/66319847f87cd90028649038/representationdetails/66319847f87cd90028649060/"
 +++
 
-
+The City of Philadelphia is launching Boost Your Business, a fund for equitable business growth. Businesses owned by people of color face unique barriers in accessing resources and opportunities, which was only worsened by the COVID-19 pandemic. Boost Your Business will provide funding to help diverse entrepreneurs in Philadelphia scale their businesses.

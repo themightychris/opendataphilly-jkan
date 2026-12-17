@@ -5,13 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-From the Streets Department snow emergency route page\r
-\r
-When snow accumulations approach emergency status, the Managing Director may declare a snow emergency. Once emergency status is declared, the City's 110 miles of Snow Emergency Routes receive priority. Owners of vehicles and dumpsters must move them to alternate parking spaces so City forces can clear snow from curb-to-curb on the emergency routes. Any vehicle remaining on a Snow Emergency Route during the declared Snow Emergency will be ticketed and towed. If your car is towed, call 215-686-SNOW for its location. Do NOT call 911.\r
-The snow-emergency-routes.csv file was created from the table on the Streets Department snow emergency route page. I used this file to generate the snow-emergency-route-segment-ids.csv file.\r
-\r
-The snow-emergency-route-segment-ids.csv file contains the IDs of all of the street segments that are classified as snow emergency routes. The snow emergency routes shapefile/geojson is built by filtering the street centerline layer to include only those rows where the seg_id is contained in this list."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "snow-emergency-routes"
@@ -50,4 +43,9 @@ name = "Snow Emergency Routes (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8132f15fcb6c6ed4412d/representationdetails/55438ab49b989a05172d0d54/?view_286_sort=field_12|asc"
 +++
 
+From the Streets Department snow emergency route page
 
+When snow accumulations approach emergency status, the Managing Director may declare a snow emergency. Once emergency status is declared, the City's 110 miles of Snow Emergency Routes receive priority. Owners of vehicles and dumpsters must move them to alternate parking spaces so City forces can clear snow from curb-to-curb on the emergency routes. Any vehicle remaining on a Snow Emergency Route during the declared Snow Emergency will be ticketed and towed. If your car is towed, call 215-686-SNOW for its location. Do NOT call 911.
+The snow-emergency-routes.csv file was created from the table on the Streets Department snow emergency route page. I used this file to generate the snow-emergency-route-segment-ids.csv file.
+
+The snow-emergency-route-segment-ids.csv file contains the IDs of all of the street segments that are classified as snow emergency routes. The snow emergency routes shapefile/geojson is built by filtering the street centerline layer to include only those rows where the seg_id is contained in this list.

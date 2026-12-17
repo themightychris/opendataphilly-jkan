@@ -7,7 +7,6 @@ maintainer = ""
 maintainer_email = "info@opendataphilly.org"
 metadata_modified = "2026-12-13"
 modified = "2025-12-25"
-notes = "This is a map of trails in Pennypack Park, Lorimer Park and Pennypack Trust located in Northeast Philadelphia and Montgomery County, PA. Trails were identified and collected using common GPS watches (Garmin, Polar, etc) GPX data and verifying trails visually using high res aerial imagery to accurately adjust to trails."
 organization = "Volunteer"
 schema = "philadelphia"
 slug = "pennypack-park-trail-map"
@@ -34,4 +33,4 @@ name = "Pennypack Park Trails Web GeoParquet"
 url = "https://github.com/opendataphilly/odp-data-storage/blob/master/pennypack-trails/pennypack-trails.parquet"
 +++
 
-
+This is a map of trails in Pennypack Park, Lorimer Park and Pennypack Trust located in Northeast Philadelphia and Montgomery County, PA. Trails were identified and collected using common GPS watches (Garmin, Polar, etc) GPX data and verifying trails visually using high res aerial imagery to accurately adjust to trails.

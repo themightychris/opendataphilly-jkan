@@ -8,7 +8,6 @@ maintainer_email = "nicholas.adam.hand@gmail.com"
 maintainer_link = "https://www.nickhand.dev/"
 metadata_modified = "2026-08-07"
 modified = "2027-07-16"
-notes = "Fair Measure is an independent research project that compares City of Philadelphia real estate assessments against an independent estimate of the property value based on the same public records that the City uses. The data is based on actual property sales, City property records, City licenses and inspections data, and public mapping data. The web site also include guidance on how to file for an appeal of your property assessment."
 organization = "Volunteer"
 schema = "philadelphia"
 slug = "nhand-property-fair-measure"
@@ -55,4 +54,4 @@ name = "Model Architecture and Methodology"
 url = "https://github.com/nickhand/philly-fair-measure/blob/main/docs/model.md"
 +++
 
-
+Fair Measure is an independent research project that compares City of Philadelphia real estate assessments against an independent estimate of the property value based on the same public records that the City uses. The data is based on actual property sales, City property records, City licenses and inspections data, and public mapping data. The web site also include guidance on how to file for an appeal of your property assessment.

@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2023-10-12"
 modified = "2026-02-27"
-notes = "Chester County townships and boroughs"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-chester-county-municipalities"
@@ -37,4 +36,4 @@ name = "Chester County Municipalities (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/be0c841def474edc8b0ed4a1a688ad4f_0/about"
 +++
 
-
+Chester County townships and boroughs

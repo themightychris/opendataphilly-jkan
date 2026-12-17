@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This dataset contains a modified version of street centerlines used for spatial analysis to derive the High Injury Network (HIN). This version has been arrived at, using steps described in the methodology for High Injury Network. See the Metadata link for an attached PDF describing the methodology."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-centerlines-for-vision-zero-high-injury-network-2017"
@@ -51,4 +50,4 @@ name = "2017 Street Centerlines for HIN (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/59d24da9379d9e2cdb6fc34e/representationdetails/59d24daa379d9e2cdb6fc355/"
 +++
 
-
+This dataset contains a modified version of street centerlines used for spatial analysis to derive the High Injury Network (HIN). This version has been arrived at, using steps described in the methodology for High Injury Network. See the Metadata link for an attached PDF describing the methodology.

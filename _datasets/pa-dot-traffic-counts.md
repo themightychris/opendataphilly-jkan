@@ -8,7 +8,6 @@ maintainer_email = "pkielty@pa.gov"
 maintainer_phone = "717-772-3305"
 metadata_modified = "2026-12-12"
 modified = "2026-07-01"
-notes = "Traffic volumes; measured and calculated amounts of vehicle traffic that travel the sections of road."
 organization = "PA Department of Transportation"
 schema = "philadelphia"
 slug = "pa-dot-traffic-counts"
@@ -35,4 +34,4 @@ name = "PA Traffic Counts Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaTraffic2026_07.xml"
 +++
 
-
+Traffic volumes; measured and calculated amounts of vehicle traffic that travel the sections of road.

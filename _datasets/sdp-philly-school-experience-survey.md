@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-12-13"
 modified = "2025-10-01"
-notes = "Contains Student, Parent/Guardian, Teacher, Principal, and Support Staff results and response rates from the Philly School Experience Survey. Note that data for each respondent group or level of aggregation (i.e. school, network, sector) is available only when a minimum response rate threshold is met."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-philly-school-experience-survey"
@@ -101,4 +100,4 @@ name = "PSES Survey - All Available Years"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/District_Wide_Survey/DWS_All_Respondent_Data_All_Years.zip"
 +++
 
-
+Contains Student, Parent/Guardian, Teacher, Principal, and Support Staff results and response rates from the Philly School Experience Survey. Note that data for each respondent group or level of aggregation (i.e. school, network, sector) is available only when a minimum response rate threshold is met.

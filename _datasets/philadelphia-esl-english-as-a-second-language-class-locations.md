@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Office of Adult Education"
 maintainer_email = "catherine.freimiller@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Location of English as a Second Language (ESL) classes in Philadelphia. To find the best site to visit for ESL classes, or to enroll in training for volunteers to become an ESL tutor, please contact the Office of Adult Education at 215-686-5250."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-esl-english-as-a-second-language-class-locations"
@@ -51,4 +50,4 @@ name = "Philadelphia ESL Class Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/59303111dad141495c52d9db/representationdetails/59303112dad141495c52d9df/"
 +++
 
-
+Location of English as a Second Language (ESL) classes in Philadelphia. To find the best site to visit for ESL classes, or to enroll in training for volunteers to become an ESL tutor, please contact the Office of Adult Education at 215-686-5250.

@@ -8,7 +8,6 @@ maintainer_email = "RA-DHICONTACTUS@pa.gov"
 maintainer_phone = "717-782-2448"
 metadata_modified = "2026-12-13"
 modified = "2026-09-01"
-notes = "Locations of Pennsylvania hospices, according to the PA Department of Health's quality assurance database. A hospice is a home providing care for the sick or terminally ill."
 organization = "PA Department of Health"
 schema = "philadelphia"
 slug = "pa-doh-hospices"
@@ -35,4 +34,4 @@ name = "PA Hospices Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_Hospices202609.xml"
 +++
 
-
+Locations of Pennsylvania hospices, according to the PA Department of Health's quality assurance database. A hospice is a home providing care for the sick or terminally ill.

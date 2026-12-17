@@ -6,10 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = """
-This dataset includes the number of newly identified (incident) children with blood lead levels (BLL) ≥5 µg/dL, the number of children screened, and the percent of children screened with BLLs ≥5 µg/dL. The ZIP code data is for 2015 and the census tract data is for 2013-2015.\r
-\r
-Cell counts with missing values are those with less than six observations, which was truncated to ensure confidentiality. Cells with values of zero were included."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-child-blood-lead-levels"
@@ -84,4 +80,6 @@ name = "Philadelphia Child Blood Lead Levels (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/594d26988d68a4593a61bcf0/"
 +++
 
+This dataset includes the number of newly identified (incident) children with blood lead levels (BLL) ≥5 µg/dL, the number of children screened, and the percent of children screened with BLLs ≥5 µg/dL. The ZIP code data is for 2015 and the census tract data is for 2013-2015.
 
+Cell counts with missing values are those with less than six observations, which was truncated to ensure confidentiality. Cells with values of zero were included.

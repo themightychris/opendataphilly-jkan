@@ -6,7 +6,6 @@ maintainer = ""
 maintainer_email = "brian.ivey@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = "Data includes commercial and industrial zones, i.e. areas with specific federal-granted special amenities (tax incentives, loans/grants) meant to attract and support businesses in blighted areas. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "empowerment-zones"
@@ -46,4 +45,4 @@ name = "Empowerment Zones (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5b733548521ec353db055db9/representationdetails/5b73354e521ec353db055dc9/"
 +++
 
-
+Data includes commercial and industrial zones, i.e. areas with specific federal-granted special amenities (tax incentives, loans/grants) meant to attract and support businesses in blighted areas. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout.

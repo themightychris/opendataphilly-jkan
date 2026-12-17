@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "mos@phila.gov"
 maintainer_email = "https://metadata.phila.gov/#home/datasetdetails/55f6dd9fb22cc14e01e7ec68/representationdetails/55f8574226c3115b5533017c/"
 metadata_modified = "2026-12-13"
-notes = "Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly Discussion Group](http://www.phila.gov/data/discuss/)"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "retrofitted-homes"
@@ -33,4 +32,4 @@ name = "Retrofitted Homes Metadata"
 url = "https://metadata.phila.gov/#home/datasetdetails/55f6dd9fb22cc14e01e7ec68/representationdetails/55f8574226c3115b5533017c/"
 +++
 
-
+Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly Discussion Group](http://www.phila.gov/data/discuss/)

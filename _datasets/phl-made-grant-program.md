@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "The purpose of this grant program is to support and encourage the growth of manufacturing companies located in Philadelphia and to promote innovation in the industry. The program is open to all eligible manufacturing companies in the city. For the purpose of this grant program, the manufacturing industry is defined as companies engaged in the production of goods through the use of tools, labor, and machinery. This includes but is not limited to companies producing consumer goods, industrial goods, and medical devices."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "phl-made-grant-program"
@@ -44,4 +43,4 @@ name = "PHL Made Grant Program (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/683e06735679e40300ab525d/representationdetails/683e06735679e40300ab5276/"
 +++
 
-
+The purpose of this grant program is to support and encourage the growth of manufacturing companies located in Philadelphia and to promote innovation in the industry. The program is open to all eligible manufacturing companies in the city. For the purpose of this grant program, the manufacturing industry is defined as companies engaged in the production of goods through the use of tools, labor, and machinery. This includes but is not limited to companies producing consumer goods, industrial goods, and medical devices.

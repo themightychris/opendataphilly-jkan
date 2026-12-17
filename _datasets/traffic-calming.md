@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Mike Matela"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Point-based dataset showing the approximate locations where Traffic Calming Devices exist in the street to reduce speeding of motor vehicles. Traffic Calming Devices examples are speed cushions, speed humps, and speed tables. These devices could be made of asphalt or rubber materials."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "traffic-calming"
@@ -51,4 +50,4 @@ name = "Street Centerlines (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/65284a481de51d0028f8720e/representationdetails/65284a481de51d0028f87238/"
 +++
 
-
+Point-based dataset showing the approximate locations where Traffic Calming Devices exist in the street to reduce speeding of motor vehicles. Traffic Calming Devices examples are speed cushions, speed humps, and speed tables. These devices could be made of asphalt or rubber materials.

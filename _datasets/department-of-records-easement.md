@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "tracy.dandridge@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Polygon description of use rights for ingress/egress, driveways, alleyways, utilities, drainage and subsurface areas."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "department-of-records-easement"
@@ -44,4 +43,4 @@ name = "DOR Easement (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864520583086178c4e79/representationdetails/55438a829b989a05172d0cf9/"
 +++
 
-
+Polygon description of use rights for ingress/egress, driveways, alleyways, utilities, drainage and subsurface areas.

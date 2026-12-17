@@ -6,7 +6,6 @@ maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-15"
-notes = "Police division boundaries.  Divisions are aggregations of police districts."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "police-divisions"
@@ -46,4 +45,4 @@ name = "Police Divisions (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865e20583086178c4ee1/representationdetails/55672e2324fe83ea498f1eb9/"
 +++
 
-
+Police division boundaries.  Divisions are aggregations of police districts.

@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-12-13"
 modified = "2026-10-01"
-notes = "School district budget and expenditures. Expenditures includes vendor identifier and name, Activity Name, Amount of Expenditures Spent, etc. The data set covers the Fiscal Year calendar, starting from July 1st and ending on June 30th. New data is posted each January for the previous year."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-district-finances"
@@ -127,4 +126,4 @@ name = "Expenditure Information FY 2014"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/Budget_Staff/Expenditure_Information/expenditure_fy2014%20-%2020140425.zip"
 +++
 
-
+School district budget and expenditures. Expenditures includes vendor identifier and name, Activity Name, Amount of Expenditures Spent, etc. The data set covers the Fiscal Year calendar, starting from July 1st and ending on June 30th. New data is posted each January for the previous year.

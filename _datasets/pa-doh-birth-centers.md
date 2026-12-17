@@ -8,7 +8,6 @@ maintainer_email = "RA-DHICONTACTUS@pa.gov"
 maintainer_phone = "717-782-2448"
 metadata_modified = "2026-12-12"
 modified = "2026-09-01"
-notes = 'The PA Birth Centers includes the locations of birth facilities in Pennsylvania. A birth center is a medical facility, specializing in childbirth, that is less restrictive and more homelike than a hospital. When possible, efforts were made to confirm the rooftop location of each birth facility. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 organization = "PA Department of Health"
 schema = "philadelphia"
 slug = "pa-doh-birth-centers"
@@ -35,4 +34,4 @@ name = "PA Birth Centers Metadata"
 url = "http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_BirthCenters202609.xml"
 +++
 
-
+The PA Birth Centers includes the locations of birth facilities in Pennsylvania. A birth center is a medical facility, specializing in childbirth, that is less restrictive and more homelike than a hospital. When possible, efforts were made to confirm the rooftop location of each birth facility. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").

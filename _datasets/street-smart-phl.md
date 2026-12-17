@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Streets Department"
 maintainer_phone = "215-686-5560"
 metadata_modified = "2026-12-13"
-notes = "This interactive mapping application displays current/future street closures, trash/recycling days, street sweeping plans, snow plowing info (during a snow event) and paving plans."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-smart-phl"
@@ -22,4 +21,4 @@ name = "StreetSmartPHL"
 url = "https://streetsmartphl.phila.gov/"
 +++
 
-
+This interactive mapping application displays current/future street closures, trash/recycling days, street sweeping plans, snow plowing info (during a snow event) and paving plans.

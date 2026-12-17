@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Boundaries of the City of Philadelphia Zoning Overlay Districts enacted December 15, 2011 and made effective August 22, 2012."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "zoning-overlays"
@@ -44,4 +43,4 @@ name = "Zoning Overlays (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e89/representationdetails/55438a899b989a05172d0d09/"
 +++
 
-
+Boundaries of the City of Philadelphia Zoning Overlay Districts enacted December 15, 2011 and made effective August 22, 2012.

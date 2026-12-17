@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Please note that the RecyleBank Program no longer exists, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes. Dataset shows the count of residents participating in the RecycleBank program by street segment in 2015."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "recyclebank-participation"
@@ -44,4 +43,4 @@ name = "RecycleBank Participation (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543866d20583086178c4f1b/representationdetails/55438ab39b989a05172d0d52/"
 +++
 
-
+Please note that the RecyleBank Program no longer exists, therefore this dataset has been archived, and will not be updated, but remains for historical analysis purposes. Dataset shows the count of residents participating in the RecycleBank program by street segment in 2015.

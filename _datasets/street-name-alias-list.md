@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Table to display street names which have aliased street names associated with them."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-name-alias-list"
@@ -32,4 +31,4 @@ name = "Street Name Alias List (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8134f15fcb6c6ed44137/representationdetails/56004525cb3762684f57a3b0/"
 +++
 
-
+Table to display street names which have aliased street names associated with them.

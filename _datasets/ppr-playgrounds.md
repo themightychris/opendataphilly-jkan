@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Displays the locations of playgrounds within PPR Boundaries. Playgrounds ARE designated as similar age range equipment within a definable distance (not each piece of equipment)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-playgrounds"
@@ -44,4 +43,4 @@ name = "PPR Playgrounds (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5d35e2ef41b8af0010e65660/representationdetails/5d35e2ef41b8af0010e65664/"
 +++
 
-
+Displays the locations of playgrounds within PPR Boundaries. Playgrounds ARE designated as similar age range equipment within a definable distance (not each piece of equipment).

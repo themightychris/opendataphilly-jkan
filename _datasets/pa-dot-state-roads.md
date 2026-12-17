@@ -8,7 +8,6 @@ maintainer_email = "pkielty@pa.gov"
 maintainer_phone = "717-772-3305"
 metadata_modified = "2026-12-12"
 modified = "2026-07-01"
-notes = "State-owned and maintained public roads within Pennsylvania as extracted from the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type, traffic volumes and other information. The Administrative version is used for reporting purposeslike the federal aid system and federal functional classification."
 organization = "PA Department of Transportation"
 schema = "philadelphia"
 slug = "pa-dot-state-roads"
@@ -53,4 +52,4 @@ name = "PA State Roads Administrative Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaAdministrativeState_Roads2026_07.xml"
 +++
 
-
+State-owned and maintained public roads within Pennsylvania as extracted from the PENNDOT Roadway Management System (RMS). Includes fields describing pavement type, traffic volumes and other information. The Administrative version is used for reporting purposeslike the federal aid system and federal functional classification.

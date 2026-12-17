@@ -4,7 +4,6 @@ category = ["Real Estate / Land Records"]
 license = "City of Philadelphia License"
 maintainer_email = "mark.dodds@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Reinvestment Fund’s (TRF) Market Value Analysis (MVAs) is a tool residents and policymakers can use to identify and understand the elements of their local real estate markets. It is an objective, data driven tool built on local administrative data and validated with local experts. With an MVA, public officials and private actors can more precisely target intervention strategies in stressed markets and support sustainable growth in stronger markets. [Visit TRF's MVA analysis](https://www.reinvestment.com/research/market-value-analysis/) page for more information."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "market-value-assessment"
@@ -43,4 +42,4 @@ name = "2023 MVA (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/5818ba4510bbee7149c4f156/representationdetails/66e1bbd6d512b802c4f26074/?view_287_per_page=50&view_287_page=1"
 +++
 
-
+The Reinvestment Fund’s (TRF) Market Value Analysis (MVAs) is a tool residents and policymakers can use to identify and understand the elements of their local real estate markets. It is an objective, data driven tool built on local administrative data and validated with local experts. With an MVA, public officials and private actors can more precisely target intervention strategies in stressed markets and support sustainable growth in stronger markets. [Visit TRF's MVA analysis](https://www.reinvestment.com/research/market-value-analysis/) page for more information.

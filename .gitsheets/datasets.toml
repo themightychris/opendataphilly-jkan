@@ -8,7 +8,8 @@ path = "${{ slug }}"
 
 [gitsheet.format]
 type = "markdown"
-body = "body"
+body = "notes"
+normalize = false
 
 [gitsheet.schema]
 "$id" = "https://opendataphilly.org/schemas/dataset/v1"

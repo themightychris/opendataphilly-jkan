@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locations of hydration station and water fountains on or near Philadelphia Parks and Recreation (PPR) assets."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-hydration-stations"
@@ -44,4 +43,4 @@ name = "PPR Hydration Stations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5c38b6ee1726020857ac5473/representationdetails/5c38b6f01726020857ac5477/"
 +++
 
-
+Locations of hydration station and water fountains on or near Philadelphia Parks and Recreation (PPR) assets.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Urban agriculture projects located within Philadelphia Parks and Recreation sites."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-urban-agriculture-projects"
@@ -44,4 +43,4 @@ name = "Urban Agriculture Projects (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6176ecc6ddaefc00212c9124/representationdetails/6176ecc6ddaefc00212c9128/"
 +++
 
-
+Urban agriculture projects located within Philadelphia Parks and Recreation sites.

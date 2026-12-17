@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer = "Brad Steinberg"
 maintainer_email = "steinbergbrad@gmail.com"
 metadata_modified = "2026-12-13"
-notes = "A list of humanitarian resources within Philadelphia. Includes homeless shelters, health clinics, food pantries, soup kitchens, women and children shelters, etc."
 organization = "Code for Philly"
 schema = "philadelphia"
 slug = "community-services"
@@ -21,4 +20,4 @@ name = "Community Services Dataset"
 url = "https://github.com/CodeForPhilly/RAPper/blob/master/resources.csv"
 +++
 
-
+A list of humanitarian resources within Philadelphia. Includes homeless shelters, health clinics, food pantries, soup kitchens, women and children shelters, etc.

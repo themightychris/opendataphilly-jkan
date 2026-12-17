@@ -6,10 +6,6 @@ license = "License Not Specified"
 maintainer_email = "info@library.phila.gov"
 maintainer_phone = "215-686-5322"
 metadata_modified = "2026-12-13"
-notes = """
-The library maintains several RSS feeds: Author Events, Free Library Blog, Free Library Podcast, Book Reviews, and Digital Collections. \r
-\r
-You can also build a custom RSS feed: https://libwww.freelibrary.org/rss/rssmenu.cfm """
 organization = "Free Library of Philadelphia"
 schema = "philadelphia"
 slug = "free-library-of-philadelphia-rss-feeds"
@@ -48,4 +44,6 @@ name = "Digital Collections RSS Feed"
 url = "https://libwww.freelibrary.org/diglib/rss.cfm"
 +++
 
+The library maintains several RSS feeds: Author Events, Free Library Blog, Free Library Podcast, Book Reviews, and Digital Collections. 
 
+You can also build a custom RSS feed: https://libwww.freelibrary.org/rss/rssmenu.cfm 

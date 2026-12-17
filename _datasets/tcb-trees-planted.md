@@ -4,7 +4,6 @@ category = ["Economy", "Planning / Zoning", "Environment"]
 license = "City of Philadelphia License"
 maintainer_email = "samuel.hall@phila.gov"
 metadata_modified = "2026-08-28"
-notes = "Trees planted by the Department of Commerce's Taking Care of Business (TCB) program. Trees are planted in partnership with Philadelphia Parks and Recreation and are maintained by TCB partner organizations."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "tcb-trees-planted"
@@ -43,4 +42,4 @@ name = "Taking Care of Business Trees (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69d815edd3fba2aeff9fd3a9/representationdetails/69d815edd3fba2aeff9fd3bc/"
 +++
 
-
+Trees planted by the Department of Commerce's Taking Care of Business (TCB) program. Trees are planted in partnership with Philadelphia Parks and Recreation and are maintained by TCB partner organizations.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Philadelphia Business Lending Network (PBLN) Incentive Grant Program is an initiative to enable undercapitalized business owners to get a loan for business startup, growth, or purchase of commercial property. This program builds on the innovative Philadelphia Business Lending Network to provide additional funds in the form of grants, up to $35,000, up to 50% of loan amount, to qualifying low-to-moderate income small businesses who obtain loans through the members of Philadelphia Business Lending Network."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pbln-program-grants"
@@ -44,4 +43,4 @@ name = "PBLN Program Grants (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/684314f10e388302d5089ebe/representationdetails/684314f10e388302d5089ecd/"
 +++
 
-
+Philadelphia Business Lending Network (PBLN) Incentive Grant Program is an initiative to enable undercapitalized business owners to get a loan for business startup, growth, or purchase of commercial property. This program builds on the innovative Philadelphia Business Lending Network to provide additional funds in the form of grants, up to $35,000, up to 50% of loan amount, to qualifying low-to-moderate income small businesses who obtain loans through the members of Philadelphia Business Lending Network.

@@ -8,9 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-05-03"
 modified = "2026-02-01"
-notes = """
-School-level information about average yearly rates of student participation in school meals programs, including: school year, ULCS code, site ID, school name, student enrollment, average daily attendance rate, number of reachable students, average number of breakfasts and lunches served per day, and calculated breakfast and lunch participation rates.
-Food security files contain school-level information about household food security status based on responses about food security that appear on the parent/guardian Philly School Experience Survey (PSES). Schools that met the minimum response rate threshold for the parent/guardian survey are included. The data includes ULCS code, school name, survey response rate, the number of respondents who answered questions about food security, and the number and percentage of respondents who were classified as having very low food security, low food security, and high or marginal food security. Food security classifications were assigned according to procedures published by the USDA. """
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-meals-and-nutrition"
@@ -61,4 +58,5 @@ name = "Household Food Security - 2019-2020"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Food_Security/2019-2020%20Household%20Food%20Security.xlsx"
 +++
 
-
+School-level information about average yearly rates of student participation in school meals programs, including: school year, ULCS code, site ID, school name, student enrollment, average daily attendance rate, number of reachable students, average number of breakfasts and lunches served per day, and calculated breakfast and lunch participation rates.
+Food security files contain school-level information about household food security status based on responses about food security that appear on the parent/guardian Philly School Experience Survey (PSES). Schools that met the minimum response rate threshold for the parent/guardian survey are included. The data includes ULCS code, school name, survey response rate, the number of respondents who answered questions about food security, and the number and percentage of respondents who were classified as having very low food security, low food security, and high or marginal food security. Food security classifications were assigned according to procedures published by the USDA. 

@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "CityGeo"
 maintainer_email = "maps@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Explore Philadelphia's most popular open geographic data in one easy to use mapping tool. This tool was built by the City's Office of Innovation and Technology's CityGeo team."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "openmaps"
@@ -21,4 +20,4 @@ name = "OpenMaps"
 url = "https://openmaps.phila.gov/"
 +++
 
-
+Explore Philadelphia's most popular open geographic data in one easy to use mapping tool. This tool was built by the City's Office of Innovation and Technology's CityGeo team.

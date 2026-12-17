@@ -5,9 +5,6 @@ license = "City of Philadelphia License"
 maintainer_email = "epi@phila.gov"
 maintainer_phone = ""
 metadata_modified = "2026-12-13"
-notes = """
-This dataset includes information about farmers' markets in Philadelphia, including contact information, operating hours, and payment options. This information is pulled and compiled from Farmers' Market Managers and Operators and updated throughout the season.
-Use the [Farmers' Market Finder app](https://www.phila.gov/farmers-markets/) to view a map with each location and find a market near you."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "farmers-markets-locations"
@@ -65,4 +62,5 @@ name = "Farmers Markets Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6d/representationdetails/55438a7c9b989a05172d0cec/"
 +++
 
-
+This dataset includes information about farmers' markets in Philadelphia, including contact information, operating hours, and payment options. This information is pulled and compiled from Farmers' Market Managers and Operators and updated throughout the season.
+Use the [Farmers' Market Finder app](https://www.phila.gov/farmers-markets/) to view a map with each location and find a market near you.

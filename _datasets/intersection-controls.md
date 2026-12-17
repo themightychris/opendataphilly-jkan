@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Dominick Cassise"
 maintainer_email = "dominick.cassise@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This layer identifies the active intersection controls for the Street Lighting and Traffic Engineering Divisions of the City of Philadelphia Streets Department."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "intersection-controls"
@@ -44,4 +43,4 @@ name = "Intersection Controls (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f812af15fcb6c6ed44108/representationdetails/560037a4a1ae355c7e07a0a0/"
 +++
 
-
+This layer identifies the active intersection controls for the Street Lighting and Traffic Engineering Divisions of the City of Philadelphia Streets Department.

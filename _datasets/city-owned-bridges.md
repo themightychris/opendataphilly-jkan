@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This layer identifies the point locations of the city owned bridges that are maintained by the Bridge Division of the City of Philadelphia Streets Department."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "city-owned-bridges"
@@ -44,4 +43,4 @@ name = "City Owned Bridges (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8126f15fcb6c6ed440f8/representationdetails/55438a959b989a05172d0d22/"
 +++
 
-
+This layer identifies the point locations of the city owned bridges that are maintained by the Bridge Division of the City of Philadelphia Streets Department.

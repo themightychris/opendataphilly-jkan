@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "PWD Parcels with fields added that help categorize parcels by Green Stormwater Infrastructure (GSI) Planning program and standardize ownership or ownership category and summarize impervious cover by surface type."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-green-stormwater-infrastructure-gsi-planning-parcels"
@@ -44,4 +43,4 @@ name = "GSI Planning Parcels (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/607da9bb6959cc001bf451b4/representationdetails/607da9d06959cc001bf451ce/"
 +++
 
-
+PWD Parcels with fields added that help categorize parcels by Green Stormwater Infrastructure (GSI) Planning program and standardize ownership or ownership category and summarize impervious cover by surface type.

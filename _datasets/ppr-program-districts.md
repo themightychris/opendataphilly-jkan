@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Polygon boundaries of PPR's program districts as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-program-districts"
@@ -74,4 +73,4 @@ name = "2023 PPR Program Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/57c9fe0829250a01219e87a9/representationdetails/639ccb374040d40025801f9a/"
 +++
 
-
+Polygon boundaries of PPR's program districts as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff.

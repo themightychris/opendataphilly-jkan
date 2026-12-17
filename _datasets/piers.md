@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "LIGISTEAM@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This represents waterway structures that may require pier certifications."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "piers"
@@ -44,4 +43,4 @@ name = "Piers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6765dd4b57353502cad20b98/representationdetails/6765dd4b57353502cad20ba7/"
 +++
 
-
+This represents waterway structures that may require pier certifications.

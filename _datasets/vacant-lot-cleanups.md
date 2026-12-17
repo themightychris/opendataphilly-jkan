@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-08-27"
-notes = "Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vacant-lot-cleanups"
@@ -74,4 +73,4 @@ name = "2012 - 2013 Vacant Lot Cleanups (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543866820583086178c4f08/representationdetails/55438aa99b989a05172d0d40/"
 +++
 
-
+Dates and locations of when lots were cleaned (removing weeds, debris, etc.) through the City of Philadelphia's Community Life Improvement Program.

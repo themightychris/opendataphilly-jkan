@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "catalyst@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Philadelphia Small Business Catalyst Fund is a program aimed at accelerating the growth of small businesses and entrepreneurs through grants of up to $50,000, as well as business support and advisory services to ensure long-term success. The data represents businesses that have been awarded the grant thus far."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "catalyst-fund-grants"
@@ -44,4 +43,4 @@ name = "Catalyst Fund Grants (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/691765165c8684ae6b1f65b1/representationdetails/691765165c8684ae6b1f65c0/"
 +++
 
-
+The Philadelphia Small Business Catalyst Fund is a program aimed at accelerating the growth of small businesses and entrepreneurs through grants of up to $50,000, as well as business support and advisory services to ensure long-term success. The data represents businesses that have been awarded the grant thus far.

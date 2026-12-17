@@ -8,7 +8,6 @@ maintainer_email = "pkielty@pa.gov"
 maintainer_phone = "717-772-3305"
 metadata_modified = "2026-12-12"
 modified = "2026-07-01"
-notes = "Public roads, including those not maintained by the PA Dept. of Transportation."
 organization = "PA Department of Transportation"
 schema = "philadelphia"
 slug = "pa-dot-local-roads"
@@ -35,4 +34,4 @@ name = "PA Local Roads Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaLocalRoads2026_07.xml"
 +++
 
-
+Public roads, including those not maintained by the PA Dept. of Transportation.

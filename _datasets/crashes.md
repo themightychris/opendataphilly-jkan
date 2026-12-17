@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This data set contains crash data for many years from the Pennsylvania Department of Transportation (Penn DOT). This is a subset of the [annual Crash Data compiled](https://crashinfo.penndot.gov/PCIT/welcome.html) and released by Penn DOT for the entire state."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "crashes"
@@ -214,4 +213,4 @@ name = "TAZ Aggregated Crash Data 2011-2013 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865420583086178c4eba/representationdetails/55708cb1769f8e8c48483217/"
 +++
 
-
+This data set contains crash data for many years from the Pennsylvania Department of Transportation (Penn DOT). This is a subset of the [annual Crash Data compiled](https://crashinfo.penndot.gov/PCIT/welcome.html) and released by Penn DOT for the entire state.

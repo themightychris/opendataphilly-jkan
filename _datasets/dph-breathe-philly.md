@@ -8,7 +8,6 @@ maintainer_email = "dphams_service_requests@phila.gov"
 maintainer_phone = "(215) 685-7580"
 metadata_modified = "2026-12-13"
 modified = "R/PT1H"
-notes = "Breathe Philly provides accurate, hourly air quality measurements close to where you live in the city. It is an initiative of the Philadelphia Air Management Services, a division of the Philadelphia Department of Public Health and is based on City air quality sensors and data from the US EPA."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "dph-breathe-philly"
@@ -30,4 +29,4 @@ name = "Breathe Philly Data Download"
 url = "https://experience.arcgis.com/experience/35a3b9706b2946ba937a33de049ffae5/page/Resource-Center"
 +++
 
-
+Breathe Philly provides accurate, hourly air quality measurements close to where you live in the city. It is an initiative of the Philadelphia Air Management Services, a division of the Philadelphia Department of Public Health and is based on City air quality sensors and data from the US EPA.

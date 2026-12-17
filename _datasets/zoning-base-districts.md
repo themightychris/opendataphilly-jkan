@@ -6,7 +6,6 @@ maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 maintainer_phone = "215-683-4600"
 metadata_modified = "2026-12-13"
-notes = 'Polygon boundaries of Zoning Base Districts based on existing City zoning\ districts with revised codes applied per enactment of the new Zoning Code of December\ 2011, made effective August 22, 2012. District boundaries are unchanged from the previous\ zoning with the exception of certain CMX2 / CMX2.5 splits.'
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "zoning-base-districts"
@@ -408,4 +407,4 @@ name = "Pre August 2012 Zoning Base Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864920583086178c4e88/representationdetails/55ad4037d9d387ba1648d2b9/"
 +++
 
-
+Polygon boundaries of Zoning Base Districts based on existing City zoning\ districts with revised codes applied per enactment of the new Zoning Code of December\ 2011, made effective August 22, 2012. District boundaries are unchanged from the previous\ zoning with the exception of certain CMX2 / CMX2.5 splits.

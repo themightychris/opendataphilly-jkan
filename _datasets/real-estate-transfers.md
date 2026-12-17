@@ -7,14 +7,6 @@ maintainer = "Alex Waldman"
 maintainer_email = "alex.waldman@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-The Department of Records (DOR) published data for all documents recorded since December 06, 1999, including all real estate transfers in Philadelphia. Document type, grantor, and grantee information is presented by address for each transaction. More specifically, the real estate transfers data shows the dates and location of property sales, deeds, mortgages, and sheriff deeds, and includes associated data, such as any realty transfer tax paid.  This table contains both raw source data as well as calculated and geocoded/data fields. \r
-\r
-
-**Please note that this is a very large dataset and Excel will *not* load all of the records. If you're only comfortable with Excel, please use either the links for individual years, or the [data visualization](https://data.phila.gov/visualizations/real-estate-transfers) which allows you to filter the dataset by your specific interests (i.e. a zip code) and then export a custom CSV from the table at the bottom of the visualization. We provide the CSV of All Years mostly for developers to use when coding.\r
-If you are comfortable with APIs, you could also use the API links to access this data. You can learn more about how to use the API at [Carto’s SQL API site](https://carto.com/developers/sql-api/)  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).** 
-
- If you are looking for individual deed records, they are available from the PhilaDOX/iCris system - see https://opendataphilly.org/datasets/philadox-property-documents/"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "real-estate-transfers"
@@ -314,4 +306,10 @@ name = "Real Estate Transfers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5a04b8d39202605970a7457d/representationdetails/5a04b8d39202605970a74581/"
 +++
 
+The Department of Records (DOR) published data for all documents recorded since December 06, 1999, including all real estate transfers in Philadelphia. Document type, grantor, and grantee information is presented by address for each transaction. More specifically, the real estate transfers data shows the dates and location of property sales, deeds, mortgages, and sheriff deeds, and includes associated data, such as any realty transfer tax paid.  This table contains both raw source data as well as calculated and geocoded/data fields. 
 
+
+**Please note that this is a very large dataset and Excel will *not* load all of the records. If you're only comfortable with Excel, please use either the links for individual years, or the [data visualization](https://data.phila.gov/visualizations/real-estate-transfers) which allows you to filter the dataset by your specific interests (i.e. a zip code) and then export a custom CSV from the table at the bottom of the visualization. We provide the CSV of All Years mostly for developers to use when coding.
+If you are comfortable with APIs, you could also use the API links to access this data. You can learn more about how to use the API at [Carto’s SQL API site](https://carto.com/developers/sql-api/)  and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).** 
+
+ If you are looking for individual deed records, they are available from the PhilaDOX/iCris system - see https://opendataphilly.org/datasets/philadox-property-documents/

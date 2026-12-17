@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Juliet Fink-Yates"
 maintainer_email = "juliet.fink-yates@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "A survey assessment on home broadband and device access in the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-household-internet-assessment-survey"
@@ -32,4 +31,4 @@ name = "PHL Internet Assessment (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/627d129437b2630020b85820/representationdetails/627d129637b2630020b85824/"
 +++
 
-
+A survey assessment on home broadband and device access in the City of Philadelphia.

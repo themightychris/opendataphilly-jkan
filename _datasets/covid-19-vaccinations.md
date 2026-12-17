@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "PublicHealthInfo@phila.gov"
 maintainer_email = "PublicHealthInfo@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-***COVID datasets are now a snapshot in time from 2020 - December 2024.***\r
-\r
-Shows distribution counts of first and second dose, as well as total dose information for all vaccinations performed by the health department. Also provides vaccinations by census tract, ZIP code, date, age, race, and sex. Vaccinations include residents and non-residents of Philadelphia. Updates daily."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "covid-19-vaccinations"
@@ -185,4 +181,6 @@ name = "2020 - 2024 COVID Vaccinations by Sex (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/601abeb9f910a2001ce794e2/representationdetails/604fb6ffc2a893001c2ca8c9/"
 +++
 
+***COVID datasets are now a snapshot in time from 2020 - December 2024.***
 
+Shows distribution counts of first and second dose, as well as total dose information for all vaccinations performed by the health department. Also provides vaccinations by census tract, ZIP code, date, age, race, and sex. Vaccinations include residents and non-residents of Philadelphia. Updates daily.

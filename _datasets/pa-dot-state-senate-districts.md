@@ -8,7 +8,6 @@ maintainer_email = "pkielty@pa.gov"
 maintainer_phone = "717-772-3305"
 metadata_modified = "2026-12-12"
 modified = "2026-07-01"
-notes = "Data includes polygon boundaries of Pennsylvania Senate Legislative Districts, along with name and party affiliation of each district's legislator.  "
 organization = "PA Department of Transportation"
 schema = "philadelphia"
 slug = "pa-dot-state-senate-districts"
@@ -35,4 +34,4 @@ name = "PA State Senate Districts 2024 Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaSenatorial2026_07.xml"
 +++
 
-
+Data includes polygon boundaries of Pennsylvania Senate Legislative Districts, along with name and party affiliation of each district's legislator.  

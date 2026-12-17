@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = """
-Certain buildings in the City of Philadelphia require periodic inspections. These inspections are performed by licensed inspection companies. Buildings that contain fire sprinkler systems or hard-wired fire alarm systems must have these systems inspected annually. Buildings over 60 feet must have their façade inspected every five years. Buildings with fire escapes or private bridges must have these structures inspected every five years. Non-vacant piers must be inspected every three years. The Department of Licenses and Inspections collects certifications documenting the conditions of these structures and enforces the requirements that property owners file these certifications with the Department and repair any structural issues or system deficiencies identified during the corresponding inspection. This dataset contains records related to these building certifications.\r
-\r
-You can find out more information about [fire protection certifications](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/fire-protection-certifications/) and [maintenance inspections](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/maintenance-inspections/)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-building-certifications"
@@ -53,4 +49,6 @@ name = "L&I Building Certs (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/60998d8277b3d7001b1362d3/representationdetails/60998d8377b3d7001b1362d9/?view_287_per_page=25&view_287_page=1"
 +++
 
+Certain buildings in the City of Philadelphia require periodic inspections. These inspections are performed by licensed inspection companies. Buildings that contain fire sprinkler systems or hard-wired fire alarm systems must have these systems inspected annually. Buildings over 60 feet must have their façade inspected every five years. Buildings with fire escapes or private bridges must have these structures inspected every five years. Non-vacant piers must be inspected every three years. The Department of Licenses and Inspections collects certifications documenting the conditions of these structures and enforces the requirements that property owners file these certifications with the Department and repair any structural issues or system deficiencies identified during the corresponding inspection. This dataset contains records related to these building certifications.
 
+You can find out more information about [fire protection certifications](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/fire-protection-certifications/) and [maintenance inspections](https://www.phila.gov/departments/department-of-licenses-and-inspections/inspections/maintenance-inspections/).

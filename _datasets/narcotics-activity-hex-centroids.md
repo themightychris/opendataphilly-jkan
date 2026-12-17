@@ -6,7 +6,6 @@ maintainer = "Philly Stat 360"
 maintainer_email = "henry.bernberg@phila.gov"
 metadata_modified = "2026-12-15"
 modified = "R/P1M"
-notes = "This dataset represents summarized police activity related to narcotics, including specific actions, values of narcotics seized, cash seized, guns seized, and arrests. Data is aggregated by hex grid and displayed as the centroid point for each grid cell. Source datasets are geocoded differently, so events near the perimeter of grid cells may be counted in the neighboring cell from where it actually occured."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "narcotics-activity-hex-centroids"
@@ -46,4 +45,4 @@ name = "Narcotics Activity Hex Centroids (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/69a71d80da744afce4ea918d/representationdetails/69a71d80da744afce4ea919e/"
 +++
 
-
+This dataset represents summarized police activity related to narcotics, including specific actions, values of narcotics seized, cash seized, guns seized, and arrests. Data is aggregated by hex grid and displayed as the centroid point for each grid cell. Source datasets are geocoded differently, so events near the perimeter of grid cells may be counted in the neighboring cell from where it actually occured.

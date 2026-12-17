@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "The Philadelphia Lead Paint Disclosure and Certification Law requires owners of property built before 1978 to provide a certification that a property is lead free or lead safe before it may be rented to a tenant (either a new or renewed lease, formal or informal). This certification (or statement of exemption) must be submitted to the Lead and Healthy Homes Program through the [Lead Certification Submission System](https://leadcertification.phila.gov/login) a requirement to obtain a rental license. This dataset provides the current certification status of each property in the city by OPA account number, based on the information submitted to the Lead and Healthy Homes Program. Note that the certification information must be consistent with the details of the rental license in order for the rental license to be granted."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "lead-paint-certs"
@@ -32,4 +31,4 @@ name = "Lead Paint Certifications (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/67e305ddcd04851f076dc40f/representationdetails/67e305ddcd04851f076dc422/"
 +++
 
-
+The Philadelphia Lead Paint Disclosure and Certification Law requires owners of property built before 1978 to provide a certification that a property is lead free or lead safe before it may be rented to a tenant (either a new or renewed lease, formal or informal). This certification (or statement of exemption) must be submitted to the Lead and Healthy Homes Program through the [Lead Certification Submission System](https://leadcertification.phila.gov/login) a requirement to obtain a rental license. This dataset provides the current certification status of each property in the city by OPA account number, based on the information submitted to the Lead and Healthy Homes Program. Note that the certification information must be consistent with the details of the rental license in order for the rental license to be granted.

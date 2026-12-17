@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Michael Matela"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Please note that the dataset below is a snapshot of data captured at one time and does not receive regular updates.\r
-\r
-The Highway Districts dataset shows the boundaries of highway districts used for managing maintenance of roads. """
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "highway-districts"
@@ -78,4 +74,6 @@ name = "Highway Districts - Line (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed440ff/representationdetails/5571b1b2e4fb1d91393c2134/"
 +++
 
+Please note that the dataset below is a snapshot of data captured at one time and does not receive regular updates.
 
+The Highway Districts dataset shows the boundaries of highway districts used for managing maintenance of roads. 

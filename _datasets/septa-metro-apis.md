@@ -8,11 +8,6 @@ maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-15"
 modified = "R/PT1M"
-notes = """
-Trip data, stop lists, schedules, and KML geometry for SEPTA Metro routes. Rail lines (L1, B1, M1) have no onboard GPS — expect null coordinates. Trolley routes (T1-T5, G1, D1/D2) have partial GPS on surface segments.
-Stop and Route IDs can be found at: https://opendataphilly.org/datasets/septa-routes-stops-locations/
-Example: https://www3.septa.org/api/v2/trips/?route_id=L1
-Trip IDs can be found from the GTFS-RT (see https://opendataphilly.org/datasets/septa-gtfs-alerts-updates/) """
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-metro-apis"
@@ -53,4 +48,7 @@ name = "Metro Route KML API"
 url = "https://www3.septa.org/api/v2/kml/?route=L1&type=route"
 +++
 
-
+Trip data, stop lists, schedules, and KML geometry for SEPTA Metro routes. Rail lines (L1, B1, M1) have no onboard GPS — expect null coordinates. Trolley routes (T1-T5, G1, D1/D2) have partial GPS on surface segments.
+Stop and Route IDs can be found at: https://opendataphilly.org/datasets/septa-routes-stops-locations/
+Example: https://www3.septa.org/api/v2/trips/?route_id=L1
+Trip IDs can be found from the GTFS-RT (see https://opendataphilly.org/datasets/septa-gtfs-alerts-updates/) 

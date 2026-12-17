@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locations of community gardens throughout the City of Philadelphia that are registered with the Philadelphia Parks and Recreation's Urban Agriculture Team."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "registered-community-gardens"
@@ -44,4 +43,4 @@ name = "Registered Community Gardens (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6176edbec7cecf001e606149/representationdetails/6176edbfc7cecf001e60614d/"
 +++
 
-
+Locations of community gardens throughout the City of Philadelphia that are registered with the Philadelphia Parks and Recreation's Urban Agriculture Team.

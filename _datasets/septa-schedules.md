@@ -7,10 +7,6 @@ maintainer = "SEPTA Planning Division"
 maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
-notes = """
-Provides API access to SEPTA regional rail, bus, and trolley schedules. <br> Regional rail schedules are accessed by train number. Train numbers are in the GTFS files or the route stop API. <br> Example: https://www3.septa.org/api/RRSchedules/index.php?req1=458 returns rail schedule for the Aiport Line. <br> Bus and trolley schedules are accessed by stop ID. <br>
-Example: [https://www3.septa.org/api/BusSchedules/index.php?stop_id=12345](https://www3.septa.org/api/BusSchedules/index.php?stop_id=12345)
-returns scheduled stops for Ridge Av & Walnut Ln <br> """
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-schedules"
@@ -32,4 +28,6 @@ name = "Bus and Trolley Schedules by Stop ID"
 url = "https://www3.septa.org/api/BusSchedules/index.php"
 +++
 
-
+Provides API access to SEPTA regional rail, bus, and trolley schedules. <br> Regional rail schedules are accessed by train number. Train numbers are in the GTFS files or the route stop API. <br> Example: https://www3.septa.org/api/RRSchedules/index.php?req1=458 returns rail schedule for the Aiport Line. <br> Bus and trolley schedules are accessed by stop ID. <br>
+Example: [https://www3.septa.org/api/BusSchedules/index.php?stop_id=12345](https://www3.septa.org/api/BusSchedules/index.php?stop_id=12345)
+returns scheduled stops for Ridge Av & Walnut Ln <br> 

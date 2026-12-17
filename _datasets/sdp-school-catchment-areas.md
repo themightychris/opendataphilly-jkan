@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-12-13"
 modified = "2026-10-01"
-notes = "Shapefiles that include the catchment areas for Elementary, Middle, and High Schools. The shapefiles require a Geographic Information System (GIS) software to properly display the school catchment areas."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-catchment-areas"
@@ -113,4 +112,4 @@ name = "Public School Catchment Areas - All Available Years"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Catchment/SDP_Catchment_All_Years.zip"
 +++
 
-
+Shapefiles that include the catchment areas for Elementary, Middle, and High Schools. The shapefiles require a Geographic Information System (GIS) software to properly display the school catchment areas.

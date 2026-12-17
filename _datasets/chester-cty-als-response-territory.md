@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-01-13"
 modified = "2026-02-19"
-notes = "Advanced Life Support (ALS) and Basic Life Support (BLS) EMS Response Territories for Chester County, PA"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-als-response-territory"
@@ -37,4 +36,4 @@ name = "ALS Response Territory (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/eaa53e43cd0544d19442d57a3762b272_1/about"
 +++
 
-
+Advanced Life Support (ALS) and Basic Life Support (BLS) EMS Response Territories for Chester County, PA

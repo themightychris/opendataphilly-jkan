@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Street location and hours of stores and organizations that distribute PDPH Freedom Condom-branded condoms."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "condom-distribution-sites"
@@ -56,4 +55,4 @@ name = "Condom Distribution Sites (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555a509d0ae7565761d9578b/representationdetails/555cdd12d63b640a048a08cc/"
 +++
 
-
+Street location and hours of stores and organizations that distribute PDPH Freedom Condom-branded condoms.

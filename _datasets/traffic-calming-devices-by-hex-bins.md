@@ -4,7 +4,6 @@ category = ["Public Safety", "Transportation"]
 license = "City of Philadelphia License"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Count of traffic calming devices aggregated into hex bins for visualization for Philly Stat 360."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "traffic-calming-devices-by-hex-bins"
@@ -43,4 +42,4 @@ name = "Traffic Calming Devices by Hexbins (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/65284a481de51d0028f8720e/representationdetails/675a0c777cd90802cb96d7ae/"
 +++
 
-
+Count of traffic calming devices aggregated into hex bins for visualization for Philly Stat 360.

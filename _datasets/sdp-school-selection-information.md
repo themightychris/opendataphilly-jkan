@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-05-03"
 modified = "2025-12-01"
-notes = "The Application Details files contain, for each sending and receiving school pair, the number of student applications, number of program offers, and number of student acceptances for all criteria-based and citywide admission schools in the School District of Philadelphia. The Applicant Demographics files include district and school level applicant data by applicant demographics."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-selection-information"
@@ -107,4 +106,4 @@ name = "School Selection Applicant Demographics - 2018-2019"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_Selection/SDP_School_Selection_Applicant_Demographics_2018-2019.xlsx"
 +++
 
-
+The Application Details files contain, for each sending and receiving school pair, the number of student applications, number of program offers, and number of student acceptances for all criteria-based and citywide admission schools in the School District of Philadelphia. The Applicant Demographics files include district and school level applicant data by applicant demographics.

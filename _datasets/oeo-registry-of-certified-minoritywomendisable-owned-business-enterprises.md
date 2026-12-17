@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "A database of all Minority/Women/Disable Owned (MWD) owned businesses that are registered with the City of Philadelphia's Office of Economic Opportunity (OEO)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "oeo-registry-of-certified-minoritywomendisable-owned-business-enterprises"
@@ -38,4 +37,4 @@ name = "Registered MWD Owned Businesses (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867b20583086178c4f59/representationdetails/5579e08f597e56d77b402f91/"
 +++
 
-
+A database of all Minority/Women/Disable Owned (MWD) owned businesses that are registered with the City of Philadelphia's Office of Economic Opportunity (OEO).

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "dphams_service_requests@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Street location and types of pollutants sampled at each PDPH air monitoring station."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "air-monitoring-stations"
@@ -39,4 +38,4 @@ name = "Air Monitoring Stations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5554b3720eb18d837ab45ae2/representationdetails/5554b78cecbb7bb358453714/?view_287_per_page=25&view_287_page=1"
 +++
 
-
+Street location and types of pollutants sampled at each PDPH air monitoring station.

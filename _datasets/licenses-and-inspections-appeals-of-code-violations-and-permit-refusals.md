@@ -6,17 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "ligisteam@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-15"
-notes = """
-The Department of Licenses and Inspections accepts applications for appeals of various violations, refusals, revocations, and denials to the following Boards:\r
-*Board of Building Standards \r
-*Licenses and Inspections (L&I) Review Board\r
-*Zoning Board of Adjustments \r
-\r
-For more information, please visit https://www.phila.gov/departments/department-of-licenses-and-inspections/appeals/ \r
-\r
-The Court Appeals datasets provides details about Appeals that went to court and what the status/results of the court proceedings are. Some Appeal numbers could have multiple appeal types, so those are provided as a dataset below as well. \r
-\r
-The Board Decisions datasets shows the decisions made by the Appeal Boards (LIRB, ZBA, BBS)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-appeals-of-code-violations-and-permit-refusals"
@@ -115,4 +104,13 @@ name = "L&I Board Decisions (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5981e6ae90e53c5054148db1/representationdetails/5e9864449452850017b87407/"
 +++
 
+The Department of Licenses and Inspections accepts applications for appeals of various violations, refusals, revocations, and denials to the following Boards:
+*Board of Building Standards 
+*Licenses and Inspections (L&I) Review Board
+*Zoning Board of Adjustments 
 
+For more information, please visit https://www.phila.gov/departments/department-of-licenses-and-inspections/appeals/ 
+
+The Court Appeals datasets provides details about Appeals that went to court and what the status/results of the court proceedings are. Some Appeal numbers could have multiple appeal types, so those are provided as a dataset below as well. 
+
+The Board Decisions datasets shows the decisions made by the Appeal Boards (LIRB, ZBA, BBS).

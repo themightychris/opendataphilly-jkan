@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "epi@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) ."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "women-infants-children-wic-offices"
@@ -44,4 +43,4 @@ name = "WIC Offices (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/557f30c7dcec614c29ce8b73/representationdetails/557f30e4c579ea311699bb50/?view_287_per_page=25&view_287_page=1"
 +++
 
-
+The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) .

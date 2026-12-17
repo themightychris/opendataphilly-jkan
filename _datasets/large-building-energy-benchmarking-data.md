@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "benchmarkinghelp@phila.gov"
 maintainer_email = "benchmarkinghelp@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This dataset contains annual building and performance data for those properties required to report. Property data is pulled from the Office of Property Assessment. Energy and water data is self-reported by building owners using the EPA Portfolio Manager tool. This data will be updated annually."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "large-building-energy-benchmarking-data"
@@ -740,4 +739,4 @@ name = "2013 Properties Not Reported (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865220583086178c4eb2/representationdetails/559305dedf3100a66b20774c/"
 +++
 
-
+This dataset contains annual building and performance data for those properties required to report. Property data is pulled from the Office of Property Assessment. Energy and water data is self-reported by building owners using the EPA Portfolio Manager tool. This data will be updated annually.

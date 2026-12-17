@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Private Green Stormwater Infrastructure Project data in a tabular relational database. Location point data is digitized manually with a tracking number. Tabular data is queried and joined to point feature class before export to GEODB2 SDE databases."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-green-stormwater-infrastructure-private-projects"
@@ -74,4 +73,4 @@ name = "GSI Private Projects - Retrofit (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eac614811ca6960530c8bc/"
 +++
 
-
+Private Green Stormwater Infrastructure Project data in a tabular relational database. Location point data is digitized manually with a tracking number. Tabular data is queried and joined to point feature class before export to GEODB2 SDE databases.

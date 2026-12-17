@@ -8,7 +8,6 @@ maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
 modified = "R/PT5M"
-notes = "The SEPTA Real-time Map combines the results of several APIs, including bus, trolley and regional rail locations and alerts."
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-real-time-map"
@@ -24,4 +23,4 @@ name = "SEPTA Real Time Map"
 url = "https://www.septa.org/realtime-map/"
 +++
 
-
+The SEPTA Real-time Map combines the results of several APIs, including bus, trolley and regional rail locations and alerts.

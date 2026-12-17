@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2019-09-04"
 modified = "2024-08-13"
-notes = "Bridges in Chester County -- this dataset is primarily derived from PennDOT's Bridge Management System (BMS). Full attribution from BMS is available for state-owned bridges greater than 8 feet in length and locally-owned bridges greater than 20 feet in length. Additional bridges are added for planning purposes, such as bridges listed on a state Bridge Bill or within the Chester County Planning Commission's Transportation Improvement Inventory."
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-bridges"
@@ -37,4 +36,4 @@ name = "Bridges (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/c5ad0440c4a2404fab64c8a44abecef2_0/about"
 +++
 
-
+Bridges in Chester County -- this dataset is primarily derived from PennDOT's Bridge Management System (BMS). Full attribution from BMS is available for state-owned bridges greater than 8 feet in length and locally-owned bridges greater than 20 feet in length. Additional bridges are added for planning purposes, such as bridges listed on a state Bridge Bill or within the Chester County Planning Commission's Transportation Improvement Inventory.

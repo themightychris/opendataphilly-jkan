@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "ligisteam@phila.gov"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Streets where vending is prohibited.  Used citywide as base layer for many purposes/applications. The street centerline is available for reference purposes only and does not represent exact engineering specifications. The Philadelphia Streets Department makes no guarantees as to the accuracy of the layer."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vending-prohibited-streets"
@@ -44,4 +43,4 @@ name = "Vending Prohibited Streets (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867520583086178c4f3d/representationdetails/55438ac69b989a05172d0d73/"
 +++
 
-
+Streets where vending is prohibited.  Used citywide as base layer for many purposes/applications. The street centerline is available for reference purposes only and does not represent exact engineering specifications. The Philadelphia Streets Department makes no guarantees as to the accuracy of the layer.

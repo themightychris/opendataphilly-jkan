@@ -4,7 +4,6 @@ category = ["Planning / Zoning", "Real Estate / Land Records"]
 license = "City of Philadelphia License"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-12"
-notes = "Planimetric Coverage containing the delineation of buildings or related structure outlines that represent the footprints of buildings within the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "building-footprints"
@@ -44,4 +43,4 @@ name = "Building Footprints (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864f20583086178c4ea5/representationdetails/595e8e85ac27025c82c53c7c/"
 +++
 
-
+Planimetric Coverage containing the delineation of buildings or related structure outlines that represent the footprints of buildings within the City of Philadelphia.

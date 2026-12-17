@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locational and relevant attribute data pertaining to billboard and outdoor advertising locations throughout the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "outdoor-advertising"
@@ -44,4 +43,4 @@ name = "Outdoor Advertising (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/56cc9cc6de5887880eef8291/representationdetails/56cc9cc6de5887880eef8293/"
 +++
 
-
+Locational and relevant attribute data pertaining to billboard and outdoor advertising locations throughout the City of Philadelphia.

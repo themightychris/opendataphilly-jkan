@@ -4,7 +4,6 @@ category = ["Economy", "Health / Human Services", "Public Safety", "Real Estate 
 license = "City of Philadelphia License"
 maintainer_email = "henry.bernberg@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Aggregated data used to populate cards and charts on the Philly Stat 360 dashbaord."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "phillystat360-metrics"
@@ -31,4 +30,4 @@ name = "Metrics for Philly Stat 360 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/67816250143893030c99c35d/representationdetails/67816250143893030c99c36c/"
 +++
 
-
+Aggregated data used to populate cards and charts on the Philly Stat 360 dashbaord.

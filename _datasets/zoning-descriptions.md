@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This is a table listing all of the [Zoning Base District](https://opendataphilly.org/datasets/zoning-base-districts/) Zoning Codes and the description of each. The table can be joined via the New_Code field in this table and the Long_Code field in the Zoning_BaseDistricts feature class."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "zoning-descriptions"
@@ -33,4 +32,4 @@ name = "Zoning Descriptions (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/56b8ba3a0d7b466a5733d482/"
 +++
 
-
+This is a table listing all of the [Zoning Base District](https://opendataphilly.org/datasets/zoning-base-districts/) Zoning Codes and the description of each. The table can be joined via the New_Code field in this table and the Long_Code field in the Zoning_BaseDistricts feature class.

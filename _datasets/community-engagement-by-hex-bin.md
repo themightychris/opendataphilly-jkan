@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "henry.bernberg@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locations of incidents and obfuscated constituent addresses processed through the Mayor's Office of Neighborhood and Community Engagement aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360. Hex bin information: Average area: 1126125 square feet (about 0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "community-engagement-by-hex-bin"
@@ -44,4 +43,4 @@ name = "Community Engagement Hex Bins (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/68bf24121f5f8802bc7f3664/representationdetails/68bf24131f5f8802bc7f3672/"
 +++
 
-
+Locations of incidents and obfuscated constituent addresses processed through the Mayor's Office of Neighborhood and Community Engagement aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360. Hex bin information: Average area: 1126125 square feet (about 0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet.

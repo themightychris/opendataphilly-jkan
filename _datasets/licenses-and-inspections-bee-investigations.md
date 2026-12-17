@@ -6,7 +6,6 @@ maintainer = "ligisteam@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-12"
 modified = "R/P1D"
-notes = "This dataset contains details and locations related to investigations conducted by the Business Education and Enforcement (BEE) Program, a program run by the Department of Licenses and Inspections Quality of Life and the Commerce Department. The program educates businesses on the law, ensures the businesses have the proper licenses and permits, and tells the businesses to fix any issues that are not meeting the standards required in Philadelphia. Learn more at [Philly Stat 360](https://philly-stat-360.phila.gov/pages/bee~)"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-bee-investigations"
@@ -45,4 +44,4 @@ name = "L&I BEE Case Inspections (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6989fdabd04cbaa404192898/representationdetails/6989fdabd04cbaa4041928af/"
 +++
 
-
+This dataset contains details and locations related to investigations conducted by the Business Education and Enforcement (BEE) Program, a program run by the Department of Licenses and Inspections Quality of Life and the Commerce Department. The program educates businesses on the law, ensures the businesses have the proper licenses and permits, and tells the businesses to fix any issues that are not meeting the standards required in Philadelphia. Learn more at [Philly Stat 360](https://philly-stat-360.phila.gov/pages/bee~)

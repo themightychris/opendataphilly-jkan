@@ -6,7 +6,6 @@ maintainer = "L&I GIS Team"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = "This table provides review times for L&I plan reviews. This does not reflect total permit review times, only L&I-specific review times. Total review times are affected by factors outside of L&I's control. Note that review times are delayed on permits with variances, so records where variance = 'Y' show longer review periods."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-ease-of-business"
@@ -33,4 +32,4 @@ name = "L&I Ease of Business (Plan Review Times) (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69bd68334f85501614f78e52/representationdetails/69bd68334f85501614f78e69/"
 +++
 
-
+This table provides review times for L&I plan reviews. This does not reflect total permit review times, only L&I-specific review times. Total review times are affected by factors outside of L&I's control. Note that review times are delayed on permits with variances, so records where variance = 'Y' show longer review periods.

@@ -5,12 +5,6 @@ license = "Open Database License (ODbL)"
 maintainer_email = "hello@getalistof.com"
 metadata_modified = "2026-12-06"
 modified = "R/P4W"
-notes = """
-A web site that provides lists of named businesses mapped by OpenStreetMap volunteers inside the Philadelphia city boundary, cut into 38 lists by kind of business.
-
- Fields include: name, street address, postcode, nearest neighbourhood, latitude and longitude, website and phone where the record has them, yes/no flags for the contact details that are mapped, the month the record was last edited, and a link to the OSM object. 
-
- The business types are for accountants, advertising-agencies, auto-repair-shops, bakeries, bars, beauty-salons, bike-shops, bookshops, cafes, car-dealers, car-washes, childcare, clothing-stores, dentists, doctors, dry-cleaners, event-venues, florists, funeral-homes, furniture-stores, gyms, hair-salons, hardware-stores, hotels, insurance-agents, jewellers, lawyers, nail-salons, nightclubs, opticians, pet-shops, pharmacies, physiotherapists, pubs, real-estate-agents, restaurants, supermarkets, and veterinarians."""
 organization = "Get A List Of"
 schema = "philadelphia"
 slug = "osm-business-lists"
@@ -61,4 +55,8 @@ name = "Philadelphia Business List of Restaurants (Excel)"
 url = "https://getalistof.com/data/lists/restaurants/philadelphia-pa.xlsx"
 +++
 
+A web site that provides lists of named businesses mapped by OpenStreetMap volunteers inside the Philadelphia city boundary, cut into 38 lists by kind of business.
 
+ Fields include: name, street address, postcode, nearest neighbourhood, latitude and longitude, website and phone where the record has them, yes/no flags for the contact details that are mapped, the month the record was last edited, and a link to the OSM object. 
+
+ The business types are for accountants, advertising-agencies, auto-repair-shops, bakeries, bars, beauty-salons, bike-shops, bookshops, cafes, car-dealers, car-washes, childcare, clothing-stores, dentists, doctors, dry-cleaners, event-venues, florists, funeral-homes, furniture-stores, gyms, hair-salons, hardware-stores, hotels, insurance-agents, jewellers, lawyers, nail-salons, nightclubs, opticians, pet-shops, pharmacies, physiotherapists, pubs, real-estate-agents, restaurants, supermarkets, and veterinarians.

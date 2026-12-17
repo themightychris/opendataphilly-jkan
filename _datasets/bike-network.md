@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Streets Department"
 maintainer_phone = "215-686-5560"
 metadata_modified = "2026-12-13"
-notes = "Line data includes the network of both streets with bike lanes and streets considered bicycle-friendly. Also known as the bicycle network. "
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "bike-network"
@@ -51,4 +50,4 @@ name = "Bike Network (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f44/representationdetails/55438ac89b989a05172d0d77/"
 +++
 
-
+Line data includes the network of both streets with bike lanes and streets considered bicycle-friendly. Also known as the bicycle network. 

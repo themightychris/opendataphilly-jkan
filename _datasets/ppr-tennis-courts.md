@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Displays the locations of tennis courts located within properties maintained by Philadelphia Parks and Recreation (PPR)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-tennis-courts"
@@ -45,4 +44,4 @@ name = "Tennis Courts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5ce2faa71f71bc045f20aac7/representationdetails/5ce2faa91f71bc045f20aade/"
 +++
 
-
+Displays the locations of tennis courts located within properties maintained by Philadelphia Parks and Recreation (PPR).

@@ -5,12 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "PublicHealthInfo@phila.gov"
 maintainer_email = "PublicHealthInfo@phila.gov"
 metadata_modified = "2026-12-15"
-notes = """
-***COVID datasets are now a snapshot in time from 2020 - December 2024. ***\r
-\r
-**For greatest accuracy, please use the latest dataset for all analysis and reporting as opposed to any data you downloaded prior to September 29, 2020. All datasets now reflect counts from test collection dates instead of the previously displayed result dates.  These changes will adjust, for example, the count of cases for each day. PDPH has also added 376 confirmed COVID-19 cases (positive tests) that were previously missing from the data.**\r
-\r
-Deidentified, aggregate datasets showing COVID deaths by date, zip, race, or age. You can [find COVID cases datasets here](https://www.opendataphilly.org/datasets/covid-tests-and-cases). To protect the confidentiality of residents, PDPH suppresses the exact data for any categories that have less than 6 counts (i.e. of cases or fatalities)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "covid-deaths"
@@ -100,4 +94,8 @@ name = "2020 - 2024 COVID Deaths by Age (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5eb30f62d4c4600016078aad/representationdetails/5ed10dcbfcaa5a001553c1d4?ref=ref%3Dview_280_search%253Dcovid%252520deaths%2526view_280_page%253D1"
 +++
 
+***COVID datasets are now a snapshot in time from 2020 - December 2024. ***
 
+**For greatest accuracy, please use the latest dataset for all analysis and reporting as opposed to any data you downloaded prior to September 29, 2020. All datasets now reflect counts from test collection dates instead of the previously displayed result dates.  These changes will adjust, for example, the count of cases for each day. PDPH has also added 376 confirmed COVID-19 cases (positive tests) that were previously missing from the data.**
+
+Deidentified, aggregate datasets showing COVID deaths by date, zip, race, or age. You can [find COVID cases datasets here](https://www.opendataphilly.org/datasets/covid-tests-and-cases). To protect the confidentiality of residents, PDPH suppresses the exact data for any categories that have less than 6 counts (i.e. of cases or fatalities).

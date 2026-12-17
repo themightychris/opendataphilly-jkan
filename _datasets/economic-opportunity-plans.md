@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Nicholas Jann"
 maintainer_email = "nicholas.jann@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Economic Opportunity Plans (EOP)"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "economic-opportunity-plans"
@@ -69,4 +68,4 @@ name = "EOP - OHCD and PIDC (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543868020583086178c4f70/representationdetails/5579da6b992642d1459eb47b/"
 +++
 
-
+Economic Opportunity Plans (EOP)

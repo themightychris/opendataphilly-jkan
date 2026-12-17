@@ -7,7 +7,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-12-13"
 modified = "2026-10-01"
-notes = "The Master file of all District, Charter, and Alternative Schools in operation in the School District. Examples of information within the file include: School code, Publication name, School level, Governance, Career and Technical Education (CTE) Status, etc. There is also a Longitudinal file of all District and Charter Schools from 2001-2002 to 2016-2017."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-lists"
@@ -86,4 +85,4 @@ name = "School Lists - SY 2001-2002 through SY 2016-2017"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/School_List/Longitudinal%20School%20List%20(20171128).xlsx"
 +++
 
-
+The Master file of all District, Charter, and Alternative Schools in operation in the School District. Examples of information within the file include: School code, Publication name, School level, Governance, Career and Technical Education (CTE) Status, etc. There is also a Longitudinal file of all District and Charter Schools from 2001-2002 to 2016-2017.

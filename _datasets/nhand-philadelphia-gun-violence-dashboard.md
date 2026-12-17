@@ -8,7 +8,6 @@ maintainer_email = "nicholas.adam.hand@gmail.com"
 maintainer_link = "https://www.nickhand.dev/"
 metadata_modified = "2026-08-07"
 modified = "R/P1D"
-notes = "An open-source, interactive visualization of shooting incidents in Philadelphia, updated daily with public data from shooting victims, homicides, and court records. Includes a map with locations, heat map, and hot spots as well as graphs and the ability to search by address. The data is available for 2015 to the current year."
 organization = "Volunteer"
 schema = "philadelphia"
 slug = "nhand-philadelphia-gun-violence-dashboard"
@@ -31,4 +30,4 @@ name = "Gun Violence Dashboard Metadata"
 url = "https://www.nickhand.dev/philly-gun-violence-map/about"
 +++
 
-
+An open-source, interactive visualization of shooting incidents in Philadelphia, updated daily with public data from shooting victims, homicides, and court records. Includes a map with locations, heat map, and hot spots as well as graphs and the ability to search by address. The data is available for 2015 to the current year.

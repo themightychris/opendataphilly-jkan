@@ -6,22 +6,6 @@ license = "License Not Specified"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = """
-This interactive series of charts and maps was developed to track Philadelphia's progress toward recoving from the COVID-19 pandemic though business activity metrics. The dashboard is updated on an ongoing basis and covers data from March 2020 to the present. The interactive application includes eleven thematic areas:\r
-\r
- - Delinquency on Bills\r
- - Financial Stability\r
- - Balance of Credit Accounts\r
- - Work Locations by Sector\r
- - Bankruptcy Filings\r
- - Jobs by Sector\r
- - Jobs by Establishment Size\r
- - Wages by Sector\r
- - Consumer Spending at Small Businesses\r
- - Pre-pandemic City and Zip Area Profiles\r
- - Pre-pandemic Business Owner Profiles\r
-\r
-The data can be filtered based on industry, location, size, and gender."""
 organization = "Pew Philadelphia Research and Policy Initiative"
 schema = "philadelphia"
 slug = "philadelphia-business-dashboard"
@@ -42,4 +26,18 @@ name = "Economic Recovery Dashboard Data Methodology"
 url = "https://www.pew.org/-/media/assets/2021/09/pew-philadelphia-business-dashboard-methodology.pdf"
 +++
 
+This interactive series of charts and maps was developed to track Philadelphia's progress toward recoving from the COVID-19 pandemic though business activity metrics. The dashboard is updated on an ongoing basis and covers data from March 2020 to the present. The interactive application includes eleven thematic areas:
 
+ - Delinquency on Bills
+ - Financial Stability
+ - Balance of Credit Accounts
+ - Work Locations by Sector
+ - Bankruptcy Filings
+ - Jobs by Sector
+ - Jobs by Establishment Size
+ - Wages by Sector
+ - Consumer Spending at Small Businesses
+ - Pre-pandemic City and Zip Area Profiles
+ - Pre-pandemic Business Owner Profiles
+
+The data can be filtered based on industry, location, size, and gender.

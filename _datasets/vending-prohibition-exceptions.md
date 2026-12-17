@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "ligisteam@phila.gov"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """A layer providing exceptions to the vending prohibition streets layer as indicated by the City of Philadelphia's legislative process. Features represent streets or intersections whereby the City has made exceptions to certain or all vending restrictions. Specific exception parameters are summarized in the "REMARKS" column and can be found in full detail by accessing specific sections/subsections of the Philadelphia Code."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vending-prohibition-exceptions"
@@ -44,4 +43,4 @@ name = "Vending Prohibition Exceptions (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/63ea7b833a6d260011344674/representationdetails/63ea7b833a6d260011344683/"
 +++
 
-
+A layer providing exceptions to the vending prohibition streets layer as indicated by the City of Philadelphia's legislative process. Features represent streets or intersections whereby the City has made exceptions to certain or all vending restrictions. Specific exception parameters are summarized in the "REMARKS" column and can be found in full detail by accessing specific sections/subsections of the Philadelphia Code.

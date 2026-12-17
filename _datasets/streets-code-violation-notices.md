@@ -7,14 +7,6 @@ maintainer = "Dominick Cassise"
 maintainer_email = "dominick.cassise@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-A code violation notice is issued from the Streets Department when a person has violated one or more codes in the City of Philadelphia or violated one or more Streets Department rules and regulations. A code violation notice (CVN) is a penalty punishable by a fine up to $300.00.\r
-\r
-Addresses have been generalized to the hundred-block level (ie. 1234 Market Street becomes 1200 block of Market Street). Please note that the CVN dataset does not include all CVNs. Some are issued as paper tickets. As of 2018, a reporting system upgrade is underway. Once complete, the City plans to update this information to include all CVNs.\r
-\r
-**Please note that this is a very large dataset. To see all CVNs, download all datasets for all years.** \r
-\r
-**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at CARTO’s SQL API site and in the CARTO guide in the section on making calls to the API.**"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "streets-code-violation-notices"
@@ -251,4 +243,10 @@ name = "Code Violation Notices Metadata"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865120583086178c4ead/"
 +++
 
+A code violation notice is issued from the Streets Department when a person has violated one or more codes in the City of Philadelphia or violated one or more Streets Department rules and regulations. A code violation notice (CVN) is a penalty punishable by a fine up to $300.00.
 
+Addresses have been generalized to the hundred-block level (ie. 1234 Market Street becomes 1200 block of Market Street). Please note that the CVN dataset does not include all CVNs. Some are issued as paper tickets. As of 2018, a reporting system upgrade is underway. Once complete, the City plans to update this information to include all CVNs.
+
+**Please note that this is a very large dataset. To see all CVNs, download all datasets for all years.** 
+
+**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at CARTO’s SQL API site and in the CARTO guide in the section on making calls to the API.**
