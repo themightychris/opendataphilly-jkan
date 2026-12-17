@@ -9,12 +9,13 @@ The `id` of every field is the dataset field it fills (or `resource_<n>_*`
 for a resource). scripts/python/dataset_issue.py reads these generated files
 back to map the headings in an issue body to fields.
 
-GitHub does not document a maximum number of dropdown options. We cap
-dropdowns at MAX_DROPDOWN_OPTIONS ourselves: a list longer than that is
-unusable to scroll through, so it becomes a text input and the value is
-checked against the schema when the bot applies the change. The dataset slug
-(over 450 values, changing all the time) is always a text input for the
-same reason.
+GitHub does not document a maximum number of dropdown options; its form
+validator accepted a 1,000-option dropdown when tested in December 2026. We
+cap dropdowns at MAX_DROPDOWN_OPTIONS ourselves, for usability: a list longer
+than that becomes a text input, and the value is checked against the schema
+when the bot applies the change. The dataset slug is always a text input:
+there are over 450 of them, and listing them would rewrite the update form
+every time a dataset is added.
 """
 import yaml
 
