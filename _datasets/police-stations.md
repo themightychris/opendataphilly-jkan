@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Locations of Police Stations.\r
-\r
-"""
+notes = "Locations of Police Stations."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "police-stations"

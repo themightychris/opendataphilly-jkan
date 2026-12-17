@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Dominick Cassise"
 maintainer_email = "dominick.cassise@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The street nodes layer was developed for use by agencies citywide including PWD, PCPC, Police, BRT, Health, etc. \r
-\r
-"""
+notes = "The street nodes layer was developed for use by agencies citywide including PWD, PCPC, Police, BRT, Health, etc."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-nodes"

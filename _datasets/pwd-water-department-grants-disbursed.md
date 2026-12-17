@@ -9,9 +9,7 @@ metadata_modified = "2026-12-13"
 notes = """
 Collection Process:  This data set reflects the recipients, award amounts, and project sites for grant money disbursed by the Philadelphia Water Department. It includes the Stormwater Management Incentive Program, the Soak It Up! Adoption Program Grant, the Green Acre Retrofit Program, and Business Incentive Program. These grants are funded by the Water Department but managed by separate agencies.\r
 Data Purpose:  This data can be useful for non-commercial properties looking for assistance to reduce their stormwater bill.\r
-Intended Audience:  It can also be useful to community organizations interested in serving as stewards of green infrastructure located in their area. And it can be useful to businesses impacted by PWD projects.\r
-\r
-"""
+Intended Audience:  It can also be useful to community organizations interested in serving as stewards of green infrastructure located in their area. And it can be useful to businesses impacted by PWD projects."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-water-department-grants-disbursed"

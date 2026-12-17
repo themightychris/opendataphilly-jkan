@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Pauline Loughlin"
 maintainer_email = "pauline.loughlin@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Boundaries of Registered Community Organizations (RCO) as established under the City of Philadelphia Zoning Code enacted December 15, 2011 and made effective August 22, 2012.\r
-\r
-"""
+notes = "Boundaries of Registered Community Organizations (RCO) as established under the City of Philadelphia Zoning Code enacted December 15, 2011 and made effective August 22, 2012."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "registered-community-organizations-rco-boundaries"

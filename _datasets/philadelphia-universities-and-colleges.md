@@ -5,11 +5,7 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = """
-The purpose of this dataset is to provide the geographic locations of the college and universities in Philadelphia along with their attribute data attached to each polygon.\r
-\r
-\r
-"""
+notes = "The purpose of this dataset is to provide the geographic locations of the college and universities in Philadelphia along with their attribute data attached to each polygon."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-universities-and-colleges"

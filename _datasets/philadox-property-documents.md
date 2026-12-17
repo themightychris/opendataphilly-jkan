@@ -10,9 +10,7 @@ metadata_modified = "2026-12-13"
 notes = """
 PhilaDox is an online database of documents filed with the City of Philadelphia Department of Records.  It stores contemporary land records, including deeds, sheriff deeds, mortgages, and land titles since 1974. Data is viewable as lists, tables and scanned images of the actual documents. The database is searchable by grantor/grantee names, address, or county record book and page.  Scanned documents can be downloaded as PDFs.\r
 \r
-Full access to PhilaDox records is available with a daily, weekly, monthly, or annual subscription. More limited search for names and address is available for free public access.\r
-\r
-"""
+Full access to PhilaDox records is available with a daily, weekly, monthly, or annual subscription. More limited search for names and address is available for free public access."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadox-property-documents"

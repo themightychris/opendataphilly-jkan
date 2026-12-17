@@ -6,10 +6,7 @@ maintainer = ""
 maintainer_email = ""
 maintainer_phone = "215-686-5259"
 metadata_modified = "2026-12-13"
-notes = """
-The location of primary care health centers.\r
-\r
-"""
+notes = "The location of primary care health centers."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "health-centers"

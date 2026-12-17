@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-15"
-notes = """
-Point data of all First Judicial District of PA courts. Aside from the courts and locations, a main telephone number was added for each court. All information was provided by https://www.courts.phila.gov/locations/\r
-\r
-"""
+notes = "Point data of all First Judicial District of PA courts. Aside from the courts and locations, a main telephone number was added for each court. All information was provided by https://www.courts.phila.gov/locations/"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "courts"

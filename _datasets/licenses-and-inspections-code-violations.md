@@ -11,8 +11,7 @@ Violations issued by the Department of Licenses and Inspections in reference to 
 \r
 **Please note that L&I Violations is a very large dataset. To see all violations, download all datasets for all years.** \r
 \r
-**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**\r
-"""
+**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-code-violations"

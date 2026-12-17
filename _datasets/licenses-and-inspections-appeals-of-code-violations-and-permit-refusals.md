@@ -16,9 +16,7 @@ For more information, please visit https://www.phila.gov/departments/department-
 \r
 The Court Appeals datasets provides details about Appeals that went to court and what the status/results of the court proceedings are. Some Appeal numbers could have multiple appeal types, so those are provided as a dataset below as well. \r
 \r
-The Board Decisions datasets shows the decisions made by the Appeal Boards (LIRB, ZBA, BBS).\r
-\r
-"""
+The Board Decisions datasets shows the decisions made by the Appeal Boards (LIRB, ZBA, BBS)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-appeals-of-code-violations-and-permit-refusals"

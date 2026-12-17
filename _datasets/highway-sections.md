@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Mike Matela"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-This layer delineates the fifty-six sections of the Highway Division of the City of Philadelphia Streets Department. Sections can be aggregated into districts and subdivided into subsections. A Highway Engineer is responsible for each district. The section layer was developed to aid the Highway Division in the planning, organizing, and maintaining of the streets within each of the six districts. Examples of maintenance include: paving, snow removal, concrete maintenance, and the monitoring/repairing of ditches and potholes.\r
-\r
-"""
+notes = "This layer delineates the fifty-six sections of the Highway Division of the City of Philadelphia Streets Department. Sections can be aggregated into districts and subdivided into subsections. A Highway Engineer is responsible for each district. The section layer was developed to aid the Highway Division in the planning, organizing, and maintaining of the streets within each of the six districts. Examples of maintenance include: paving, snow removal, concrete maintenance, and the monitoring/repairing of ditches and potholes."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "highway-sections"

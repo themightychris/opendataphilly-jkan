@@ -6,10 +6,7 @@ maintainer = "Tracy Dandridge"
 maintainer_email = "tracy.dandridge@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1W"
-notes = """
-Department of Records (DOR) Boundaries of real estate property parcels derived from legal recorded deed documents. \r
-\r
-"""
+notes = "Department of Records (DOR) Boundaries of real estate property parcels derived from legal recorded deed documents."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "department-of-records-property-parcels"

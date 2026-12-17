@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-These are commercial corridors, centers, districts, and projects that provide consumer-oriented goods and services, including retail, food and beverage, and personal, professional, and business services. \r
-\r
-"""
+notes = "These are commercial corridors, centers, districts, and projects that provide consumer-oriented goods and services, including retail, food and beverage, and personal, professional, and business services."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "commercial-corridors-of-philadelphia"

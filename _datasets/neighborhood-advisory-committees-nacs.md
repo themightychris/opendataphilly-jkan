@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Portia Egan"
 maintainer_email = "portia.egan@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-DHCD’s Neighborhood Advisory Committee (NAC) Program offers community-based non-profit organizations the opportunity to lead and engage neighborhood residents in activities that support the City’s core objectives.\r
-\r
-"""
+notes = "DHCD’s Neighborhood Advisory Committee (NAC) Program offers community-based non-profit organizations the opportunity to lead and engage neighborhood residents in activities that support the City’s core objectives."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "neighborhood-advisory-committees-nacs"

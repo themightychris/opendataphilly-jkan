@@ -8,9 +8,7 @@ metadata_modified = "2026-12-13"
 notes = """
 This data set shows all fatal crashes and their investigative outcomes from PPD's Accident Investigation Unit (AID) from 1/1/19 to the present. The whole dataset gets refreshed nightly. This means the dataset will show new records the day after the source data has updated.\r
 \r
-__For those conducting analysis, this dataset by PPD and [OTIS' crash data](https://opendataphilly.org/datasets/crashes/) should not be compared, or should be used together cautiously.__ The same crash may show as in different locations between the two datasets since PPD data represent the location of where crashes are initially _reported_ whereas OTIS' crash data involves further investigation to confirm initial reports. If you want to analyze the location of crashes in Philadelphia, use OTIS' dataset. If you want to understand the investigative outcomes of crashes, use the PPD dataset.\r
-\r
-"""
+__For those conducting analysis, this dataset by PPD and [OTIS' crash data](https://opendataphilly.org/datasets/crashes/) should not be compared, or should be used together cautiously.__ The same crash may show as in different locations between the two datasets since PPD data represent the location of where crashes are initially _reported_ whereas OTIS' crash data involves further investigation to confirm initial reports. If you want to analyze the location of crashes in Philadelphia, use OTIS' dataset. If you want to understand the investigative outcomes of crashes, use the PPD dataset."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "fatal-crashes"

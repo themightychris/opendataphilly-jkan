@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Philadelphia streams as mapped by Charles Ellet in 1842 and Previous study of historic streams conducted by PWD.\r
-\r
-"""
+notes = "Philadelphia streams as mapped by Charles Ellet in 1842 and Previous study of historic streams conducted by PWD."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "historic-streams"
