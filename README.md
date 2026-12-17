@@ -13,3 +13,5 @@ A lightweight, backend-free open data portal, powered by Jekyll
 
 
 ## [Adding and editing datasets](docs/datasets.md)
+
+No need to edit files: you can [request a change with an issue](docs/datasets.md#request-a-change-with-an-issue). Open a new issue, pick **Add a dataset** or **Update a dataset**, and a bot opens the pull request for you.
