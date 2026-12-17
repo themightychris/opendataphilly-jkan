@@ -64,5 +64,7 @@ jobs:
       - uses: astral-sh/setup-uv@v7
         with:
           version: "0.11.2"
-      - name: Check the schema lists match the organizations, categories, licenses and areas
+      - name: Check the schema lists and issue forms match the organizations, categories, licenses and areas
         run: uv run scripts/python/sync_dataset_schema.py --check
+      - name: Test the dataset issue form scripts
+        run: uv run --with pytest --with pyyaml pytest -q -p no:cacheprovider scripts/python/tests

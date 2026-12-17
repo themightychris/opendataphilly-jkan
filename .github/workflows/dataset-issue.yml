@@ -1,0 +1,96 @@
+---
+# Turns an "Add a dataset" or "Update a dataset" issue (the forms in
+# .github/ISSUE_TEMPLATE/) into a pull request, and posts the result and a
+# check of the dataset's links on the issue. Editing the issue runs it again
+# and updates the same pull request. See docs/datasets.md.
+#
+# The issue title and body are untrusted. They are never written into a
+# `run:` script: scripts/python/dataset_issue.py reads the body from the
+# event file, and everything else here uses the issue number and values that
+# script has already checked (the slug must match the schema's pattern).
+name: Dataset request
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+concurrency:
+  group: dataset-issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      github.event.issue.state == 'open' &&
+      (contains(github.event.issue.labels.*.name, 'dataset-update') ||
+       contains(github.event.issue.labels.*.name, 'dataset-add'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      BASE: ${{ github.event.repository.default_branch }}
+      OUT: ${{ runner.temp }}/dataset-issue
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+          cache: "npm"
+      - run: npm ci
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.11.2"
+
+      # Commits the change with gitsheets on a fresh branch from the default
+      # branch, so an edited issue always produces one commit.
+      - name: Apply the request
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --create "dataset-issue/$ISSUE"
+          uv run scripts/python/dataset_issue.py run --out "$OUT"
+
+      - name: Open or update the pull request
+        run: |
+          status=$(jq -r .status "$OUT/result.json")
+          comment="$OUT/comment.md"
+          branch="dataset-issue/$ISSUE"
+          pr=$(gh pr list --head "$branch" --base "$BASE" --state open --json url --jq '.[0].url // empty')
+
+          if [ "$status" = "ok" ]; then
+            git push --force origin "HEAD:refs/heads/$branch"
+            title=$(jq -r .pr_title "$OUT/result.json")
+            if [ -n "$pr" ]; then
+              gh pr edit "$pr" --title "$title" --body-file "$OUT/pr-body.md"
+              note="Updated pull request: $pr"
+            else
+              pr=$(gh pr create --head "$branch" --base "$BASE" --title "$title" --body-file "$OUT/pr-body.md")
+              note="Opened pull request: $pr"
+            fi
+            gh issue edit "$ISSUE" --remove-label needs-fix || true
+          else
+            gh issue edit "$ISSUE" --add-label needs-fix
+            note=""
+            if [ -n "$pr" ]; then
+              note="The open pull request ($pr) still has the last version that passed."
+            fi
+          fi
+          { [ -n "$note" ] && printf '%s\n\n' "$note"; cat "$comment"; } > "$OUT/final.md"
+          gh issue comment "$ISSUE" --body-file "$OUT/final.md"
+
+      - name: Report an unexpected failure on the issue
+        if: ${{ failure() }}
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue comment "$ISSUE" --body "The bot hit an unexpected error and could not process this request. A maintainer can see the details in the [workflow run]($RUN_URL)."
