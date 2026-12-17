@@ -10,5 +10,6 @@ vendor
 linters_logs/
 megalinter-reports/
 *.code-workspace
-.claude__pycache__/
+.claude
+__pycache__/
 .pytest_cache/
