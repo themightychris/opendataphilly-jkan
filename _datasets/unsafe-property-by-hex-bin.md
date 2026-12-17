@@ -46,6 +46,7 @@ url = "https://metadata.phila.gov/#home/datasetdetails/69ebac3081ae98ade2769072/
 Count of completed unsafe property complaints aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.
 
 Hex bin information:
+
 - Average area: 1126125 square feet
 - Average side length: 659 feet
 - Average diameter: 1317 feet

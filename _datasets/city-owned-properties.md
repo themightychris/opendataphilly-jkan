@@ -19,5 +19,4 @@ name = "2015 PHDC Land Management"
 url = "https://phl.maps.arcgis.com/apps/webappviewer/index.html?id=2eb44decb9464cb79f2132d1c5883674"
 +++
 
-The application below was a point-in-time analysis and has been archived. It will not receive further updates,   but remains available for reference. This is a web application displaying properties in 2015 owned by the City, PHDC/RDA or other public entities.
-If you're instead looking for an inventory of buildings and other fixed assets owned, leased, or operated by the City, please see the [City Facilities dataset]([https://www.opendataphilly.org/datasets/litter-index] (https://opendataphilly.org/datasets/city-facilities-master-facilities-database/).
+The application below was a point-in-time analysis and has been archived. It will not receive further updates, but remains available for reference. This is a web application displaying properties in 2015 owned by the City, PHDC/RDA or other public entities. If you're instead looking for an inventory of buildings and other fixed assets owned, leased, or operated by the City, please see the [City Facilities dataset]([https://www.opendataphilly.org/datasets/litter-index] (https://opendataphilly.org/datasets/city-facilities-master-facilities-database/).

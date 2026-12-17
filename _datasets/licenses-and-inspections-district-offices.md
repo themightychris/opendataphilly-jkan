@@ -45,6 +45,4 @@ url = "https://metadata.phila.gov/#home/datasetdetails/5d264d8353325f0010bac4de/
 
 Location and contact information for the L&I district offices.
 
-For all L&I data related inquiries contact ligisteam@phila.gov. For all other L&I related services (including eCLIPSE troubleshooting) please contact Philly311:
-*Inside City Limits: 311
-*Outside City Limits: 215-686-8686
+For all L&I data related inquiries contact ligisteam@phila.gov. For all other L&I related services (including eCLIPSE troubleshooting) please contact Philly311: *Inside City Limits: 311 *Outside City Limits: 215-686-8686

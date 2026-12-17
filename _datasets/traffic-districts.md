@@ -73,4 +73,4 @@ name = "Traffic Districts Arcs (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8138f15fcb6c6ed44147/representationdetails/5571b1c8e4fb1d91393c21aa/"
 +++
 
-This layer was developed to aid the Traffic Division in planning, organizing, and maintaining traffic flow within the City of Philadelphia.  Examples include:  the maintenance and placing of stop signs and signals and monitoring street travel direction. 
+This layer was developed to aid the Traffic Division in planning, organizing, and maintaining traffic flow within the City of Philadelphia. Examples include: the maintenance and placing of stop signs and signals and monitoring street travel direction.

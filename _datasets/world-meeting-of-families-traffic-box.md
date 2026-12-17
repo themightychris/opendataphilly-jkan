@@ -43,4 +43,4 @@ name = "Traffic Box (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55d493905b182fd73e3b0428/representationdetails/55d494ecbdffa7cf3e3899a6/"
 +++
 
-Traffic box for the 2015 World Meeting of Families in Philadelphia, PA.  The boundaries and bordering streets were released during a press conference at City Hall on August 5th, 2015.
+Traffic box for the 2015 World Meeting of Families in Philadelphia, PA. The boundaries and bordering streets were released during a press conference at City Hall on August 5th, 2015.

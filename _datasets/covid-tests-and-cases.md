@@ -133,8 +133,8 @@ name = "2020 - 2024 COVID Cases by Race (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5ea725f6890f920015c17af8/representationdetails/5f0db610b084460016abaf14/"
 +++
 
-***COVID datasets are now a snapshot in time from 2020 - December 2024.***
+_**COVID datasets are now a snapshot in time from 2020 - December 2024.**_
 
-**  For greatest accuracy, please use the latest dataset for all analysis and reporting as opposed to any data you downloaded prior to September 29, 2020. All datasets now reflect counts from test collection dates instead of the previously displayed result dates. To keep things clear, the field name in the COVID Outcome by Date files also changed from 'Result_Date' to 'CollectionDate.'  These changes will adjust, for example, the count of cases for each day. PDPH has also added 376 confirmed COVID-19 cases (positive tests) that were previously missing from the data.**
+** For greatest accuracy, please use the latest dataset for all analysis and reporting as opposed to any data you downloaded prior to September 29, 2020. All datasets now reflect counts from test collection dates instead of the previously displayed result dates. To keep things clear, the field name in the COVID Outcome by Date files also changed from 'Result_Date' to 'CollectionDate.' These changes will adjust, for example, the count of cases for each day. PDPH has also added 376 confirmed COVID-19 cases (positive tests) that were previously missing from the data.**
 
-Deidentified, aggregate datasets showing COVID tests by date, zip, and outcome and cases by race, age or sex.  To protect the confidentiality of residents, PDPH suppresses the exact data for any categories that have less than 6 counts (i.e. of tests or fatalities).
+Deidentified, aggregate datasets showing COVID tests by date, zip, and outcome and cases by race, age or sex. To protect the confidentiality of residents, PDPH suppresses the exact data for any categories that have less than 6 counts (i.e. of tests or fatalities).

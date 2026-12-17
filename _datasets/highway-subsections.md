@@ -73,4 +73,4 @@ name = "Highway Subsections - Line (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed44103/representationdetails/5571b1b2e4fb1d91393c2136/?view_287_per_page=25&view_287_page=1"
 +++
 
-The subsection layer was developed to aid the Highway Division in the planning, organizing, and maintaining of the streets within each of the fifty-six sections.  Examples include: paving, snow removal, concrete maintenance, and the monitoring/repairing of ditches and potholes.
+The subsection layer was developed to aid the Highway Division in the planning, organizing, and maintaining of the streets within each of the fifty-six sections. Examples include: paving, snow removal, concrete maintenance, and the monitoring/repairing of ditches and potholes.

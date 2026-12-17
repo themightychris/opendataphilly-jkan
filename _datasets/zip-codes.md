@@ -75,4 +75,4 @@ name = "ZIP Codes - Line (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f813af15fcb6c6ed44153/representationdetails/5571b1cae4fb1d91393c21cc/"
 +++
 
-The purpose of this dataset is to represent the Zip Code areas for the City of Philadelphia.  The edges of Zip Codes are slightly modified for logical and cartographic purposes.
+The purpose of this dataset is to represent the Zip Code areas for the City of Philadelphia. The edges of Zip Codes are slightly modified for logical and cartographic purposes.

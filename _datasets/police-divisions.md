@@ -45,4 +45,4 @@ name = "Police Divisions (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865e20583086178c4ee1/representationdetails/55672e2324fe83ea498f1eb9/"
 +++
 
-Police division boundaries.  Divisions are aggregations of police districts.
+Police division boundaries. Divisions are aggregations of police districts.

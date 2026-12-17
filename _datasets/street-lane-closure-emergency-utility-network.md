@@ -43,4 +43,4 @@ name = "Street Lane Closure EUN (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/555f812af15fcb6c6ed44109/representationdetails/557f3547959b78676555c6d9/?view_287_per_page=25&view_287_page=1"
 +++
 
-This layer shows the Philadelphia Gas Works (PGW) Emergency Utility Network (EUN) with Excavation points.  
+This layer shows the Philadelphia Gas Works (PGW) Emergency Utility Network (EUN) with Excavation points.

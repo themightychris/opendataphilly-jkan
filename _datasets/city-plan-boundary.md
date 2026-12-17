@@ -43,4 +43,4 @@ name = "City Plan Boundary (API)"
 url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/City_Plan_Boundary/FeatureServer/0/query?outFields=*&where=1%3D1"
 +++
 
-This layer was developed to aid the Surveys Division in planning, modifying and referencing the streets within a city plan of the City of Philadelphia.  Examples include:  building new streets, modifying existing streets, or observing current streets.
+This layer was developed to aid the Surveys Division in planning, modifying and referencing the streets within a city plan of the City of Philadelphia. Examples include: building new streets, modifying existing streets, or observing current streets.

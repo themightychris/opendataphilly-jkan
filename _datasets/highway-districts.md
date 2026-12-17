@@ -76,4 +76,4 @@ url = "https://metadata.phila.gov/#home/datasetdetails/555f8128f15fcb6c6ed440ff/
 
 Please note that the dataset below is a snapshot of data captured at one time and does not receive regular updates.
 
-The Highway Districts dataset shows the boundaries of highway districts used for managing maintenance of roads. 
+The Highway Districts dataset shows the boundaries of highway districts used for managing maintenance of roads.

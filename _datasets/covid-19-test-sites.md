@@ -49,8 +49,8 @@ name = "COVID-19 Testing Sites (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5f68a6d5aaef9300168fdf0c/representationdetails/5f68a6d5aaef9300168fdf10/"
 +++
 
-A dataset of COVID-19 testing sites. A dataset of COVID-19 testing sites.
-**If looking for a test, please use the [Testing Sites locator app](https://www.phila.gov/covid-testing-sites/#/)**. You will be asked for identification and will also be asked for health insurance information. Identification will be required to receive a test. If you don’t have health insurance, you may still be able to receive a test by paying out-of-pocket. Some sites may also:
+A dataset of COVID-19 testing sites. A dataset of COVID-19 testing sites. **If looking for a test, please use the [Testing Sites locator app](https://www.phila.gov/covid-testing-sites/#/)**. You will be asked for identification and will also be asked for health insurance information. Identification will be required to receive a test. If you don’t have health insurance, you may still be able to receive a test by paying out-of-pocket. Some sites may also:
+
 - Limit testing to people who meet certain criteria.
 - Require an appointment.
 - Require a referral from your doctor.

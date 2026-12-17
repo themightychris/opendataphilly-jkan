@@ -67,4 +67,4 @@ name = "Playstreet Locations as Road Centerlines  (API)"
 url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/ppr_play_streets_centerline/FeatureServer/0/query?outFields=*&where=1%3D1"
 +++
 
-The streets involved in the PPR Playstreets Program.  This program closes designated streets to traffic so that kids have a safe place to play when school is out. A key feature of the program are the nutritious meals and snacks provided to children. This is important during the summer months when school meals are not available. Two datasets are provided:  one based on the center point of platystreet blocks and one that represents the  road centerline segment (a line).
+The streets involved in the PPR Playstreets Program. This program closes designated streets to traffic so that kids have a safe place to play when school is out. A key feature of the program are the nutritious meals and snacks provided to children. This is important during the summer months when school meals are not available. Two datasets are provided: one based on the center point of platystreet blocks and one that represents the road centerline segment (a line).

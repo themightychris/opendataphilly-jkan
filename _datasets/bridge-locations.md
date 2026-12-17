@@ -43,4 +43,4 @@ name = "Bridge Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8125f15fcb6c6ed440f6/representationdetails/5571b1a6e4fb1d91393c2109/"
 +++
 
-This layer was developed to aid the Bridge Division in maintaining and referencing the bridges of the City of Philadelphia.  Examples include: routing trucks with height and weight restrictions through out the city, maintenance, and obtaining bridge number.
+This layer was developed to aid the Bridge Division in maintaining and referencing the bridges of the City of Philadelphia. Examples include: routing trucks with height and weight restrictions through out the city, maintenance, and obtaining bridge number.

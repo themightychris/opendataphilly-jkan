@@ -75,4 +75,4 @@ name = "Sanitation Districts - Line (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8130f15fcb6c6ed44123/representationdetails/5571b1c0e4fb1d91393c216c/"
 +++
 
-Boundaries of city sanitation districts.  Collection areas are subdivisions of districts.  Districts are aggregated up to Sanitation Areas. 
+Boundaries of city sanitation districts. Collection areas are subdivisions of districts. Districts are aggregated up to Sanitation Areas.

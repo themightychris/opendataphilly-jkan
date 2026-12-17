@@ -39,5 +39,4 @@ url = "https://metadata.phila.gov/#home/datasetdetails/609bdbbeb73ca4001bcbf275/
 
 The City of Philadelphia gives preference to certified local businesses through its Local Business Entity program. This dataset provides a list of currently certified local businesses registered with the City of Philadelphia.
 
-For more information, visit:
-https://www.phila.gov/departments/procurement-department/local-preference/
+For more information, visit: https://www.phila.gov/departments/procurement-department/local-preference/

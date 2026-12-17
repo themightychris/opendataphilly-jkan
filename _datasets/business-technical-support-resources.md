@@ -49,4 +49,4 @@ name = "Business Support (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/63a5df407c825c001258de37/representationdetails/63a5df407c825c001258de49/"
 +++
 
-Services and support available to businesses in Philadelphia. 
+Services and support available to businesses in Philadelphia.

@@ -45,5 +45,5 @@ name = "Street Centerlines (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8133f15fcb6c6ed44132/representationdetails/556dd4da3da941e307401194/"
 +++
 
-Used citywide as base layer for many purposes/applications. The street centerline is available for reference purposes only and does not represent exact engineering specifiactions. The Philadelphia Streets Department makes no guarantees as to the accuracy of the layer. Associated tables can be found here: https://www.opendataphilly.org/datasets/street-place-names  
-https://www.opendataphilly.org/datasets/street-name-alias-list 
+Used citywide as base layer for many purposes/applications. The street centerline is available for reference purposes only and does not represent exact engineering specifiactions. The Philadelphia Streets Department makes no guarantees as to the accuracy of the layer. Associated tables can be found here: https://www.opendataphilly.org/datasets/street-place-names\
+https://www.opendataphilly.org/datasets/street-name-alias-list

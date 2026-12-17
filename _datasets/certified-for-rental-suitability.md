@@ -43,4 +43,4 @@ name = "Rental Suitability (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/6282b049d70d0e0022890ec2/"
 +++
 
-Properties that have applied and been approved as suitable for renting. 
+Properties that have applied and been approved as suitable for renting.

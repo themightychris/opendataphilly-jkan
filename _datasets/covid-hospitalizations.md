@@ -112,6 +112,6 @@ name = "2020 - 2024 COVID Hospitalizations by Sex (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5efb5dc2bec0b10015172d9b/representationdetails/5efcee5029365900154eb2f6/"
 +++
 
-***COVID datasets are now a snapshot in time from 2020 - December 2024.***
+_**COVID datasets are now a snapshot in time from 2020 - December 2024.**_
 
- A break down by census categories of the hospitalizations to date within the city limits.
+A break down by census categories of the hospitalizations to date within the city limits.

@@ -32,4 +32,4 @@ name = "Municipal Waste Operations Text Metadata"
 url = "http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=MunicipalWasteOperations2026_10.xml"
 +++
 
-Data includes point-locations and names of Municipal Waste Operations, or a PA Department of Environmental Protection primary facility type related to the Waste Management Municipal Waste Program. Related subtypes included are composting facilities, abandoned landfills, active landfills, and transfer stations.  Originally released in 2006.  Updated quarterly.
+Data includes point-locations and names of Municipal Waste Operations, or a PA Department of Environmental Protection primary facility type related to the Waste Management Municipal Waste Program. Related subtypes included are composting facilities, abandoned landfills, active landfills, and transfer stations. Originally released in 2006. Updated quarterly.

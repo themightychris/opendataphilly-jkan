@@ -43,4 +43,4 @@ name = "Non-Thru Streets for Trucks (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f812cf15fcb6c6ed44113/representationdetails/5571b1b9e4fb1d91393c214d/?view_287_page=1&view_287_per_page=25"
 +++
 
-To map streets with no through trucks in the City of Philadelphia. 
+To map streets with no through trucks in the City of Philadelphia.

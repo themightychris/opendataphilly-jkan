@@ -43,4 +43,4 @@ name = "Center City Business Improvement District (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/557aed5d4d72efc5445ab0c1/representationdetails/557f30e0c579ea311699bb41/"
 +++
 
-Center City District encompasses 120 blocks and more than 4500 individual properties. The mission is to keep Center City clean, safe, and fun.  CCD also makes phyiscal improvements to center city by installing and maintain lighting, signs, banners trees and landscape.
+Center City District encompasses 120 blocks and more than 4500 individual properties. The mission is to keep Center City clean, safe, and fun. CCD also makes phyiscal improvements to center city by installing and maintain lighting, signs, banners trees and landscape.

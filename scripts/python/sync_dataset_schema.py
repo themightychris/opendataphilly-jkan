@@ -34,7 +34,7 @@ SHEET_HEADER = """\
 SHEET_CONFIG = {
     "root": "_datasets",
     "path": "${{ slug }}",
-    "format": {"type": "markdown", "body": "notes", "normalize": False},
+    "format": {"type": "markdown", "body": "notes"},
 }
 
 

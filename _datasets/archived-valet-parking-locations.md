@@ -32,4 +32,4 @@ name = "Valet Parking Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/556dfd72b80630b12e5de299/"
 +++
 
-Data is from 2015 and does not currently receive any updates. 
+Data is from 2015 and does not currently receive any updates.

@@ -25,5 +25,4 @@ name = "Indego Bikeshare Stations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555a509d0ae7565761d9578c/representationdetails/5592d91f57efad1c29b97937/"
 +++
 
-Data relating to the Indego BikeShare program, including station locations and the number of available bikes. More information about the program is available at:
-https://www.rideindego.com/about/data/
+Data relating to the Indego BikeShare program, including station locations and the number of available bikes. More information about the program is available at: https://www.rideindego.com/about/data/

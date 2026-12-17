@@ -33,7 +33,10 @@ links, lists and **bold** work.
 - Each `[[resources]]` block is one download link. Add another block for
   another link.
 - Everything after the closing `+++` is the description, `notes`. It is
-  still a required field, checked like the others.
+  still a required field, checked like the others. gitsheets writes it in
+  one standard Markdown layout: each paragraph on one line, `-` for list
+  items, `_italic_` and `**bold**`. A description saved by hand in another
+  layout is tidied the next time gitsheets writes that record.
 - Text goes in double quotes. Lists go in square brackets.
 - Dates are text in quotes, `"YYYY-MM-DD"`. `modified` may also be a
   repeat interval such as `"R/P1D"` (daily).
