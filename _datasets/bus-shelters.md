@@ -4,7 +4,8 @@ category = ["Public Safety", "Transportation"]
 license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
-metadata_modified = "2026-08-27"
+metadata_modified = "2026-12-17"
+modified = "2026-12-16"
 notes = "This is a point dataset of bus transit shelters installed and maintained by the City of Philadelphia, in partnership with Intersection Media."
 organization = "City of Philadelphia"
 schema = "philadelphia"
@@ -37,6 +38,12 @@ url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/bus_tra
 format = "HTML"
 name = "Bus Shelters (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/66280c993fb90f002972f51b/representationdetails/66280c993fb90f002972f546/"
+
+[[resources]]
+description = "Map preview and item details"
+format = "HTML"
+name = "Bus Shelters (ArcGIS item page)"
+url = "https://www.arcgis.com/home/item.html?id=c2dfc18b429049e5aa4e9afdbebd3c3f"
 +++
 
 
