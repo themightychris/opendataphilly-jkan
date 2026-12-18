@@ -158,6 +158,12 @@ twittercard:
 opengraph:
   enabled: true
 
+# jekyll-gitsheets (Gemfile, jekyll_plugins group) reads the gitsheets sheets
+# declared in .gitsheets/. CI checks records with the gitsheets CLI;
+# `validate: true` here would also check them at build time.
+gitsheets:
+  content: false # a record's markdown body is its body field only (page.notes, page.description)
+
 # Plugins
 plugins:
   - "jekyll-github-metadata"
