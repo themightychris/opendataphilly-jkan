@@ -6,14 +6,6 @@ license = "License Not Specified"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-15"
-notes = """
-Late last year, the City of Philadelphia began posting online certain data about civilian complaints against the Philadelphia Police Department. The City will only make these data available on a five-year rolling basis, however. The Declaration's Philadelphia Police Accountability Project will be hosting a publicly available archive of the same data to provide Philadelphia residents with a fuller picture of police discipline without five year limits.\r
-\r
-The Complaints Against Police archived data include the allegations in each separate complaint. The CAP Complainants archived data include details about individuals filing complaints. The CAP Findings archived data include the final disposition of complaints.\r
-\r
-The City updates the CAP data once per month. The months on the resources below indicate the month that the files in question were uploaded by the City. In other words, the file labeled "Complaints Against Police March 2018 Data" was uploaded by the City in March 2018 before being replaced the next month.\r
-\r
-The original data are available here: https://www.opendataphilly.org/datasets/complaints-against-police"""
 organization = "Philly Declaration"
 schema = "philadelphia"
 slug = "philadelphia-police-complaint-archive"
@@ -62,4 +54,10 @@ name = "Corrected CAP Complainants July 2018 Data"
 url = "https://github.com/PhillyDeclaration/Philadelphia-Police-Accountability-Project/blob/master/ppd_complaint_complainants_7-18_corrected.csv"
 +++
 
+Late last year, the City of Philadelphia began posting online certain data about civilian complaints against the Philadelphia Police Department. The City will only make these data available on a five-year rolling basis, however. The Declaration's Philadelphia Police Accountability Project will be hosting a publicly available archive of the same data to provide Philadelphia residents with a fuller picture of police discipline without five year limits.
 
+The Complaints Against Police archived data include the allegations in each separate complaint. The CAP Complainants archived data include details about individuals filing complaints. The CAP Findings archived data include the final disposition of complaints.
+
+The City updates the CAP data once per month. The months on the resources below indicate the month that the files in question were uploaded by the City. In other words, the file labeled "Complaints Against Police March 2018 Data" was uploaded by the City in March 2018 before being replaced the next month.
+
+The original data are available here: https://www.opendataphilly.org/datasets/complaints-against-police

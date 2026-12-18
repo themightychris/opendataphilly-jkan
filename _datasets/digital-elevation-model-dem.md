@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "A digital elevation model (DEM) is a 3D representation of the Earth's surface, created from terrain elevation data. These DEMs were generated from LiDAR and LAS data was gathered for the City of Philadelphia"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "digital-elevation-model-dem"
@@ -80,4 +79,4 @@ name = "2008 DEM (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/569582e508cf5d0714accfe2/representationdetails/569582e608cf5d0714accfe4/"
 +++
 
-
+A digital elevation model (DEM) is a 3D representation of the Earth's surface, created from terrain elevation data. These DEMs were generated from LiDAR and LAS data was gathered for the City of Philadelphia

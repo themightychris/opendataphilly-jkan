@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "A list of hospitals and their location in Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-hospitals"
@@ -45,4 +44,4 @@ name = "Philadelphia Hospitals (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867420583086178c4f38/representationdetails/55438ac29b989a05172d0d6e/"
 +++
 
-
+A list of hospitals and their location in Philadelphia.

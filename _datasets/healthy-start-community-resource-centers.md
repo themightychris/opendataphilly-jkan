@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Street location, hours and contact information of PDPH-affiliated HealthyStart Community Resource Centers."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "healthy-start-community-resource-centers"
@@ -44,4 +43,4 @@ name = "Healthy Start CRCs (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5554b3df944fa99e45287063/representationdetails/555d6294f9ee802a10006faf/"
 +++
 
-
+Street location, hours and contact information of PDPH-affiliated HealthyStart Community Resource Centers.

@@ -4,7 +4,6 @@ category = ["Boundaries", "Parks / Recreation"]
 license = "City of Philadelphia License"
 maintainer_email = "ppr.gis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Polygon boundaries of PPR's Operations district boundaries as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-ops-districts"
@@ -43,4 +42,4 @@ name = "Current PPR Program Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6a3d99595473a30ca3d105f7/representationdetails/6a3d99595473a30ca3d1060c/"
 +++
 
-
+Polygon boundaries of PPR's Operations district boundaries as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff.

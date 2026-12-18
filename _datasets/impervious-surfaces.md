@@ -7,7 +7,6 @@ maintainer = "Brian Ivey"
 maintainer_email = "brian.ivey@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = "This is one of the planimetric coverages developed as part of the aerial survey project of 1996 and updated using new aerial photography collected between 25 March 2004 and 23 April 2004."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "impervious-surfaces"
@@ -41,4 +40,4 @@ name = "Impervious Surfaces (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543868720583086178c4f88/representationdetails/55438ada9b989a05172d0d91/"
 +++
 
-
+This is one of the planimetric coverages developed as part of the aerial survey project of 1996 and updated using new aerial photography collected between 25 March 2004 and 23 April 2004.

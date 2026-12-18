@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The data is used to determine the day of sanitation collection (rubbish and recycling) for a given location and set of households in the City of Philadelphia.  The file is also used to aggregate data such as households, tonnage, and mileage.\r
-\r
-This polygon layer has an accompanying arc layer. Certain arcs in the arc layer contain data signifying information relating it to the polygon layer. It can tell you if both sides of the arc belong to one of the bounding polygons.  All the arcs, including those with no boundary info, have naming attributes for labeling the polygon borders. """
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "sanitation-collection-day-boundary"
@@ -77,4 +73,6 @@ name = "Sanitation Collection - Line (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f812ff15fcb6c6ed44120/representationdetails/5571b1c0e4fb1d91393c216b/"
 +++
 
+The data is used to determine the day of sanitation collection (rubbish and recycling) for a given location and set of households in the City of Philadelphia.  The file is also used to aggregate data such as households, tonnage, and mileage.
 
+This polygon layer has an accompanying arc layer. Certain arcs in the arc layer contain data signifying information relating it to the polygon layer. It can tell you if both sides of the arc belong to one of the bounding polygons.  All the arcs, including those with no boundary info, have naming attributes for labeling the polygon borders. 

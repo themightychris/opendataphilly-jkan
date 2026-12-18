@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Jerome Lomax"
 maintainer_email = "jerome.lomax@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "These datasets show job classification and pay ranges details about Civil Service positions approved by the Civil Service commission and Administrative board."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "civil-service-positions-details"
@@ -50,4 +49,4 @@ name = "Pay Ranges (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/62fe7bbd4fc5860021be5c87/representationdetails/630651053330120025907856/"
 +++
 
-
+These datasets show job classification and pay ranges details about Civil Service positions approved by the Civil Service commission and Administrative board.

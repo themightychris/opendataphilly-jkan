@@ -5,10 +5,6 @@ created = "2016-04-21"
 license = "City of Philadelphia License"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-15"
-notes = """
-Police investigations of pedestrians and vehicles from the Philadelphia Police Department. Provides details related to the location of the investigation, type of investigation, demographics of the individual investigated, and the actions taken.\r
-\r
-**Please note that this is a large dataset and therefore CSV and SHP files might give an error when you try to download them. If possible, use the API link below, instead of CSV/SHP formats, to access the data. If you can't use the API and you have trouble downloading the full CSV or SHP files, we split up the datasets by year. Please be sure to download data for all of the years to see the full dataset. You can learn more about how to use the API at [Carto's SQL API site](https://carto.com/developers/sql-api/) and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vehicle-pedestrian-investigations"
@@ -275,4 +271,6 @@ name = "2014 Vehicle & Pedestrian Inv. (SHP)"
 url = "https://phl.carto.com/api/v2/sql?filename=car_ped_stops&format=shp&skipfields=cartodb_id&q=SELECT * FROM car_ped_stops WHERE datetimeoccur >= '2014-01-01' AND datetimeoccur < '2015-01-01'"
 +++
 
+Police investigations of pedestrians and vehicles from the Philadelphia Police Department. Provides details related to the location of the investigation, type of investigation, demographics of the individual investigated, and the actions taken.
 
+**Please note that this is a large dataset and therefore CSV and SHP files might give an error when you try to download them. If possible, use the API link below, instead of CSV/SHP formats, to access the data. If you can't use the API and you have trouble downloading the full CSV or SHP files, we split up the datasets by year. Please be sure to download data for all of the years to see the full dataset. You can learn more about how to use the API at [Carto's SQL API site](https://carto.com/developers/sql-api/) and in the [Carto guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**

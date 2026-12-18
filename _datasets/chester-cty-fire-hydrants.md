@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2026-10-26"
-notes = "Chester County Fire Hydrants"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-fire-hydrants"
@@ -37,4 +36,4 @@ name = "Fire Hydrants (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/c4844c06f3fb4d5eac75be26a7603780_0/about"
 +++
 
-
+Chester County Fire Hydrants

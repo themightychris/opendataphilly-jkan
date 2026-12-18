@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "maps@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "If looking for current information, please use the [https://opendataphilly.org/datasets/complaints-against-police/](latest Complaints Against Police datasets). The datasets below show historical information about Complaints filed with the Police Advisory Commission, when it was in operation, against Philadelphia Police officers. The information came directly from Police Advisory Commission Complaint Database."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "2009-2012-police-advisory-commission-complaints"
@@ -46,4 +45,4 @@ name = "PAC Complaints (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867220583086178c4f2f/representationdetails/55438abc9b989a05172d0d64/"
 +++
 
-
+If looking for current information, please use the [https://opendataphilly.org/datasets/complaints-against-police/](latest Complaints Against Police datasets). The datasets below show historical information about Complaints filed with the Police Advisory Commission, when it was in operation, against Philadelphia Police officers. The information came directly from Police Advisory Commission Complaint Database.

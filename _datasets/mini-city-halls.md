@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-17"
-notes = "Facilitated by the Mayor's Office of Community Engagement, Mini City Halls are community spaces throughout the City - located in each of the 10 Council Districts, where constituents can receive assistance on a range of city services."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "mini-city-halls"
@@ -44,4 +43,4 @@ name = "Mini City Halls Locations (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/68c022a767290502ffa66e3e/representationdetails/68c022a867290502ffa66e4e/"
 +++
 
-
+Facilitated by the Mayor's Office of Community Engagement, Mini City Halls are community spaces throughout the City - located in each of the 10 Council Districts, where constituents can receive assistance on a range of city services.

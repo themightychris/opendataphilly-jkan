@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "City Council Districts for a variety of different years."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "city-council-districts"
@@ -134,4 +133,4 @@ name = "City Council Districts - 1990 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/557f30c4dcec614c29ce8b67/representationdetails/55438ad09b989a05172d0d83/"
 +++
 
-
+City Council Districts for a variety of different years.

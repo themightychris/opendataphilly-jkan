@@ -8,7 +8,6 @@ maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
 modified = "R/P6M"
-notes = "Stop summary files represent average daily ridership at the stop level over the course of the relevant period. Trolley ridership data was generated using automatic passenger counters (APCs). Bus data is calculated from a variety of sources depending on the route and year. The bus data files represent average daily fall ridership from 2014 – present. Accurate weekend bus data was not available until 2017 at which point SEPTA had more widespread APC coverage. No bus data is available for Fall 2020 due to a malware attack. APC bus data was also not available for articulated vehicles and the Boulevard Direct from August 2020 through February 2022 due to the malware attack. Some data excludes 2020 and 2021 due to COVID"
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-ridership-statistics"
@@ -257,4 +256,4 @@ name = "Bus Stop Summary - Fall 2014 (CSV)"
 url = "https://opendata.arcgis.com/api/v3/datasets/71c9d81696114783bc0f45edbbf2dbd6_0/downloads/data?format=csv&spatialRefId=3857"
 +++
 
-
+Stop summary files represent average daily ridership at the stop level over the course of the relevant period. Trolley ridership data was generated using automatic passenger counters (APCs). Bus data is calculated from a variety of sources depending on the route and year. The bus data files represent average daily fall ridership from 2014 – present. Accurate weekend bus data was not available until 2017 at which point SEPTA had more widespread APC coverage. No bus data is available for Fall 2020 due to a malware attack. APC bus data was also not available for articulated vehicles and the Boulevard Direct from August 2020 through February 2022 due to the malware attack. Some data excludes 2020 and 2021 due to COVID

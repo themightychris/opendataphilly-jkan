@@ -5,7 +5,8 @@ path = "${{ slug }}"
 
 [gitsheet.format]
 type = "markdown"
-body = "body"
+body = "notes"
+normalize = false # for this move only: keep each body byte for byte
 
 # The record's shape. scripts/python/sync_dataset_schema.py keeps its
 # license and area lists in step with the site.

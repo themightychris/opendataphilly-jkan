@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Dataset with the contact information for Housing Counseling Agencies, Neighborhood Advisory Committees, and Neighborhood Energy Centers.\r
-\r
-."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "neighborhood-resources"
@@ -47,4 +43,6 @@ name = "Neighborhood Resources (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5e62aa9a455613001756d098/representationdetails/5e62aa9b455613001756d09c/"
 +++
 
+Dataset with the contact information for Housing Counseling Agencies, Neighborhood Advisory Committees, and Neighborhood Energy Centers.
 
+.

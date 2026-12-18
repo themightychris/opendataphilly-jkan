@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Philly Stat 360"
 maintainer_email = "henry.bernberg@phila.gov"
 metadata_modified = "2026-12-15"
-notes = "This is the H3 (https://h3geo.org/) hex grid covering Philadelphia. H3 indexes points and shapes into a hexagonal grid. It is meant to be used as a standardized grid for aggregating data at different resolutions. Grids exist for resolution levels 7 to 10. Any cells that overlap the city limits were included."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "hex-grids"
@@ -135,4 +134,4 @@ name = "H3 hex grid r10 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6814cc6c2a310602e8549615/representationdetails/6814cd2f9d4149030513bf68/"
 +++
 
-
+This is the H3 (https://h3geo.org/) hex grid covering Philadelphia. H3 indexes points and shapes into a hexagonal grid. It is meant to be used as a standardized grid for aggregating data at different resolutions. Grids exist for resolution levels 7 to 10. Any cells that overlap the city limits were included.

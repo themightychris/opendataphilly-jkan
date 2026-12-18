@@ -7,7 +7,6 @@ maintainer = "ligisteam@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = "Address, date of abatement, and more for properties that have been cleaned and sealed by the L&I Clean & Seal Unit."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-clean-and-seal"
@@ -52,4 +51,4 @@ name = "L&I Clean and Seal (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543ca725c4ae4cd66d3ff68/representationdetails/5e9875c5e5e4450016073dd3/"
 +++
 
-
+Address, date of abatement, and more for properties that have been cleaned and sealed by the L&I Clean & Seal Unit.

@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-15"
-notes = """
-Retailers apply for a tobacco permit through an online application system, entering name, address, and other relevant business information. These data are cleaned and stored in a database maintained by the Department of Public Health.\r
-\r
-A related dataset is the [Tobacco-Free School Zones](https://www.opendataphilly.org/datasets/tobacco-free-school-zones)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "tobacco-retailer-permits"
@@ -47,4 +43,6 @@ name = "Tobacco Retailer Permits (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5db340d6b0726100151aa15c/representationdetails/5db340d7b0726100151aa162/"
 +++
 
+Retailers apply for a tobacco permit through an online application system, entering name, address, and other relevant business information. These data are cleaned and stored in a database maintained by the Department of Public Health.
 
+A related dataset is the [Tobacco-Free School Zones](https://www.opendataphilly.org/datasets/tobacco-free-school-zones).

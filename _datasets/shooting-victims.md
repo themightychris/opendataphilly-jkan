@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "City-wide shooting victims, including Police Officer-involved shootings"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "shooting-victims"
@@ -57,4 +56,4 @@ name = "Shooting Victims (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5719551277d6389f3005a610/representationdetails/5719551277d6389f3005a614/"
 +++
 
-
+City-wide shooting victims, including Police Officer-involved shootings

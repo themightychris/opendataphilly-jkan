@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Office of Clean & Green Initiatives perform two 13-week Citywide Intergovernmental Cleaning events a year. The event includes 13 (or more) City agencies, Departments and partners working together to clean the City of Quality of Life issues."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "citywide-cleaning-program"
@@ -44,4 +43,4 @@ name = "Citywide Cleaning Program Tasks (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6917689526eaa11f9bd24a7c/representationdetails/6917689526eaa11f9bd24a8a/"
 +++
 
-
+The Office of Clean & Green Initiatives perform two 13-week Citywide Intergovernmental Cleaning events a year. The event includes 13 (or more) City agencies, Departments and partners working together to clean the City of Quality of Life issues.

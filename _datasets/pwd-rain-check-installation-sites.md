@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Rain Check is a Philadelphia Water Department program that helps residents manage stormwater and beautify their homes."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-rain-check-installation-sites"
@@ -44,4 +43,4 @@ name = "Rain Check Installation Sites (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5617d44a99b28d6875595bee/representationdetails/561805edf061d8707502e48a/"
 +++
 
-
+Rain Check is a Philadelphia Water Department program that helps residents manage stormwater and beautify their homes.

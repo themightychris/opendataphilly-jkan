@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This point layer contains the locations of PrEP providers in the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "prep-providers"
@@ -44,4 +43,4 @@ name = "PrEP Providers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5bc5139052f3553adb2f162c/representationdetails/5bc5139652f3553adb2f1634/"
 +++
 
-
+This point layer contains the locations of PrEP providers in the City of Philadelphia.

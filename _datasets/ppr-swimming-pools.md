@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The location of swimming pools in Philadelphia run by Parks and Recreation."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-swimming-pools"
@@ -44,4 +43,4 @@ name = "PPR Swimming Pools (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5d35e6b36d677c001141e1f3/representationdetails/5d35e6b46d677c001141e1f7/"
 +++
 
-
+The location of swimming pools in Philadelphia run by Parks and Recreation.

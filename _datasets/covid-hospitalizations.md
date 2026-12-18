@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "PublicHealthInfo@phila.gov"
 maintainer_email = "PublicHealthInfo@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-***COVID datasets are now a snapshot in time from 2020 - December 2024.***\r
-\r
- A break down by census categories of the hospitalizations to date within the city limits."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "covid-hospitalizations"
@@ -116,4 +112,6 @@ name = "2020 - 2024 COVID Hospitalizations by Sex (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5efb5dc2bec0b10015172d9b/representationdetails/5efcee5029365900154eb2f6/"
 +++
 
+***COVID datasets are now a snapshot in time from 2020 - December 2024.***
 
+ A break down by census categories of the hospitalizations to date within the city limits.

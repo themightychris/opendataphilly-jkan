@@ -6,9 +6,6 @@ maintainer = "Dominick Cassise"
 maintainer_email = "dominick.cassise@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = """
-Used citywide as base layer for many purposes/applications. The street centerline is available for reference purposes only and does not represent exact engineering specifiactions. The Philadelphia Streets Department makes no guarantees as to the accuracy of the layer. Associated tables can be found here: https://www.opendataphilly.org/datasets/street-place-names  \r
-https://www.opendataphilly.org/datasets/street-name-alias-list """
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-centerlines"
@@ -48,4 +45,5 @@ name = "Street Centerlines (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8133f15fcb6c6ed44132/representationdetails/556dd4da3da941e307401194/"
 +++
 
-
+Used citywide as base layer for many purposes/applications. The street centerline is available for reference purposes only and does not represent exact engineering specifiactions. The Philadelphia Streets Department makes no guarantees as to the accuracy of the layer. Associated tables can be found here: https://www.opendataphilly.org/datasets/street-place-names  
+https://www.opendataphilly.org/datasets/street-name-alias-list 

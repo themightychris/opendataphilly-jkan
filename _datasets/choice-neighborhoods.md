@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Mark Dodds"
 maintainer_email = "mark.dodds@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD).  It supports locally driven strategies to address struggling neighborhoods with distressed public or HUD-assisted housing through a comprehensive approach to neighborhood transformation. "
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "choice-neighborhoods"
@@ -44,4 +43,4 @@ name = "Choice Neighborhoods (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55808d24dfcdf42045114d25/representationdetails/55808dbff83b8f5a79560eea/"
 +++
 
-
+The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD).  It supports locally driven strategies to address struggling neighborhoods with distressed public or HUD-assisted housing through a comprehensive approach to neighborhood transformation. 

@@ -7,7 +7,6 @@ maintainer = "Build Philly Now"
 maintainer_email = "jon@buildphillynow.org"
 maintainer_link = "https://buildphillynow.org/"
 metadata_modified = "2026-12-16"
-notes = "Build Philly Now is a map and set of trackers for housing and development in Philadelphia. It is built on City open data and adds data that is otherwise hard to reach, such as Zoning Board of Adjustment, Land Bank and permit activity. It shows what can be built on any parcel, summarizes activity by council district, Registered Community Organization (RCO), neighborhood and ward, and compares building and development statistics across areas. A paid version is available, but many of the tools are free and do not require a login."
 organization = "Build Philly Now"
 schema = "philadelphia"
 slug = "build-philly-now"
@@ -59,4 +58,4 @@ name = "Transit-oriented Community Scenarios"
 url = "https://map.buildphillynow.org/toc-map"
 +++
 
-
+Build Philly Now is a map and set of trackers for housing and development in Philadelphia. It is built on City open data and adds data that is otherwise hard to reach, such as Zoning Board of Adjustment, Land Bank and permit activity. It shows what can be built on any parcel, summarizes activity by council district, Registered Community Organization (RCO), neighborhood and ward, and compares building and development statistics across areas. A paid version is available, but many of the tools are free and do not require a login.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children and other pedestrians when they cross streets around school zones."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "school-crossing-guard-locations"
@@ -44,4 +43,4 @@ name = "School Crossing Guards Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8130f15fcb6c6ed44126/representationdetails/570ead5d07ccfaed686d88ca/"
 +++
 
-
+School crossing guard location data is used by Engineers and Public Safety to ensure the safety of children and other pedestrians when they cross streets around school zones.

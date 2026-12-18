@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "For matching and analyzing demographic data collected and compiled by the U.S. Census Bureau & American Community Survey(ACS) to the geography of Census Block Group boundaries within the City of Philadelphia. These boundaries can change every ten years when the decennial census is conducted. Adjusted to City's Standard Boundary Format."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "census-tracts"
@@ -104,4 +103,4 @@ name = "Census Tracts - 1990 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867720583086178c4f47/representationdetails/557aec124f54f30b1472293c/"
 +++
 
-
+For matching and analyzing demographic data collected and compiled by the U.S. Census Bureau & American Community Survey(ACS) to the geography of Census Block Group boundaries within the City of Philadelphia. These boundaries can change every ten years when the decennial census is conducted. Adjusted to City's Standard Boundary Format.

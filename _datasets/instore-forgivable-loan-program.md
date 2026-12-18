@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Contains information about the applicant, business, project, and costs. Used for tracking completed projects; including tracking amounts paid."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "instore-forgivable-loan-program"
@@ -44,4 +43,4 @@ name = "InStore Forgivable Loans (Metadata)"
 url = "https://metadata.phila.gov/#editdatasets/datasetdetails/5543867c20583086178c4f5c/representationdetails/567aef39b7ea7ea14f85bd02/"
 +++
 
-
+Contains information about the applicant, business, project, and costs. Used for tracking completed projects; including tracking amounts paid.

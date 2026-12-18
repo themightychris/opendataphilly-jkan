@@ -5,10 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "epi@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The datasets below have been archived and will not receive further updates, but remain available for reference. The up-to-date and more comprehensive [Neighborhood Food Retail data](https://www.opendataphilly.org/datasets/neighborhood-food-retail) is available and will be updated annually going forward. For those conducting analysis using this data, please be advised that the previous methodology is vastly different from the more recent data, so it would not make sense to compare the two.\r
-\r
-This dataset is derived from the Walkable Access to Healthy Foods in Philadelphia, 2012-2014 report analyses."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "archived-philadelphia-food-access"
@@ -77,4 +73,6 @@ name = "2012-2014 Walkable Access to Healthy Food (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/568d4b3c13d1bebc0c2a2b0f/representationdetails/568d4b3c13d1bebc0c2a2b10/"
 +++
 
+The datasets below have been archived and will not receive further updates, but remain available for reference. The up-to-date and more comprehensive [Neighborhood Food Retail data](https://www.opendataphilly.org/datasets/neighborhood-food-retail) is available and will be updated annually going forward. For those conducting analysis using this data, please be advised that the previous methodology is vastly different from the more recent data, so it would not make sense to compare the two.
 
+This dataset is derived from the Walkable Access to Healthy Foods in Philadelphia, 2012-2014 report analyses.

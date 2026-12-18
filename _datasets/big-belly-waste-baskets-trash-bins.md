@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Big Belly brand waste baskets maintained/collected by the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "big-belly-waste-baskets-trash-bins"
@@ -68,4 +67,4 @@ name = "Big Belly Waste/Trash Bins (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8139f15fcb6c6ed4414f/representationdetails/556de53bcf0e0dca19464e91/"
 +++
 
-
+Big Belly brand waste baskets maintained/collected by the City of Philadelphia.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This layer is dissolved and queried from PWD's internal sewer shed feature class named modelsheds. The polygons in this layer are catchments for sanitary, storm and/or combined sewer flows. These catchments are used in the hydraulic models. Data DevelopmentBase Modelsheds are maintained regularly and delineate waste water and stormwater and combined sewer catchments in Philadelphia. Storm water and waste water pipe flow are analyzed to delineate the shed boundaries."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "combined-sewer-service-area"
@@ -45,4 +44,4 @@ name = "Combined Sewer Service Area (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864220583086178c4e6a/representationdetails/55438a7b9b989a05172d0ce9/"
 +++
 
-
+This layer is dissolved and queried from PWD's internal sewer shed feature class named modelsheds. The polygons in this layer are catchments for sanitary, storm and/or combined sewer flows. These catchments are used in the hydraulic models. Data DevelopmentBase Modelsheds are maintained regularly and delineate waste water and stormwater and combined sewer catchments in Philadelphia. Storm water and waste water pipe flow are analyzed to delineate the shed boundaries.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This layer was developed to aid the Street Lighting Division in planning, referencing, and maintaining the active street poles within the City of Philadelphia.  Examples include: providing information regarding group replacement projects and any individual edits, using tables from layer for billing, and aiding cityworks."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-poles"
@@ -44,4 +43,4 @@ name = "Street Poles (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8135f15fcb6c6ed4413a/representationdetails/5571b1c4e4fb1d91393c2183/"
 +++
 
-
+This layer was developed to aid the Street Lighting Division in planning, referencing, and maintaining the active street poles within the City of Philadelphia.  Examples include: providing information regarding group replacement projects and any individual edits, using tables from layer for billing, and aiding cityworks.

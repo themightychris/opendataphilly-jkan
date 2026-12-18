@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-17"
 modified = "R/P1D"
-notes = "An enforcement action is L&I’s legally authorized intervention to stop unsafe or unlawful activity, require corrective action, and ensure compliance with city codes through notices, orders, fines, or operational restrictions. This datasets represents enforcement actions of the types listed in the metadata related to L&I cases where an investigation has been completed. Enforcement actions can be joined by parentjobid to cases (jobid). Case data contains more detail, including location."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-enforcement-actions"
@@ -32,4 +31,4 @@ name = "L&I Enforcement Actions  (API)"
 url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/enforcement_actions/FeatureServer/0/query?outFields=*&where=1%3D1"
 +++
 
-
+An enforcement action is L&I’s legally authorized intervention to stop unsafe or unlawful activity, require corrective action, and ensure compliance with city codes through notices, orders, fines, or operational restrictions. This datasets represents enforcement actions of the types listed in the metadata related to L&I cases where an investigation has been completed. Enforcement actions can be joined by parentjobid to cases (jobid). Case data contains more detail, including location.

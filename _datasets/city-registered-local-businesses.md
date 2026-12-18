@@ -5,11 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "lbecertification@phila.gov"
 metadata_modified = "2026-12-17"
-notes = """
-The City of Philadelphia gives preference to certified local businesses through its Local Business Entity program. This dataset provides a list of currently certified local businesses registered with the City of Philadelphia.\r
-\r
-For more information, visit:\r
-https://www.phila.gov/departments/procurement-department/local-preference/"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "city-registered-local-businesses"
@@ -42,4 +37,7 @@ name = "City-Registered Local Businesses (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/609bdbbeb73ca4001bcbf275/representationdetails/609bdbbfb73ca4001bcbf279/"
 +++
 
+The City of Philadelphia gives preference to certified local businesses through its Local Business Entity program. This dataset provides a list of currently certified local businesses registered with the City of Philadelphia.
 
+For more information, visit:
+https://www.phila.gov/departments/procurement-department/local-preference/

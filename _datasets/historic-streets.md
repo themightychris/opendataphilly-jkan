@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Mike Matela"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "To map older streets with historical value in the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "historic-streets"
@@ -74,4 +73,4 @@ name = "Historic Streets - Polygon (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8129f15fcb6c6ed44105/representationdetails/5571b1b3e4fb1d91393c2139/"
 +++
 
-
+To map older streets with historical value in the City of Philadelphia.

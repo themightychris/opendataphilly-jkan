@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "OEM"
 maintainer_email = "oem@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Secure vehicle perimeter for the 2015 World Meeting of Families in Philadelphia, PA."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "world-meeting-of-families-secure-vehicle-perimeter"
@@ -44,4 +43,4 @@ name = "WMoF Secure Vehicle Perimeter (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55e0bb7fa08fd3ab7a6bcd25/representationdetails/55e0bc1fa08fd3ab7a6bcd2c/"
 +++
 
-
+Secure vehicle perimeter for the 2015 World Meeting of Families in Philadelphia, PA.

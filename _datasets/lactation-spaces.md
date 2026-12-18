@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "An [app](https://lactation-spaces.phila.gov/) and dataset of lactation spaces owned by the City of Philadelphia available to the public."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "lactation-spaces"
@@ -46,4 +45,4 @@ name = "City-Owned Public Lactation Spaces (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6824df6ea91edf0309d0e025/representationdetails/6824df6ea91edf0309d0e034/"
 +++
 
-
+An [app](https://lactation-spaces.phila.gov/) and dataset of lactation spaces owned by the City of Philadelphia available to the public.

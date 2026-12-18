@@ -5,12 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Jerome Lomax"
 maintainer_email = "jerome.lomax@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The table below shows which job positions have received a waiver from the following residency requirements.\r
-\r
-To get a job with the City, you must fulfill certain residency requirements:\r
--Exempt positions: You must move to Philadelphia within six months after your appointment date.\r
--Civil service positions: you must live in Philadelphia for one year before your appointment date."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "residency-waivers"
@@ -37,4 +31,8 @@ name = "Residency Waivers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/63065d27c87ca20022c50942/representationdetails/63065d27c87ca20022c50951/"
 +++
 
+The table below shows which job positions have received a waiver from the following residency requirements.
 
+To get a job with the City, you must fulfill certain residency requirements:
+-Exempt positions: You must move to Philadelphia within six months after your appointment date.
+-Civil service positions: you must live in Philadelphia for one year before your appointment date.

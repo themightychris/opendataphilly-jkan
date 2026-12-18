@@ -5,7 +5,6 @@ created = "2014-12-08"
 license = "License Not Specified"
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Searchable online database of homes for sale, rent, and not currently on the market, with value estimator, market report, and real-estate trend tool. Users search by location (neighborhood, city, zip code, address) and parameters, such as property specifications, pricing, and keyword. Registration allows for favorite listing saving, customized property e-mail alerts, and other privileges. Users can also access real-estate listing data through an API. "
 organization = "Zillow"
 schema = "philadelphia"
 slug = "zillow-phila-only"
@@ -26,4 +25,4 @@ name = "Zillow API Documentation"
 url = "https://www.zillowgroup.com/developers/"
 +++
 
-
+Searchable online database of homes for sale, rent, and not currently on the market, with value estimator, market report, and real-estate trend tool. Users search by location (neighborhood, city, zip code, address) and parameters, such as property specifications, pricing, and keyword. Registration allows for favorite listing saving, customized property e-mail alerts, and other privileges. Users can also access real-estate listing data through an API. 

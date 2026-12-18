@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "vote@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Certified election results for both primary and general elections."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "election-results"
@@ -43,4 +42,4 @@ name = "Election Results (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6567c3a834e16e001ee12823/representationdetails/6567c3a934e16e001ee1284e/"
 +++
 
-
+Certified election results for both primary and general elections.

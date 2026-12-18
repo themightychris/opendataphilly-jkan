@@ -3,7 +3,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Economy", "Health / Human Services", "Real Estate / Land Records"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-13"
-notes = "The Division of Housing and Community Development (DHCD) provides funding to developers to build and maintain affordable housing units throughout the city. This dataset includes all DHCD-funded housing projects completed since 1994 for which there is data."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "affordable-housing-production"
@@ -42,4 +41,4 @@ name = "Affordable Housing Production 1994 - September 2024 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5d5448e32385b40011d09425/representationdetails/5d5448e42385b40011d09429/"
 +++
 
-
+The Division of Housing and Community Development (DHCD) provides funding to developers to build and maintain affordable housing units throughout the city. This dataset includes all DHCD-funded housing projects completed since 1994 for which there is data.

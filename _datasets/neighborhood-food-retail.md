@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = 'This dataset is derived from the Neighborhood Food Retail in Philadelphia report. The [report, and accompanying online resource gallery](http://foodfitphilly.org/NeighborhoodFoodRetail/), looks at neighborhood availability of "high-produce supply stores” (e.g., supermarkets, produce stores, farmers’ markets) in relation to “low-produce supply stores” (like dollar stores, pharmacies, and convenience stores).'
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "neighborhood-food-retail"
@@ -50,4 +49,4 @@ name = "Neighborhood Food Retail (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/568d4b3c13d1bebc0c2a2b0f/representationdetails/5d4c6e160f63a20011c21727/?view_287_per_page=25&view_287_page=1"
 +++
 
-
+This dataset is derived from the Neighborhood Food Retail in Philadelphia report. The [report, and accompanying online resource gallery](http://foodfitphilly.org/NeighborhoodFoodRetail/), looks at neighborhood availability of "high-produce supply stores” (e.g., supermarkets, produce stores, farmers’ markets) in relation to “low-produce supply stores” (like dollar stores, pharmacies, and convenience stores).

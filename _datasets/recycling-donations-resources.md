@@ -3,7 +3,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Environment", "Health / Human Services"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-13"
-notes = "A dataset of the places to donate or recycle items in Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "recycling-donations-resources"
@@ -48,4 +47,4 @@ name = "Recycling and Donations Resources (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/66d89fdafc703302ea7104ec/"
 +++
 
-
+A dataset of the places to donate or recycle items in Philadelphia.

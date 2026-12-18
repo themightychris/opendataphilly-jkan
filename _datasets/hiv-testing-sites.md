@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This point layer contains the locations of HIV testing sites in the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "hiv-testing-sites"
@@ -44,4 +43,4 @@ name = "HIV Testing Sites (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5bdb18d8ebc0c27822442a83/representationdetails/5bdb18d9ebc0c27822442a8a/"
 +++
 
-
+This point layer contains the locations of HIV testing sites in the City of Philadelphia.

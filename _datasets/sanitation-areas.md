@@ -6,7 +6,6 @@ maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = "Data includes the boundaries for city sanitation areas (which are aggregations of Sanitation Districts)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "sanitation-areas"
@@ -46,4 +45,4 @@ name = "Sanitation Areas (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f812ff15fcb6c6ed4411f/representationdetails/55438a869b989a05172d0d02/"
 +++
 
-
+Data includes the boundaries for city sanitation areas (which are aggregations of Sanitation Districts).

@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2025-03-21"
-notes = "Fire Stations"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-fire-stations"
@@ -37,4 +36,4 @@ name = "Fire Stations (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/5c88d023f9af465e96be8ef2b3486ddd_1/about"
 +++
 
-
+Fire Stations

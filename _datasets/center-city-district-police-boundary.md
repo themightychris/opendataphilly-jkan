@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Center City District (CCD) is a business improvement district. The mission is to keep Center City clean, safe, and fun. CCD also makes phyiscal improvements to center city by installing and maintain lighting, signs, banners trees and landscape. This layer displays their policing boundary."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "center-city-district-police-boundary"
@@ -74,4 +73,4 @@ name = "Center City Business Improvement District Boundary (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/557aed5d4d72efc5445ab0c1/representationdetails/557f30e0c579ea311699bb41/"
 +++
 
-
+The Center City District (CCD) is a business improvement district. The mission is to keep Center City clean, safe, and fun. CCD also makes phyiscal improvements to center city by installing and maintain lighting, signs, banners trees and landscape. This layer displays their policing boundary.

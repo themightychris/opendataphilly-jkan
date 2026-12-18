@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = 'The Philadelphia LandCare layer is an inventory of all vacant parcels that have received the "Clean and Green" stabilization treatment and are currently under maintenance contract with the Pennsylvania Horticultural Society, funded by the City of Philadelphia’s Division of Housing and Community Development. Every spring and fall, additional vacant parcels are stabilized and then added to the maintenance inventory the following year. The parcels in this layer are based off the PARCEL_PWD layer, supplied by the Philadelphia Water Department.'
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "landcare-program"
@@ -44,4 +43,4 @@ name = "Current LandCare Properties (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6500c9581b759d0028f878fc/representationdetails/6500c9581b759d0028f8793a/?view_287_per_page=25&view_287_page=1"
 +++
 
-
+The Philadelphia LandCare layer is an inventory of all vacant parcels that have received the "Clean and Green" stabilization treatment and are currently under maintenance contract with the Pennsylvania Horticultural Society, funded by the City of Philadelphia’s Division of Housing and Community Development. Every spring and fall, additional vacant parcels are stabilized and then added to the maintenance inventory the following year. The parcels in this layer are based off the PARCEL_PWD layer, supplied by the Philadelphia Water Department.

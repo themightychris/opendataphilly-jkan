@@ -3,10 +3,6 @@ area_of_interest = "City of Philadelphia"
 category = ["Education", "Health / Human Services"]
 license = "City of Philadelphia License"
 metadata_modified = "2026-12-15"
-notes = """
-Tobacco-free school zones included in the tobacco retailing regulations. This part of the regulation prohibits new tobacco retailer permits within 500 feet of any K-12 school property parcel. [For more information visit](http://www.phila.gov/health/Commissioner/regulationtobaccoretailing.html)\r
-\r
-A related dataset is the [Tobacco Retailers Permits](https://www.opendataphilly.org/datasets/tobacco-retailer-permits)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "tobacco-free-school-zones"
@@ -75,4 +71,6 @@ name = "Tobacco-Free School Zone Parcels (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5859abdf8e8fe29d46ac503c/representationdetails/5859ac307870b993467f4c91/"
 +++
 
+Tobacco-free school zones included in the tobacco retailing regulations. This part of the regulation prohibits new tobacco retailer permits within 500 feet of any K-12 school property parcel. [For more information visit](http://www.phila.gov/health/Commissioner/regulationtobaccoretailing.html)
 
+A related dataset is the [Tobacco Retailers Permits](https://www.opendataphilly.org/datasets/tobacco-retailer-permits).

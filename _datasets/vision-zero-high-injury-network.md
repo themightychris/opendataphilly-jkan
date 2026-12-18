@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This data contains the High Injury Network. It is derived using spatial data analysis of crash data from the Pennsylvania Department of Transportation."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vision-zero-high-injury-network"
@@ -122,4 +121,4 @@ name = "High Injury Network - 2017 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/59d24a6eb267a12113d99ba8/representationdetails/59d24a70b267a12113d99bae/"
 +++
 
-
+This data contains the High Injury Network. It is derived using spatial data analysis of crash data from the Pennsylvania Department of Transportation.

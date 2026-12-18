@@ -7,12 +7,6 @@ maintainer = "ligisteam@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-All investigations completed on a property with property maintenance violations by an inspector of the Department of Licenses & Inspections.\r
-\r
-**Please note that this is a very large dataset. To see all investigations, download all datasets for all years.** \r
-\r
-**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-case-investigations"
@@ -111,4 +105,8 @@ name = "L&I Case investigations (Metadata) "
 url = "https://metadata.phila.gov/#home/datasetdetails/5543ca785c4ae4cd66d3ff80/representationdetails/5e986970b2c39b001522fb9d/"
 +++
 
+All investigations completed on a property with property maintenance violations by an inspector of the Department of Licenses & Inspections.
 
+**Please note that this is a very large dataset. To see all investigations, download all datasets for all years.** 
+
+**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**

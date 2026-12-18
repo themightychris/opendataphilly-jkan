@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-17"
 modified = "R/P1D"
-notes = "This dataset contains tabular data about dumpsters that are serviced by a licensed business. Dumpsters in this dataset can be joined to dumpster business licenses to obtain the approximate locations of dumpsters."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-dumpsters"
@@ -32,4 +31,4 @@ name = "L&I Dumpsters (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69fdfba5c9020029d9ca5fa4/representationdetails/69fdfba5c9020029d9ca5fb9/"
 +++
 
-
+This dataset contains tabular data about dumpsters that are serviced by a licensed business. Dumpsters in this dataset can be joined to dumpster business licenses to obtain the approximate locations of dumpsters.

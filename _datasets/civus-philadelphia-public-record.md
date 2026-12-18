@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer = "Civus"
 maintainer_link = "https://civus.org/"
 metadata_modified = "2026-12-16"
-notes = "Civus is a searchable, cited repository of Philadelphia's public record. It covers Zoning Board of Adjustment hearing transcripts and decisions, City Council stated meeting and committee hearing transcripts, legislation and roll-call votes, Historical Commission decisions, and Land Bank and Redevelopment Authority board records, linked to properties, people and organizations. Every search result cites its source and its location in that source. See the Coverage page for what each source covers and when it was last refreshed."
 organization = "Civus"
 schema = "philadelphia"
 slug = "civus-philadelphia-public-record"
@@ -52,4 +51,4 @@ name = "Civus Feeds"
 url = "https://civus.org/feeds"
 +++
 
-
+Civus is a searchable, cited repository of Philadelphia's public record. It covers Zoning Board of Adjustment hearing transcripts and decisions, City Council stated meeting and committee hearing transcripts, legislation and roll-call votes, Historical Commission decisions, and Land Bank and Redevelopment Authority board records, linked to properties, people and organizations. Every search result cites its source and its location in that source. See the Coverage page for what each source covers and when it was last refreshed.

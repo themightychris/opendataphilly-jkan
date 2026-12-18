@@ -7,7 +7,6 @@ maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
 modified = "R/P1M"
-notes = "Visual dashboards that describe ridership and performance metrics."
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-dashboards"
@@ -40,4 +39,4 @@ name = "SEPTA Key Performance Indicators (KPIs)"
 url = "https://wwww.septa.org/tracking-progress/"
 +++
 
-
+Visual dashboards that describe ridership and performance metrics.

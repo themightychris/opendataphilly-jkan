@@ -6,9 +6,6 @@ maintainer = "Philly Stat 360"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "2025-04-23"
-notes = """
-Count of Commerce grants aggregated using H3 resolution 9 hex bins for visualization for Philly Stat 360. Commerce grants include: -Philadelphia Business Lending Network Incentive Grant Program -Catalyst Fund -Quality Jobs Program -Fair Chance Hiring Initiative -Neighborhood Funding Stream Program
-Hex bin information: Average area: 1126125 sq feet (0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "commerce-grants-by-hex-bin"
@@ -47,4 +44,5 @@ name = "Commerce Grants by Hex Bin (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69ea312a0196f96b74204895/representationdetails/69ea312a0196f96b742048a9/"
 +++
 
-
+Count of Commerce grants aggregated using H3 resolution 9 hex bins for visualization for Philly Stat 360. Commerce grants include: -Philadelphia Business Lending Network Incentive Grant Program -Catalyst Fund -Quality Jobs Program -Fair Chance Hiring Initiative -Neighborhood Funding Stream Program
+Hex bin information: Average area: 1126125 sq feet (0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet

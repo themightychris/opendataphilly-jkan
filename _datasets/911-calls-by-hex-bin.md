@@ -4,7 +4,6 @@ category = ["Public Safety"]
 license = "City of Philadelphia License"
 maintainer_email = "henry.bernberg@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The number of 911 calls received categorized by priority and aggregated into hex bins. The hex bins have an average side length of 1,743 ft and an area of 0.29 square miles."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "911-calls-by-hex-bin"
@@ -42,4 +41,4 @@ name = "911 Emergency Calls by Hex Bins (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/6759fb2f4d01be031ac17d45/representationdetails/6759fb2f4d01be031ac17d52/"
 +++
 
-
+The number of 911 calls received categorized by priority and aggregated into hex bins. The hex bins have an average side length of 1,743 ft and an area of 0.29 square miles.

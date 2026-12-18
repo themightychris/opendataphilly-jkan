@@ -7,7 +7,6 @@ maintainer = "William Entriken"
 maintainer_email = "phor@phor.net"
 maintainer_link = "https://phor.net/"
 metadata_modified = "2026-12-13"
-notes = "The purpose of this dataset is to report inefficiencies in SEPTA's regional rail train scheduling for use by SEPTA employees and casual train riders. It also documents late trains, which you can use to excuse work lateness."
 organization = "Apps on Phor"
 schema = "philadelphia"
 slug = "phor-septa-train-otp"
@@ -24,4 +23,4 @@ name = "SEPTA Train On-time Performance Dashboard"
 url = "https://apps.phor.net/septa/"
 +++
 
-
+The purpose of this dataset is to report inefficiencies in SEPTA's regional rail train scheduling for use by SEPTA employees and casual train riders. It also documents late trains, which you can use to excuse work lateness.

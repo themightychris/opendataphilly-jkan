@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2025-03-07"
-notes = "Parcels of land, including trails that are owned in-fee by a municipality and are currently open to the public for recreation."
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-municipal-recreation"
@@ -37,4 +36,4 @@ name = "Municipal Recreation (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/60e0672bfaa34ab599cbff96bd85ffcb_0/about"
 +++
 
-
+Parcels of land, including trails that are owned in-fee by a municipality and are currently open to the public for recreation.

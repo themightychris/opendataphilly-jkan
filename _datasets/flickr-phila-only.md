@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer = "Flickr"
 maintainer_link = "https://www.flickr.com/"
 metadata_modified = "2026-12-17"
-notes = "Flick is an online, interactive photo database, where users can search for photographs by thematic descriptors and locations through the mapping application. Thematic descriptors include mood/visual keywords, tags, and account names of photographers, collectors, or other viewers who upload photos to the database. Photo data is also accessible to users through a feed (RSS) that yields recent, exportable photo uploads, and an API. With free registration, users can also upload their own photos, create profiles, edit, comment, and participate in forum/group culture for non-commercial use. Commercial use requires a negotiated agreement."
 organization = "Flickr"
 schema = "philadelphia"
 slug = "flickr-phila-only"
@@ -45,4 +44,4 @@ name = "Flickr (Phila. only)"
 url = "https://www.flickr.com/places/United+States/Pennsylvania/Philadelphia"
 +++
 
-
+Flick is an online, interactive photo database, where users can search for photographs by thematic descriptors and locations through the mapping application. Thematic descriptors include mood/visual keywords, tags, and account names of photographers, collectors, or other viewers who upload photos to the database. Photo data is also accessible to users through a feed (RSS) that yields recent, exportable photo uploads, and an API. With free registration, users can also upload their own photos, create profiles, edit, comment, and participate in forum/group culture for non-commercial use. Commercial use requires a negotiated agreement.

@@ -4,7 +4,6 @@ category = ["Economy", "Health / Human Services"]
 license = "City of Philadelphia License"
 maintainer_email = "Deise.Rodrigues@Phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This dataset tracks usage of the City's language access services through contracts with external vendors for translation and interpretation."
 organization = "City of Philadelphia"
 published = true
 schema = "philadelphia"
@@ -44,4 +43,4 @@ name = "Language Usage (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/634eac83dc2dee002120a9bc/representationdetails/634eac86dc2dee002120a9f3/"
 +++
 
-
+This dataset tracks usage of the City's language access services through contracts with external vendors for translation and interpretation.

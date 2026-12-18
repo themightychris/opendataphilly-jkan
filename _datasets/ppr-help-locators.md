@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Point representations of help locators that provide location information to use when calling for emergency services"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-help-locators"
@@ -44,4 +43,4 @@ name = "PPR Help Locators (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/63f7a3977f13210029c1bba4/representationdetails/63f7a3977f13210029c1bbb5/"
 +++
 
-
+Point representations of help locators that provide location information to use when calling for emergency services

@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Data is from 2015 and does not currently receive any updates. "
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "archived-valet-parking-locations"
@@ -33,4 +32,4 @@ name = "Valet Parking Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/556dfd72b80630b12e5de299/"
 +++
 
-
+Data is from 2015 and does not currently receive any updates. 

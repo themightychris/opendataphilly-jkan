@@ -8,7 +8,6 @@ maintainer_email = "RA-DHICONTACTUS@pa.gov"
 maintainer_phone = "717-782-2448"
 metadata_modified = "2026-12-13"
 modified = "2026-09-01"
-notes = """The PA Nursing Homes dataset includes facilities for people who don't need to  be in a hospital but can't be cared for at home. When possible, efforts were made  to confirm the rooftop location of each nursing home. The accuracy of geocoding is  available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00",  Street="01", Zip Centroid="04", Not geocoded="99")."""
 organization = "PA Department of Health"
 redirect_from = ["/datasets/pa-nursing-homes/"]
 schema = "philadelphia"
@@ -36,4 +35,4 @@ name = "PA Nursing Homes Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_NursingHome202609.xml"
 +++
 
-
+The PA Nursing Homes dataset includes facilities for people who don't need to  be in a hospital but can't be cared for at home. When possible, efforts were made  to confirm the rooftop location of each nursing home. The accuracy of geocoding is  available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00",  Street="01", Zip Centroid="04", Not geocoded="99").

@@ -7,10 +7,6 @@ maintainer = "Philadelphia Historical Commission"
 maintainer_email = "preservation@phila.gov"
 maintainer_link = "https://www.phila.gov/departments/philadelphia-historical-commission/"
 metadata_modified = "2026-12-15"
-notes = """
-Historic sites listed on the Philadelphia Register of Historic Places. Data was updated by the Philadelphia City Planning Commission in July 2017.  The public should confirm a property’s historic status by contacting the Historical Commission at 215-686-7660.\r
-\r
-You can also download a dataset of the [Historic districts](https://www.opendataphilly.org/datasets/philadelphia-registered-historic-districts)."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-registered-historic-properties"
@@ -56,4 +52,6 @@ name = "Philadelphia Registered Historic Sites (API)"
 url = "https://cityofphiladelphia.github.io/carto-api-explorer/#historic_sites_philreg"
 +++
 
+Historic sites listed on the Philadelphia Register of Historic Places. Data was updated by the Philadelphia City Planning Commission in July 2017.  The public should confirm a property’s historic status by contacting the Historical Commission at 215-686-7660.
 
+You can also download a dataset of the [Historic districts](https://www.opendataphilly.org/datasets/philadelphia-registered-historic-districts).

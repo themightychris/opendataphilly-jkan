@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Raw data dump from the PPA including meter/kiosk manufacturer and model, as well as status."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "parking-meter-kiosk-inventory"
@@ -33,4 +32,4 @@ name = "2015 Parking Meter & Kiosk Inventory (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865d20583086178c4edb/representationdetails/55c3c71bea8fa7742f7dd107/"
 +++
 
-
+Raw data dump from the PPA including meter/kiosk manufacturer and model, as well as status.

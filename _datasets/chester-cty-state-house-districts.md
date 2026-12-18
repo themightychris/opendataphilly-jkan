@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2023-01-18"
-notes = "PA State House districts in Chester County for the 2023-2024 session"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-state-house-districts"
@@ -37,4 +36,4 @@ name = "State House Districts (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/27e6abbc8e7d4c249da815c477393e39_0/about"
 +++
 
-
+PA State House districts in Chester County for the 2023-2024 session

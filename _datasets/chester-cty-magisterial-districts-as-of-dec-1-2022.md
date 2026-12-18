@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2026-02-20"
-notes = "District court boundaries and court locations"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-magisterial-districts-as-of-dec-1-2022"
@@ -37,4 +36,4 @@ name = "Magisterial Districts as of Dec. 1, 2022 (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/632b39f3682f471ba864e6f6a382c2d0_2/about"
 +++
 
-
+District court boundaries and court locations

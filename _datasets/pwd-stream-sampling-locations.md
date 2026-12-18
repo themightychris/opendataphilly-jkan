@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Raymond Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Locations where PWD has conducted surface water quality sampling and other types of stream assessments. Sampling activities may include water quality grab sampling, habitat assessment, and sampling of invertebrates, fish and algae from wadeable streams. Not all assessment activities are performed at all sites."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-stream-sampling-locations"
@@ -44,4 +43,4 @@ name = "PWD Stream Sampling Locations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5601853b077169215719b5ce/representationdetails/5618031f275ce6a93cac81be/"
 +++
 
-
+Locations where PWD has conducted surface water quality sampling and other types of stream assessments. Sampling activities may include water quality grab sampling, habitat assessment, and sampling of invertebrates, fish and algae from wadeable streams. Not all assessment activities are performed at all sites.

@@ -8,7 +8,6 @@ maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = "Returns a list of all elevator outages. The API does not require any paramters."
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-elevator-outages"
@@ -24,4 +23,4 @@ name = "SEPTA Elevator Outages API"
 url = "https://www3.septa.org/api/elevator/index.php"
 +++
 
-
+Returns a list of all elevator outages. The API does not require any paramters.

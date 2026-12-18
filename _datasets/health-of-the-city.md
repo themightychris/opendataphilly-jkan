@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Philadelphia Department of Public Health"
 maintainer_email = "epi@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Health of the City report summarizes data on community health in Philadelphia through interactive charts and maps. The Health of the City table contains aggregate metrics on population statistics, social determinants of health, and health outcomes that were used to build this report."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "health-of-the-city"
@@ -44,4 +43,4 @@ name = "Health of the City (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/657b95666b18ff0028b69c59/representationdetails/657b95676b18ff0028b69c84/"
 +++
 
-
+The Health of the City report summarizes data on community health in Philadelphia through interactive charts and maps. The Health of the City table contains aggregate metrics on population statistics, social determinants of health, and health outcomes that were used to build this report.

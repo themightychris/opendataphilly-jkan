@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer = "School District of Philadelphia"
 maintainer_email = "webmaster@philasd.org"
 metadata_modified = "2026-05-03"
-notes = "Enter an address to find the nearest schools"
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-school-finder"
@@ -21,4 +20,4 @@ name = "School Finder"
 url = "https://philasd.explore.avela.org/"
 +++
 
-
+Enter an address to find the nearest schools

@@ -6,7 +6,6 @@ maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 maintainer_phone = "215-686-1577"
 metadata_modified = "2026-12-13"
-notes = "Police district boundaries. A police Captain is responsible for each district. Districts are subdivided into sectors. Several districts are aggregated into divisions."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "police-districts"
@@ -46,4 +45,4 @@ name = "Police Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543866f20583086178c4f24/representationdetails/55438ab79b989a05172d0d5b/"
 +++
 
-
+Police district boundaries. A police Captain is responsible for each district. Districts are subdivided into sectors. Several districts are aggregated into divisions.

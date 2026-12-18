@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Community compost network sites located throughout the City of Philadelphia."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "community-compost-network-site"
@@ -44,4 +43,4 @@ name = "Community Compost Network Site (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/61771d5747d34d0021b05b19/representationdetails/61771d5847d34d0021b05b1d/"
 +++
 
-
+Community compost network sites located throughout the City of Philadelphia.

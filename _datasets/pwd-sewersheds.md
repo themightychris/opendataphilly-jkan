@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Raymond Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "A sewershed is the area of land where all the sewers flow to a single end point, in most cases it is a regulator/permitted outfall, but in cases when the flow can be split between multiple regulators/permitted outfalls, the area above the point of split is treated as a separate sewershed."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-sewersheds"
@@ -44,4 +43,4 @@ name = "Sewersheds (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5d9ca890f062300010d99a25/representationdetails/5d9ca890f062300010d99a29/"
 +++
 
-
+A sewershed is the area of land where all the sewers flow to a single end point, in most cases it is a regulator/permitted outfall, but in cases when the flow can be split between multiple regulators/permitted outfalls, the area above the point of split is treated as a separate sewershed.

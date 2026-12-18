@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "maps@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The location of properties across Philadelphia that are likely to be a vacant lot or vacant building based on an assessment of City of Philadelphia administrative datasets."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "vacant-property-indicators"
@@ -105,4 +104,4 @@ name = "Vacant Property Indicators - Points (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/58078697d414285d25b14e3c/representationdetails/59c154f1c8357d22ed035e66/"
 +++
 
-
+The location of properties across Philadelphia that are likely to be a vacant lot or vacant building based on an assessment of City of Philadelphia administrative datasets.

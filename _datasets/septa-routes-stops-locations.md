@@ -6,7 +6,6 @@ maintainer = "SEPTA Planning Division"
 maintainer_email = "planning@septa.org"
 maintainer_link = "https://wwww.septa.org/open-data/"
 metadata_modified = "2026-12-13"
-notes = "Geographic (GIS) data for SEPTA routes, stops, and locations is available in a variety of formats."
 organization = "SEPTA"
 schema = "philadelphia"
 slug = "septa-routes-stops-locations"
@@ -159,4 +158,4 @@ name = "High Speed Lines 2023 data GeoJSON"
 url = "https://opendata.arcgis.com/api/v3/datasets/1e7754ca5f7d47e480a628e282466428_0/downloads/data?format=geojson&spatialRefId=4326"
 +++
 
-
+Geographic (GIS) data for SEPTA routes, stops, and locations is available in a variety of formats.

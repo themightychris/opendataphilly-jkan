@@ -6,7 +6,6 @@ maintainer = "Seth Bluestein"
 maintainer_email = "seth.bluestein@phila.gov"
 maintainer_phone = "215-557-3600"
 metadata_modified = "2026-12-13"
-notes = "The locations of polling places in Philadelphia, along with parking code and building accessibility code attribute markers. Data is originally provided by the Philadelphia City Commissioners and is continuously updated in correspondence with the City Commissioners website, www.philadelphiavotes.com."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "polling-places"
@@ -58,4 +57,4 @@ name = "Polling Places (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867e20583086178c4f68/representationdetails/5571b1bce4fb1d91393c2157/"
 +++
 
-
+The locations of polling places in Philadelphia, along with parking code and building accessibility code attribute markers. Data is originally provided by the Philadelphia City Commissioners and is continuously updated in correspondence with the City Commissioners website, www.philadelphiavotes.com.

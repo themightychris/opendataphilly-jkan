@@ -7,10 +7,6 @@ maintainer = "ligisteam@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-Complaints that were entered via 311 or by an individual in the department. Complaints were formerly known as 'Service Requests' in L&I's old enterprise database called 'Hansen', which was decommissioned in March 2020.\r
-\r
-Each row in the table represents a single 'call'. Calls are sometimes bunched into one 'Complaint' all sharing the same unique number."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-complaints"
@@ -163,4 +159,6 @@ name = "L&I Complaints (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543ca6d5c4ae4cd66d3ff52/representationdetails/5e5d50e0fbc9650019b56025/"
 +++
 
+Complaints that were entered via 311 or by an individual in the department. Complaints were formerly known as 'Service Requests' in L&I's old enterprise database called 'Hansen', which was decommissioned in March 2020.
 
+Each row in the table represents a single 'call'. Calls are sometimes bunched into one 'Complaint' all sharing the same unique number.

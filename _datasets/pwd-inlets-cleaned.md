@@ -5,9 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Dylan Ponticel (PWD)"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-12-15"
-notes = """
-Count of water inlets cleaned, aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.
-Hex bin information: Average area: 1,126,125 square feet (0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-inlets-cleaned"
@@ -47,4 +44,5 @@ name = "Water Inlets (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/6a074e0d1cc14c5f41b4de46/representationdetails/6a074e0e1cc14c5f41b4fe13/"
 +++
 
-
+Count of water inlets cleaned, aggregated using the H3 resolution 9 hex bins for visualization for Philly Stat 360.
+Hex bin information: Average area: 1,126,125 square feet (0.04 sq miles) Average side length: 659 feet Average diameter: 1317 feet.

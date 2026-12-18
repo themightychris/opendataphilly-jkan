@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2015-07-29"
-notes = "This data represents the railroad centerlines for Chester County.  The railroad centerlines data layer was originally based on aerial photographs taken April 7, 1993.  Updates to the layer have been made based on additional research and aerial photograph taken in spring 2000."
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-railroad-lines"
@@ -37,4 +36,4 @@ name = "Railroad Lines (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/d43c3672eef54e0fa6fbc388ebb2a6ed_0/about"
 +++
 
-
+This data represents the railroad centerlines for Chester County.  The railroad centerlines data layer was originally based on aerial photographs taken April 7, 1993.  Updates to the layer have been made based on additional research and aerial photograph taken in spring 2000.

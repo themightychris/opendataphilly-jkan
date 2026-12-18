@@ -8,9 +8,6 @@ maintainer_email = ""
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-05-03"
 modified = "2026-02-01"
-notes = """
-Performance on the Pennsylvania System of School Assessment (PSSA) for all district schools by grade. Performance is provided as counts and percentage for Below Basic, Basic Proficient, Advanced, and Proficient/Advanced scores. The following subgroups are also provided: English Language Learner (ELL), Special Education (IEP) status, Gender, Ethnicity, and Economically disadvantaged. \r\r
-Data is disaggregated by category (e.g., Gender) and group (e.g., Female). Information is suppressed (and a letter s appears) if the number of students in the group (the denominator) is fewer than 20. If only one group within a category has fewer than 20 students, the data for the next-smallest group within the category is also suppressed. Data does not include charter schools."""
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-pssa-keystone-performance"
@@ -121,4 +118,5 @@ name = "All Available Years"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/PSSA_Keystone/PSSA_Keystone_All_Years.zip"
 +++
 
-
+Performance on the Pennsylvania System of School Assessment (PSSA) for all district schools by grade. Performance is provided as counts and percentage for Below Basic, Basic Proficient, Advanced, and Proficient/Advanced scores. The following subgroups are also provided: English Language Learner (ELL), Special Education (IEP) status, Gender, Ethnicity, and Economically disadvantaged. 
+Data is disaggregated by category (e.g., Gender) and group (e.g., Female). Information is suppressed (and a letter s appears) if the number of students in the group (the denominator) is fewer than 20. If only one group within a category has fewer than 20 students, the data for the next-smallest group within the category is also suppressed. Data does not include charter schools.

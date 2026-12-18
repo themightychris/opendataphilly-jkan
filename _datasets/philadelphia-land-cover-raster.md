@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Philadelphia Land Cover Raster provides data on the types of surfaces in Philadelphia in 2008 as well as an update in 2018. The data identifies seven categories: tree canopy, grass/shrub, bare earth, water, buildings, roads, other paved surfaces. The data primarily was intended to demonstrate tree canopy levels in Philadelphia. When tree canopy covers another surface type, that area is placed in the tree canopy category. The data was gathered with the assistance of the University of Vermont Spatial Analysis Laboratory."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-land-cover-raster"
@@ -40,4 +39,4 @@ name = "Land Cover Raster 2008 (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5e32fe6927a32c0018b07da1/representationdetails/55438a7f9b989a05172d0cf2/"
 +++
 
-
+The Philadelphia Land Cover Raster provides data on the types of surfaces in Philadelphia in 2008 as well as an update in 2018. The data identifies seven categories: tree canopy, grass/shrub, bare earth, water, buildings, roads, other paved surfaces. The data primarily was intended to demonstrate tree canopy levels in Philadelphia. When tree canopy covers another surface type, that area is placed in the tree canopy category. The data was gathered with the assistance of the University of Vermont Spatial Analysis Laboratory.

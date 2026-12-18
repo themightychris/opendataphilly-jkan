@@ -5,12 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Department of Licenses and Inspections"
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Location and contact information for the L&I district offices.\r
-\r
-For all L&I data related inquiries contact ligisteam@phila.gov. For all other L&I related services (including eCLIPSE troubleshooting) please contact Philly311:\r
-*Inside City Limits: 311\r
-*Outside City Limits: 215-686-8686"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-district-offices"
@@ -49,4 +43,8 @@ name = "L&I District Offices (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5d264d8353325f0010bac4de/representationdetails/5d264d8453325f0010bac4e2/"
 +++
 
+Location and contact information for the L&I district offices.
 
+For all L&I data related inquiries contact ligisteam@phila.gov. For all other L&I related services (including eCLIPSE troubleshooting) please contact Philly311:
+*Inside City Limits: 311
+*Outside City Limits: 215-686-8686

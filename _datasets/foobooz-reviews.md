@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer_email = "tips@foobooz.com"
 maintainer_phone = "215-564-7700"
 metadata_modified = "2026-12-13"
-notes = "An RSS feed of reviews and features about Philadelphia restaurants/bars and Philadelphia-related food culture developments."
 organization = "Foobooz"
 schema = "philadelphia"
 slug = "foobooz-reviews"
@@ -21,4 +20,4 @@ name = "Foobooz Reviews, RSS"
 url = "https://feeds2.feedburner.com/Foobooz"
 +++
 
-
+An RSS feed of reviews and features about Philadelphia restaurants/bars and Philadelphia-related food culture developments.

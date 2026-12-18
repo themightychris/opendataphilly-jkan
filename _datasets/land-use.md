@@ -6,7 +6,6 @@ maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = "City of Philadelphia land use as ascribed to individual parcel boundaries or units of land. Land use is the type of activity occurring on the land such as residential, commercial or industrial. Each unit of land is assigned one of nine major classifications of land use (2-digit code), and where possible a more narrowly defined sub-classification (3-digit code). The land use feature class has been field checked and corrected for the following Planning Districts. "
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "land-use"
@@ -82,4 +81,4 @@ name = "2012-2018 Land Use (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864420583086178c4e74/representationdetails/6679cce2eae40a02d29eb194/"
 +++
 
-
+City of Philadelphia land use as ascribed to individual parcel boundaries or units of land. Land use is the type of activity occurring on the land such as residential, commercial or industrial. Each unit of land is assigned one of nine major classifications of land use (2-digit code), and where possible a more narrowly defined sub-classification (3-digit code). The land use feature class has been field checked and corrected for the following Planning Districts. 

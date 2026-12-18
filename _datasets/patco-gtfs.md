@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer = "PATCO"
 maintainer_link = "https://www.ridepatco.org/developers/"
 metadata_modified = "2026-12-12"
-notes = "[General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/) for the PATCO train schedule."
 organization = "Port Authority Transit Corporation (PATCO)"
 schema = "philadelphia"
 slug = "patco-gtfs"
@@ -21,4 +20,4 @@ name = "PATCO GTFS"
 url = "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13562/PATCO_GTFS.zip"
 +++
 
-
+[General Transit Feed Specification (GTFS)](https://developers.google.com/transit/gtfs/) for the PATCO train schedule.

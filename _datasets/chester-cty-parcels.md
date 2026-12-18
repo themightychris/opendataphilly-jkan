@@ -8,7 +8,34 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2026-12-07"
-notes = """
+organization = "Chester County GIS"
+schema = "philadelphia"
+slug = "chester-cty-parcels"
+source = "Chester County GIS"
+tags = ["chester county", "cadastral", "Chester County", "parcels", "DCIS"]
+title = "Chester County Parcels"
+
+[[resources]]
+format = "CSV"
+name = "Parcels (CSV)"
+url = "https://hub.arcgis.com/api/v3/datasets/743f6f125f1e41589c0c9841d65a0ade_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1"
+
+[[resources]]
+format = "GeoJSON"
+name = "Parcels (GeoJSON)"
+url = "https://hub.arcgis.com/api/v3/datasets/743f6f125f1e41589c0c9841d65a0ade_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1"
+
+[[resources]]
+format = "SHP"
+name = "Parcels (SHP)"
+url = "https://hub.arcgis.com/api/v3/datasets/743f6f125f1e41589c0c9841d65a0ade_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1"
+
+[[resources]]
+format = "HTML"
+name = "Parcels (Metadata)"
+url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/743f6f125f1e41589c0c9841d65a0ade_0/about"
++++
+
 <p style='text-align:justify'><b><span style='font-size:13.0pt;
 line-height:107%;color:#4472C4;mso-themecolor:accent1'>Description</span></b></p>
 
@@ -496,33 +523,4 @@ color:#4472C4;mso-themecolor:accent1;mso-font-kerning:0pt;mso-ligatures:none'>&n
 
 
 
-</p><p>&nbsp;</p>"""
-organization = "Chester County GIS"
-schema = "philadelphia"
-slug = "chester-cty-parcels"
-source = "Chester County GIS"
-tags = ["chester county", "cadastral", "Chester County", "parcels", "DCIS"]
-title = "Chester County Parcels"
-
-[[resources]]
-format = "CSV"
-name = "Parcels (CSV)"
-url = "https://hub.arcgis.com/api/v3/datasets/743f6f125f1e41589c0c9841d65a0ade_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1"
-
-[[resources]]
-format = "GeoJSON"
-name = "Parcels (GeoJSON)"
-url = "https://hub.arcgis.com/api/v3/datasets/743f6f125f1e41589c0c9841d65a0ade_0/downloads/data?format=geojson&spatialRefId=4326&where=1%3D1"
-
-[[resources]]
-format = "SHP"
-name = "Parcels (SHP)"
-url = "https://hub.arcgis.com/api/v3/datasets/743f6f125f1e41589c0c9841d65a0ade_0/downloads/data?format=shp&spatialRefId=4326&where=1%3D1"
-
-[[resources]]
-format = "HTML"
-name = "Parcels (Metadata)"
-url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/743f6f125f1e41589c0c9841d65a0ade_0/about"
-+++
-
-
+</p><p>&nbsp;</p>

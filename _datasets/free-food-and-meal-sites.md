@@ -4,7 +4,6 @@ category = ["Health / Human Services"]
 license = "City of Philadelphia License"
 maintainer_email = "laura.crandall@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The City of Philadelphia Office of Children and Families (OCF) partners with local food banks to find locations in the city for meal sites. The food banks provide information such as address, hours of operation, and eligibility that OCF enters to feed the meal site finder application. As needed, OCF updates the active status of each site."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "free-food-and-meal-sites"
@@ -49,4 +48,4 @@ name = "Food and Meal Sites (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/67228437020f2e02bd334618/representationdetails/67228438020f2e02bd334692/"
 +++
 
-
+The City of Philadelphia Office of Children and Families (OCF) partners with local food banks to find locations in the city for meal sites. The food banks provide information such as address, hours of operation, and eligibility that OCF enters to feed the meal site finder application. As needed, OCF updates the active status of each site.

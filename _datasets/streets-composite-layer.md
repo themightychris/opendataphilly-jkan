@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The composite layer is an arc layer, consisting of street centerline arcs, city boundary arcs, generalized rail arcs, generalized hydrography arcs. This is a layer used by many departments to create boundaries. Used for viewing and analysis puposes. The composite layer is available for reference purposes only and does not represent exact engineering specifications."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "streets-composite-layer"
@@ -44,4 +43,4 @@ name = "Streets Composite (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555f8126f15fcb6c6ed440f9/representationdetails/56b8d547048f6c43577c6d13/"
 +++
 
-
+The composite layer is an arc layer, consisting of street centerline arcs, city boundary arcs, generalized rail arcs, generalized hydrography arcs. This is a layer used by many departments to create boundaries. Used for viewing and analysis puposes. The composite layer is available for reference purposes only and does not represent exact engineering specifications.

@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Larry Szarek"
 maintainer_email = "Larry.Szarek@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This point layer contains all the wastewater and stormwater inlets in Philadelphia with latitude and longitude coordinates."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-water-inlets"
@@ -46,4 +45,4 @@ name = "Water Inlets (API)"
 url = "https://cityofphiladelphia.github.io/carto-api-explorer/#inlets"
 +++
 
-
+This point layer contains all the wastewater and stormwater inlets in Philadelphia with latitude and longitude coordinates.

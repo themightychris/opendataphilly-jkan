@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Raw text and other formats available of the City of Philadelphia Municipal Code and City Charter."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-code-and-home-rule-charter"
@@ -22,4 +21,4 @@ name = "Code and Home Rule Charter (TXT)"
 url = "https://codelibrary.amlegal.com/codes/philadelphia/latest/philadelphia_pa/0-0-0-184124"
 +++
 
-
+Raw text and other formats available of the City of Philadelphia Municipal Code and City Charter.

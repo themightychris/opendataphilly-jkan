@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer_email = "alexander.cottone@phila.gov"
 metadata_modified = "2026-12-15"
 modified = "R/P1Y"
-notes = "Percent change of Narcan administrations in each zip code by year."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "narcan-administrations"
@@ -45,4 +44,4 @@ name = "Narcan Administrations By ZIP Code (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/68e7f32189840f02bef320d5/representationdetails/68e7f32189840f02bef320e3/"
 +++
 
-
+Percent change of Narcan administrations in each zip code by year.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Rain Barrels installed under PWD's Rain Barrel Workshop and Installation program, which ran from 2006 to 2014."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-rain-barrels"
@@ -44,4 +43,4 @@ name = "Rain Barrels (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543866120583086178c4eeb/representationdetails/561804f9f061d8707502e475/"
 +++
 
-
+Rain Barrels installed under PWD's Rain Barrel Workshop and Installation program, which ran from 2006 to 2014.

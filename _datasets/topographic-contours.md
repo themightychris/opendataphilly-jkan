@@ -7,7 +7,6 @@ maintainer = ""
 maintainer_email = "brian.ivey@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = "This dataset is a contour data line segments representing the elevation of features covering the City of Philadelphia, PA, approximately 196 sq miles total. Data is typically collected during the month of April. Data Development: Vector (line) data representing the elevation of natural and artificial features in the project area."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "topographic-contours"
@@ -119,4 +118,4 @@ name = "1996 Topographic Contours (SHP)"
 url = "http://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=159"
 +++
 
-
+This dataset is a contour data line segments representing the elevation of features covering the City of Philadelphia, PA, approximately 196 sq miles total. Data is typically collected during the month of April. Data Development: Vector (line) data representing the elevation of natural and artificial features in the project area.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The location of spraygrounds in Philadelphia run by Parks and Recreation."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-spraygrounds"
@@ -44,4 +43,4 @@ name = "PPR Spraygrounds (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5d35ebf988c50300165e5076/representationdetails/5d35ebfc88c50300165e507f/"
 +++
 
-
+The location of spraygrounds in Philadelphia run by Parks and Recreation.

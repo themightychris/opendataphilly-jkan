@@ -7,7 +7,6 @@ maintainer = ""
 maintainer_email = ""
 maintainer_phone = "215-686-7817"
 metadata_modified = "2026-12-13"
-notes = "Development certified areas, i.e. areas deemed blighted and eligible for urban renewal by the Philadelphia City Planning Commission under the amended Pennsylvania Urban Redevelopment Law. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "redevelopment-certified-areas"
@@ -47,4 +46,4 @@ name = "Redevelopment Certified Areas (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864720583086178c4e81/representationdetails/55438a859b989a05172d0d01/"
 +++
 
-
+Development certified areas, i.e. areas deemed blighted and eligible for urban renewal by the Philadelphia City Planning Commission under the amended Pennsylvania Urban Redevelopment Law. Blighted areas are defined as meeting one of seven city mandated criteria, including unsafe, unsanitary and inadequate conditions; economically or socially undesirable land use; and faulty street and lot layout.

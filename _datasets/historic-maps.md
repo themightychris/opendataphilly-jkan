@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Office of Innovation & Technology"
 maintainer_email = "maps@phila.gov"
 metadata_modified = "2026-03-24"
-notes = "Data includes historic maps of the City of Philadelphia that are shared in [Atlas.phila.gov](https://atlas.phila.gov/), allowing users to switch between current imagery and historic maps."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "historic-maps"
@@ -89,4 +88,4 @@ name = "1860 Historic Hexamer Locher Atlas Imagery (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/60a57b69c3ada6001ea4d7db/representationdetails/60a5807a799cfb001e4a24bb/"
 +++
 
-
+Data includes historic maps of the City of Philadelphia that are shared in [Atlas.phila.gov](https://atlas.phila.gov/), allowing users to switch between current imagery and historic maps.

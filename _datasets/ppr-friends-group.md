@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Friends groups registered with the Philadelphia Parks and Recreation Stewardship team."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-friends-group"
@@ -44,4 +43,4 @@ name = "PPR Friends Groups (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6424426be8fcad00297d4b74/representationdetails/6424426ce8fcad00297d4b84/"
 +++
 
-
+Friends groups registered with the Philadelphia Parks and Recreation Stewardship team.

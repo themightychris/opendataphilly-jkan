@@ -8,7 +8,6 @@ maintainer_email = "opendata@philasd.org"
 maintainer_link = "https://www.philasd.org/research/#opendata"
 metadata_modified = "2026-05-03"
 modified = "2025-04-01"
-notes = "Pre-K Schools in the Philadelphia School System. Includes School Code, School Name, Address, Phone Number, etc. Note: this data does not include Charter Schools."
 organization = "School District of Philadelphia"
 schema = "philadelphia"
 slug = "sdp-pre-school-information"
@@ -71,4 +70,4 @@ name = "Pre-Schools - All Available Years"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Information/Pre_K/Pre_K_Information_All_Years.zip"
 +++
 
-
+Pre-K Schools in the Philadelphia School System. Includes School Code, School Name, Address, Phone Number, etc. Note: this data does not include Charter Schools.

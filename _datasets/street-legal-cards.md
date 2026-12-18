@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Mike Matela"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Street Centerline Arcs with link to legal cards, which are a collection of cards containing the official record of the legal description and drawings of city streets."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-legal-cards"
@@ -56,4 +55,4 @@ name = "Guide to Street Legal Cards (PDF)"
 url = "https://drive.google.com/file/d/11ieQllUSx-2prE8AFPP1m3WxZQ4k-a23/view?usp=sharing"
 +++
 
-
+Street Centerline Arcs with link to legal cards, which are a collection of cards containing the official record of the legal description and drawings of city streets.

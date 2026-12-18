@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "mos@phila.gov"
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Number of bad AQI (air quality index) days, dating back to 1990."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "air-quality-index-days"
@@ -32,4 +31,4 @@ name = "Air Quality Index Days (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55f6ddb7486f67ee03d23200/representationdetails/55f7396b4ce634b5155fa5eb/"
 +++
 
-
+Number of bad AQI (air quality index) days, dating back to 1990.

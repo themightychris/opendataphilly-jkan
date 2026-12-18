@@ -7,7 +7,6 @@ maintainer = "Robert Cheetham"
 maintainer_email = "info@opendataphilly.org"
 metadata_modified = "2026-12-17"
 modified = "2024-04-24"
-notes = "This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia. The data was gathered from a mix of publicly available maps, including from the City of Philadelphia, the City Archives, the Philadelphia Inquirer, and user feedback."
 organization = "OpenDataPhilly"
 schema = "philadelphia"
 slug = "philadelphia-neighborhoods"
@@ -42,4 +41,4 @@ name = "Philadelphia Neighborhoods GeoParquet"
 url = "https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-neighborhoods/philadelphia-neighborhoods.parquet"
 +++
 
-
+This dataset includes neighborhood boundaries for 150+ neighborhoods in Philadelphia. The data was gathered from a mix of publicly available maps, including from the City of Philadelphia, the City Archives, the Philadelphia Inquirer, and user feedback.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Street location, contact information and hours of PDPH-funded HIV Treatment Centers."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ryan-white-hiv-treatment-centers"
@@ -44,4 +43,4 @@ name = "Ryan White HIV Treatment Centers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/555a509c0ae7565761d95789/representationdetails/555d6c11e2f9e21021746ee0/"
 +++
 
-
+Street location, contact information and hours of PDPH-funded HIV Treatment Centers.

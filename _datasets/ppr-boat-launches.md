@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Parks & Recreation"
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Boat launches across the city are places where boats (kayaks, canoes, and or motorboats) can be launched onto the Schuylkill River or Delaware River. This dataset identifies the boat launches/ramps located on PPR property or boat launches PPR administers directly. "
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-boat-launches"
@@ -44,4 +43,4 @@ name = "Boat Launches (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5ee3f00f4a0bac0015918443/representationdetails/5ee3f0104a0bac0015918472/"
 +++
 
-
+Boat launches across the city are places where boats (kayaks, canoes, and or motorboats) can be launched onto the Schuylkill River or Delaware River. This dataset identifies the boat launches/ramps located on PPR property or boat launches PPR administers directly. 

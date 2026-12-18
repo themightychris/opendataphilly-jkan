@@ -6,9 +6,6 @@ maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 maintainer_phone = "215-683-4600"
 metadata_modified = "2026-12-13"
-notes = """
-The parcel locations of public (School District of Philadelphia), charter, private and archdiocesan schools in the City of Philadelphia. Please keep in mind that this data, particularly with regards to enrollment, is constantly changing or is not publicly available. If you have specific questions about a school, please contact that facility directly.
-This dataset includes the location of schools in the City of Philadelphia with attribute information for address, grade level, type, and status. The institution types are displayed by default using the following subtypes: district (public schools), charter and private (including archdiocesan). There is also a point layer of [Schools](https://opendataphilly.org/datasets/schools/) available."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "schools-parcels"
@@ -48,4 +45,5 @@ name = "Schools Parcels (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543866320583086178c4ef1/representationdetails/6446a22a1d2543002851798d/"
 +++
 
-
+The parcel locations of public (School District of Philadelphia), charter, private and archdiocesan schools in the City of Philadelphia. Please keep in mind that this data, particularly with regards to enrollment, is constantly changing or is not publicly available. If you have specific questions about a school, please contact that facility directly.
+This dataset includes the location of schools in the City of Philadelphia with attribute information for address, grade level, type, and status. The institution types are displayed by default using the following subtypes: district (public schools), charter and private (including archdiocesan). There is also a point layer of [Schools](https://opendataphilly.org/datasets/schools/) available.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Dominick Cassise"
 maintainer_email = "dominick.cassise@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "The Arterial layer was developed to aid various city agencies with planning, organizing, and maintaining the streets of the City of Philadelphia.  These agencies include PWD, PCPC, Police, BRT, Health, etc."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "arterial-streets"
@@ -44,4 +43,4 @@ name = "Street Arterials (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/555f8124f15fcb6c6ed440f2/representationdetails/5571b1a5e4fb1d91393c2105/"
 +++
 
-
+The Arterial layer was developed to aid various city agencies with planning, organizing, and maintaining the streets of the City of Philadelphia.  These agencies include PWD, PCPC, Police, BRT, Health, etc.

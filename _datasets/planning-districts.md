@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "To illustrate the outlines of the 18 Districts for Philadelphia2035 District Plans."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "planning-districts"
@@ -45,4 +44,4 @@ name = "Planning Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864620583086178c4e7d/representationdetails/55438a839b989a05172d0cfd/"
 +++
 
-
+To illustrate the outlines of the 18 Districts for Philadelphia2035 District Plans.

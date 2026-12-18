@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "ligisteam@phila.gov "
 maintainer_email = "ligisteam@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Districts with special sidewalk vending rules pursuant to Sections 9-204 (Sidewalk Vendors in Center City) and 9-206 (Sidewalk Vendors in Neighborhood Business Districts) of The Philadelphia Code."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "special-vending-districts"
@@ -44,4 +43,4 @@ name = "Special Vending Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543ca715c4ae4cd66d3ff61/representationdetails/570557e74276844c1ff3ce3c/"
 +++
 
-
+Districts with special sidewalk vending rules pursuant to Sections 9-204 (Sidewalk Vendors in Center City) and 9-206 (Sidewalk Vendors in Neighborhood Business Districts) of The Philadelphia Code.

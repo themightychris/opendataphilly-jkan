@@ -4,7 +4,6 @@ category = ["Environment", "Parks / Recreation"]
 license = "City of Philadelphia License"
 maintainer_email = "ppr.gis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "A comprehensive inventory of all trees within the limits of the City of Philadelphia. This dataset is a snapshot in time from 2021 and will update yearly."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-tree-inventory"
@@ -193,4 +192,4 @@ name = "2021 Philadelphia Street Tree Inventory (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/57a0e1d5aa8882104134830e/representationdetails/57a0e1d6aa88821041348312/"
 +++
 
-
+A comprehensive inventory of all trees within the limits of the City of Philadelphia. This dataset is a snapshot in time from 2021 and will update yearly.

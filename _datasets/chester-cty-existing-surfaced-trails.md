@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2021-12-16"
-notes = "Chester County tax parcels"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-existing-surfaced-trails"
@@ -37,4 +36,4 @@ name = "Existing Surfaced Trails (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/50a68bfab71c4ac08eafca413816a802_0/about"
 +++
 
-
+Chester County tax parcels

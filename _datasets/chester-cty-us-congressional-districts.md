@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2026-07-16"
-notes = "US Congressional districts in Chester County for the 117th Congress 2021-2022"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-us-congressional-districts"
@@ -37,4 +36,4 @@ name = "US Congressional Districts (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/385e151292ce4821b65bd16e55063ccc_0/about"
 +++
 
-
+US Congressional districts in Chester County for the 117th Congress 2021-2022

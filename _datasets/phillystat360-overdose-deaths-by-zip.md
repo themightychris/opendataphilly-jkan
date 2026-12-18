@@ -4,7 +4,6 @@ category = ["Health / Human Services", "Public Safety"]
 license = "City of Philadelphia License"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-12-15"
-notes = "Overdose deaths and Opioid Response Unit canvasing by ZIP code. ZIP codes with 0 overdose deaths represent a value of less than 10 but are suppressed for privacy reasons."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "phillystat360-overdose-deaths-by-zip"
@@ -44,4 +43,4 @@ name = "Overdose deaths and outreach by ZIP code (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/68d434b047092c02d871831f/representationdetails/68d434b047092c02d871832d/"
 +++
 
-
+Overdose deaths and Opioid Response Unit canvasing by ZIP code. ZIP codes with 0 overdose deaths represent a value of less than 10 but are suppressed for privacy reasons.

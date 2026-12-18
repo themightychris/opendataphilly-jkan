@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly Discussion Group](http://www.phila.gov/data/discuss/)"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "active-residential-parking-permits-by-district"
@@ -33,4 +32,4 @@ name = "Active Residential Parking Permits Metadata"
 url = "https://metadata.phila.gov/#home/datasetdetails/556dfd5f6c7888b92ed5a363/"
 +++
 
-
+Trouble downloading or have questions about this City dataset? Visit the [OpenDataPhilly Discussion Group](http://www.phila.gov/data/discuss/)

@@ -4,7 +4,6 @@ category = ["Boundaries", "Parks / Recreation"]
 license = "City of Philadelphia License"
 maintainer_email = "ppr.gis@phila.gov"
 metadata_modified = "2026-11-23"
-notes = "Polygon boundaries of PPR's Urban Forestry Park Tree district boundaries."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-tree-districts"
@@ -43,4 +42,4 @@ name = "PPR Park Tree District Boundaries (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/6a3d9d04997f67c0beb6a21c/representationdetails/6a3d9d04997f67c0beb6a231/"
 +++
 
-
+Polygon boundaries of PPR's Urban Forestry Park Tree district boundaries.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Bagged leaf dropoff locations operated by the Streets Department during 7-week period in autumn."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "leaf-dropoff-sites"
@@ -50,4 +49,4 @@ name = "Leaf collection season information"
 url = "https://www.phila.gov/services/trash-recycling-city-upkeep/recycle-fall-leaves/"
 +++
 
-
+Bagged leaf dropoff locations operated by the Streets Department during 7-week period in autumn.

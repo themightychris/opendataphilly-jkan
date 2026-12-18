@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Angeline Zamorski"
 maintainer_email = "angeline.zamorski@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Every call received by the Customer Information Unit for issues like open hydrants, cave ins, and more. Calls are categorized as to the type of issue at hand. Includes outcomes of calls. Billing matters are referred to the Water Revenue Bureau."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-customer-service-calls"
@@ -33,4 +32,4 @@ name = "Customer Service Calls (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/560184fc077169215719b5a5/representationdetails/561f12d775d3fc3a4c7beb7b/"
 +++
 
-
+Every call received by the Customer Information Unit for issues like open hydrants, cave ins, and more. Calls are categorized as to the type of issue at hand. Includes outcomes of calls. Billing matters are referred to the Water Revenue Bureau.

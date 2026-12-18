@@ -6,12 +6,6 @@ maintainer = ""
 maintainer_email = "311datarequest@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-This represents all service and information requests since December 8th, 2014 submitted to Philly311 via the 311 mobile application, calls, walk-ins, emails, the 311 website or social media. \r
-\r
-**Please note that this is a very large dataset. Unless you are comfortable working with APIs, we recommend using the [visualization](https://data.phila.gov/visualizations/311-requests/) to explore the data.**\r
-\r
-If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at [Carto’s SQL API site](https://carto.com/developers/sql-api/)  and in the [CARTO guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "311-service-and-information-requests"
@@ -194,4 +188,8 @@ name = "311 Requests (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864d20583086178c4e98/representationdetails/5762e19fa237544b2ecfe722/"
 +++
 
+This represents all service and information requests since December 8th, 2014 submitted to Philly311 via the 311 mobile application, calls, walk-ins, emails, the 311 website or social media. 
 
+**Please note that this is a very large dataset. Unless you are comfortable working with APIs, we recommend using the [visualization](https://data.phila.gov/visualizations/311-requests/) to explore the data.**
+
+If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at [Carto’s SQL API site](https://carto.com/developers/sql-api/)  and in the [CARTO guide in the section on making calls to the API](https://carto.com/developers/sql-api/guides/making-calls/).**

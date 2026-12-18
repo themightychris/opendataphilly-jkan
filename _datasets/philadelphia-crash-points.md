@@ -6,7 +6,6 @@ license = "License Not Specified"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "Reported crashes in the city of Philadelphia from 2008-2012. Original data source is  PennDOT, the data was geocoded and flag table merged with crash locations to provide a more complete dataset with incident information."
 organization = "Azavea"
 schema = "philadelphia"
 slug = "philadelphia-crash-points"
@@ -165,4 +164,4 @@ name = "2008 CSV"
 url = "https://raw.githubusercontent.com/dmcglone/philly-crash-data/master/data/2008/all_crashes_2008.csv"
 +++
 
-
+Reported crashes in the city of Philadelphia from 2008-2012. Original data source is  PennDOT, the data was geocoded and flag table merged with crash locations to provide a more complete dataset with incident information.

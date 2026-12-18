@@ -6,7 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "Aviva Tevah"
 maintainer_email = "Aviva.Tevah@Phila.gov"
 metadata_modified = "2026-12-13"
-notes = "This dataset includes people released to Philadelphia from the Philadelphia Department of Prisons (PDP) and the Pennsylvania Department of Correction (PA DOC). Individual-level data for releases from Federal (BOP) incarceration was not available, and makes up less than 2% of people released to Philadelphia in the year analyzed. The dataset also only includes people released to Philadelphia who have been charged with a criminal non-summary type offense in the Philadelphia adult criminal justice system."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "people-released-to-philadelphia-from-prison-jail"
@@ -51,4 +50,4 @@ name = "2015 releases (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5aa2d3a0fa1ccb42fc2b00df/representationdetails/5aa2d3a1fa1ccb42fc2b00e3/"
 +++
 
-
+This dataset includes people released to Philadelphia from the Philadelphia Department of Prisons (PDP) and the Pennsylvania Department of Correction (PA DOC). Individual-level data for releases from Federal (BOP) incarceration was not available, and makes up less than 2% of people released to Philadelphia in the year analyzed. The dataset also only includes people released to Philadelphia who have been charged with a criminal non-summary type offense in the Philadelphia adult criminal justice system.

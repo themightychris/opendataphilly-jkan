@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "DHCD has long supported neighborhood-based and citywide organizations offering housing counseling services to low- and moderate-income people. DHCD-funded services provided by these agencies include mortgage counseling, default and delinquency counseling, tenant support and housing consumer education. Through these services prospective homeowners can avoid predatory loans, a significant cause of foreclosure."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "housing-counseling-agencies"
@@ -50,4 +49,4 @@ name = "Housing Counseling Agencies (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5654bc6d38317f7a1b7d0bdb/representationdetails/565ca9c095ee49602a610a7f/"
 +++
 
-
+DHCD has long supported neighborhood-based and citywide organizations offering housing counseling services to low- and moderate-income people. DHCD-funded services provided by these agencies include mortgage counseling, default and delinquency counseling, tenant support and housing consumer education. Through these services prospective homeowners can avoid predatory loans, a significant cause of foreclosure.

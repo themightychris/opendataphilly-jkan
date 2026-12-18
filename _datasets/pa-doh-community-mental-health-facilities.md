@@ -7,7 +7,6 @@ maintainer = "PA Department of Health Bureau of Informatics and Information Tech
 maintainer_email = "RA-DHICONTACTUS@pa.gov"
 maintainer_phone = "717-782-2448"
 metadata_modified = "2026-12-12"
-notes = 'The PA Community Mental Health Centers a database of facilities that provide prevention, treatment, and rehabilitation mental health service, sometimes organized as a practical alternative to the largely custodial care given in mental hospitals. When possible, efforts were made to confirm the rooftop location of each community mental health center. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").'
 organization = "PA Department of Health"
 redirect_from = ["/datasets/pa-community-mental-health-facilities/"]
 schema = "philadelphia"
@@ -35,4 +34,4 @@ name = "PA Community Mental Health Centers Metadata"
 url = "http://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_CommunityMentalHealthCenters202509.xml"
 +++
 
-
+The PA Community Mental Health Centers a database of facilities that provide prevention, treatment, and rehabilitation mental health service, sometimes organized as a practical alternative to the largely custodial care given in mental hospitals. When possible, efforts were made to confirm the rooftop location of each community mental health center. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").

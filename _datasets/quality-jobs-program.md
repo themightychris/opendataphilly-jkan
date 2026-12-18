@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This dataset reflects the recipients, award amounts, and business sites for grant money disbursed by the PIDC and the Philadelphia Department of Commerce for the Quality Jobs Grant Program. Eligible for-profit businesses are awarded for their efforts to create new quality jobs with benefits for Philadelphia residents."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "quality-jobs-program"
@@ -44,4 +43,4 @@ name = "Quality Jobs Program Grants (Metadata)"
 url = "https://metadata.phila.gov/index.html#home/datasetdetails/684b31d833f0be030453d9cb/representationdetails/684b31d933f0be030453d9da/"
 +++
 
-
+This dataset reflects the recipients, award amounts, and business sites for grant money disbursed by the PIDC and the Philadelphia Department of Commerce for the Quality Jobs Grant Program. Eligible for-profit businesses are awarded for their efforts to create new quality jobs with benefits for Philadelphia residents.

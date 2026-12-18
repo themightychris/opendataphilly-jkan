@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Darshna Patel"
 maintainer_email = "darshna.patel@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Area designated by the U.S. Department of Housing and Urban Development deeming West Philadelphia as a Promise Zone. Click here to learn more about promise zones."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "west-philadelphia-promise-zone"
@@ -44,4 +43,4 @@ name = "West Philadelphia Promise Zone (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55f9b0fc10e850c854d2eff8/representationdetails/56279fe7c8393fce6caca842/"
 +++
 
-
+Area designated by the U.S. Department of Housing and Urban Development deeming West Philadelphia as a Promise Zone. Click here to learn more about promise zones.

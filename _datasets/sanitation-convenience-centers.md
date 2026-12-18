@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Sites where residents can drop off household trash and recycling."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "sanitation-convenience-centers"
@@ -44,4 +43,4 @@ name = "Sanitation Convenience Centers (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/613b7db4b114fb001e413f89/representationdetails/613b7db6b114fb001e413f8e/"
 +++
 
-
+Sites where residents can drop off household trash and recycling.

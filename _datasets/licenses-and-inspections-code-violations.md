@@ -6,12 +6,6 @@ maintainer = "LIGISTEAM@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-Violations issued by the Department of Licenses and Inspections in reference to the Philadelphia Building Construction and Occupancy Code.\r
-\r
-**Please note that L&I Violations is a very large dataset. To see all violations, download all datasets for all years.** \r
-\r
-**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-code-violations"
@@ -230,4 +224,8 @@ name = "L&I Contractor Violations (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/representationdetails/60a56925ef206f001ed69179/"
 +++
 
+Violations issued by the Department of Licenses and Inspections in reference to the Philadelphia Building Construction and Occupancy Code.
 
+**Please note that L&I Violations is a very large dataset. To see all violations, download all datasets for all years.** 
+
+**If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**

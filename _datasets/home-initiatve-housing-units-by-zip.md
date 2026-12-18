@@ -4,7 +4,6 @@ category = ["Health / Human Services"]
 license = "City of Philadelphia License"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-12-17"
-notes = "The H.O.M.E. Initiative introduces a bold, historic, and unprecedented vision to build, preserve, and restore 30,000 units of housing in Philadelphia and invest $2 billion in Philadelphia's neighborhoods to deliver access to housing for all Philadelphians. This dataset includes the total units by program by zip code."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "home-initiatve-housing-units-by-zip"
@@ -43,4 +42,4 @@ name = "30K Housing Units by Zip Codes (API)"
 url = "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/enforcement_actions/FeatureServer/0/query?outFields=*&where=1%3D1"
 +++
 
-
+The H.O.M.E. Initiative introduces a bold, historic, and unprecedented vision to build, preserve, and restore 30,000 units of housing in Philadelphia and invest $2 billion in Philadelphia's neighborhoods to deliver access to housing for all Philadelphians. This dataset includes the total units by program by zip code.

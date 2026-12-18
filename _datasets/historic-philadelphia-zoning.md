@@ -7,7 +7,6 @@ maintainer = "Robert Cheetham"
 maintainer_email = "info@opendataphilly.org"
 metadata_modified = "2026-12-13"
 modified = "2024-05-03"
-notes = "The City of Philadelphia made a major revision of the zoning code and base maps in 2012. These shapefiles provide a few historic versions of zoning data up to the time of the zoning code change."
 organization = "OpenDataPhilly"
 schema = "philadelphia"
 slug = "historic-philadelphia-zoning"
@@ -41,4 +40,4 @@ name = "Historic Zoning Overlay Districts 2012"
 url = "https://github.com/opendataphilly/odp-data-storage/blob/master/philadelphia-zoning/zoning-overlay-philadelphia-2012-08.zip"
 +++
 
-
+The City of Philadelphia made a major revision of the zoning code and base maps in 2012. These shapefiles provide a few historic versions of zoning data up to the time of the zoning code change.

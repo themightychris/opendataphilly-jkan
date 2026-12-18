@@ -6,10 +6,6 @@ license = "City of Philadelphia License"
 maintainer = "T. David Williams"
 maintainer_email = "t.david.williams@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The entire dataset for Professional Services Contracts by fiscal quarter are available for download in a Microsoft Excel® compatible CSV format below. ***To download:  click on the dataset url, which will open in a new browser tab as a text file. Right click on the text and choose 'save as' csv to  download it.***\r
-\r
-The City of Philadelphia, through a joint effort among the Finance Department, Chief Integrity Officer and the Office of Innovation and Technology (OIT), launched an online, open data website for City contracts. The site provides data on the City’s professional services contracts in a searchable format and includes a breakdown of contract dollars by vendor, department and service type. It also features a “frequently asked questions” section to help users understand the available data: http://cityofphiladelphia.github.io/contracts/.  """
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "professional-services-contracts"
@@ -204,4 +200,6 @@ name = "Procurement contracts application"
 url = "http://cityofphiladelphia.github.io/contracts/commodities/"
 +++
 
+The entire dataset for Professional Services Contracts by fiscal quarter are available for download in a Microsoft Excel® compatible CSV format below. ***To download:  click on the dataset url, which will open in a new browser tab as a text file. Right click on the text and choose 'save as' csv to  download it.***
 
+The City of Philadelphia, through a joint effort among the Finance Department, Chief Integrity Officer and the Office of Innovation and Technology (OIT), launched an online, open data website for City contracts. The site provides data on the City’s professional services contracts in a searchable format and includes a breakdown of contract dollars by vendor, department and service type. It also features a “frequently asked questions” section to help users understand the available data: http://cityofphiladelphia.github.io/contracts/.  

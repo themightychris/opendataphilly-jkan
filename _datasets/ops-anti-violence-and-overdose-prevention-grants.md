@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = "rafael.serrano@phila.gov"
 metadata_modified = "2026-12-17"
-notes = "This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety. Data includes the program location and ZIP codes served."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ops-anti-violence-and-overdose-prevention-grants"
@@ -74,4 +73,4 @@ name = "OPS Grants Service Areas (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69d3dd462153dfac223acde0/representationdetails/69d3dd462153dfac223acdf5/"
 +++
 
-
+This dataset represents anti-violence and overdose prevention grants administered by the Office of Public Safety. Data includes the program location and ZIP codes served.

@@ -7,7 +7,6 @@ maintainer = "LIGISTEAM@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = "Information regarding individuals who have applied for trades licenses such as General Contractor, Master Plumber, and more. Information includes the individual's name, license number, license status issue date, expiration date, company name, and revenue code."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-trade-licenses"
@@ -40,4 +39,4 @@ name = "L&I Trade Licenses (API)"
 url = "https://cityofphiladelphia.github.io/carto-api-explorer/#trade_licenses"
 +++
 
-
+Information regarding individuals who have applied for trades licenses such as General Contractor, Master Plumber, and more. Information includes the individual's name, license number, license status issue date, expiration date, company name, and revenue code.

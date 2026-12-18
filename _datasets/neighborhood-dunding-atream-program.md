@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = "This data reflects the businesses that received grant funding through the Neighborhood Funding Stream Program. The program is administered and funded by the Philadelphia Department of Commerce to support businesses. Grants are designed for commercial development, beautification, and financial empowerment opportunities."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "neighborhood-dunding-atream-program"
@@ -44,4 +43,4 @@ name = "Neighborhood Funding Stream Program (Metadata)"
 url = "https://metadata.phila.gov/index.html#editdatasets/datasetdetails/6888f266358e8502fd9e93ae/representationdetails/6888f267358e8502fd9e93bd/"
 +++
 
-
+This data reflects the businesses that received grant funding through the Neighborhood Funding Stream Program. The program is administered and funded by the Philadelphia Department of Commerce to support businesses. Grants are designed for commercial development, beautification, and financial empowerment opportunities.

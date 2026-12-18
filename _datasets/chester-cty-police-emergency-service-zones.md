@@ -8,7 +8,6 @@ maintainer_email = "gis@chesco.org"
 maintainer_link = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/"
 metadata_modified = "2026-12-17"
 modified = "2025-04-10"
-notes = "Police Emergency Service Zones and Territories for Chester County, PA"
 organization = "Chester County GIS"
 schema = "philadelphia"
 slug = "chester-cty-police-emergency-service-zones"
@@ -37,4 +36,4 @@ name = "Police Emergency Service Zones (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/10e708d60e8a445da87b83b866cde15a_1/about"
 +++
 
-
+Police Emergency Service Zones and Territories for Chester County, PA

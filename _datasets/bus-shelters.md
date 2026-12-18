@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-03-24"
-notes = "This is a point dataset of bus transit shelters installed and maintained by the City of Philadelphia, in partnership with Intersection Media."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "bus-shelters"
@@ -39,4 +38,4 @@ name = "Bus Shelters (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/66280c993fb90f002972f51b/representationdetails/66280c993fb90f002972f546/"
 +++
 
-
+This is a point dataset of bus transit shelters installed and maintained by the City of Philadelphia, in partnership with Intersection Media.

@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Philly Stat 360"
 maintainer_email = "dylan.ponticel@phila.gov"
 metadata_modified = "2026-08-28"
-notes = "A table showing the count and total dollars of Commerce Safety and Emergency Grants by R9 hex bin."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "community-safety-grants-hex"
@@ -44,4 +43,4 @@ name = "Commerce Safety and Emergency Grants by Hex Bin (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/69ef8031331a43002fe7bd06/representationdetails/69ef8032331a43002fe7bfb7/"
 +++
 
-
+A table showing the count and total dollars of Commerce Safety and Emergency Grants by R9 hex bin.

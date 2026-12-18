@@ -7,10 +7,6 @@ maintainer = "ligisteam@phila.gov"
 maintainer_email = "LIGISTEAM@phila.gov"
 metadata_modified = "2026-12-13"
 modified = "R/P1D"
-notes = """
-Information regarding applications for licenses required by the City to conduct certain business activities. Licenses are required for individuals and businesses to engage in select commercial activities. For example, vendors and restaurants require a license in order to sell goods and food and trades-people, such as plumbers and contractors, require a license in order to practice their trade.\r
-\r
-Information includes license application type, applicant, property for which the license would be issued, application date, issue date, and expiration date. Data is accurate; however, it may be misinterpreted by an unfamiliar user."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "licenses-and-inspections-business-licenses"
@@ -55,4 +51,6 @@ name = "L&I Business Licenses (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865a20583086178c4ed2/representationdetails/5e985a5e344ed50018936bb8/"
 +++
 
+Information regarding applications for licenses required by the City to conduct certain business activities. Licenses are required for individuals and businesses to engage in select commercial activities. For example, vendors and restaurants require a license in order to sell goods and food and trades-people, such as plumbers and contractors, require a license in order to practice their trade.
 
+Information includes license application type, applicant, property for which the license would be issued, application date, issue date, and expiration date. Data is accurate; however, it may be misinterpreted by an unfamiliar user.

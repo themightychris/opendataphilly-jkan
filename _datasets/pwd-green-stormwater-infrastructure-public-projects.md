@@ -5,7 +5,6 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = "Point and line geometric features representing planned and completed Green Stormwater Infrastructure (GSI)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-green-stormwater-infrastructure-public-projects"
@@ -74,4 +73,4 @@ name = "GSI Public Projects - Line (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543864320583086178c4e6f/representationdetails/56eac3511186807124e8ae8d/"
 +++
 
-
+Point and line geometric features representing planned and completed Green Stormwater Infrastructure (GSI).
