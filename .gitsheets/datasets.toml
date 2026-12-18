@@ -11,3 +11,12 @@ body = "body"
 # license and area lists in step with the site.
 [gitsheet.schema]
 "$ref" = "../_data/schemas/dataset.schema.json"
+
+# A dataset's organization names an organizations record by its title, and
+# each of its categories names a categories record by its name. gitsheets
+# refuses a write that would leave either pointing at nothing.
+[gitsheet.fields.organization]
+reference = { sheet = "organizations", field = "title" }
+
+[gitsheet.fields.category]
+reference = { sheet = "categories", field = "name" }
