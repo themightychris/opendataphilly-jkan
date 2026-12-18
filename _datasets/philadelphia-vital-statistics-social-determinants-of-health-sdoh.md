@@ -8,8 +8,7 @@ metadata_modified = "2026-12-13"
 notes = """
 Social determinants of health metrics at the city and planning district levels of geography. Please refer to the metadata links below for variable definitions and [this technical notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/) to access detailed technical notes and variable definitions.\r
 \r
-You can find related vital statistics tables that contain aggregate metrics on vital events, including [natality (births) metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births) and [mortality (deaths)](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths) by planning district or citywide. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics) are provided at the city, planning district, and census tract levels of geography.\r
-"""
+You can find related vital statistics tables that contain aggregate metrics on vital events, including [natality (births) metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births) and [mortality (deaths)](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths) by planning district or citywide. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics) are provided at the city, planning district, and census tract levels of geography."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-vital-statistics-social-determinants-of-health-sdoh"

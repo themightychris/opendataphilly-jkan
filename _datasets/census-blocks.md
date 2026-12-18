@@ -6,10 +6,7 @@ maintainer = ""
 maintainer_email = "darshna.patel@phila.gov"
 maintainer_phone = "215-683-4600"
 metadata_modified = "2026-12-13"
-notes = """
-The basic unit of aggregation published by the US Census Bureau.  Population statistics published for redistricting are distributed at the block level.  In an urban area, this corresponds to approximately one city block.  This block map has been altered to improve accuracy and align with the City of Philadelphia's street centerline.\r
-\r
-"""
+notes = "The basic unit of aggregation published by the US Census Bureau.  Population statistics published for redistricting are distributed at the block level.  In an urban area, this corresponds to approximately one city block.  This block map has been altered to improve accuracy and align with the City of Philadelphia's street centerline."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "census-blocks"

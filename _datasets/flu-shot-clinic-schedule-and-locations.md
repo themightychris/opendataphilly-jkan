@@ -6,10 +6,7 @@ maintainer = "Public Health"
 maintainer_email = ""
 maintainer_phone = "215-685-6458"
 metadata_modified = "2026-12-13"
-notes = """
-Flu shot clinic schedule and locations for the City of Philadelphia. Locations include Philadelphia Department of Public Health District Health Centers, federally qualified health centers and community flu clinics.\r
-\r
-"""
+notes = "Flu shot clinic schedule and locations for the City of Philadelphia. Locations include Philadelphia Department of Public Health District Health Centers, federally qualified health centers and community flu clinics."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "flu-shot-clinic-schedule-and-locations"

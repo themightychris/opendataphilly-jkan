@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-This layer represents Green Stormwater Infrastructure Stormwater Management Practice types. Integrating Green Stormwater Infrastructure (GSI) into a highly developed area such as Philadelphia requires a decentralized and creative approach to planning and design.\r
-\r
-"""
+notes = "This layer represents Green Stormwater Infrastructure Stormwater Management Practice types. Integrating Green Stormwater Infrastructure (GSI) into a highly developed area such as Philadelphia requires a decentralized and creative approach to planning and design."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-stormwater-management-practice-polygons"

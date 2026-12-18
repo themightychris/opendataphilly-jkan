@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Center City District encompasses 120 blocks and more than 4500 individual properties. The mission is to keep Center City clean, safe, and fun.  CCD also makes phyiscal improvements to center city by installing and maintain lighting, signs, banners trees and landscape.\r
-\r
-"""
+notes = "Center City District encompasses 120 blocks and more than 4500 individual properties. The mission is to keep Center City clean, safe, and fun.  CCD also makes phyiscal improvements to center city by installing and maintain lighting, signs, banners trees and landscape."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "center-city-district-boundary-business-improvement-district"

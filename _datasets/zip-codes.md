@@ -6,10 +6,7 @@ maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 maintainer_phone = "215-686-8287"
 metadata_modified = "2026-12-13"
-notes = """
-The purpose of this dataset is to represent the Zip Code areas for the City of Philadelphia.  The edges of Zip Codes are slightly modified for logical and cartographic purposes.\r
-\r
-"""
+notes = "The purpose of this dataset is to represent the Zip Code areas for the City of Philadelphia.  The edges of Zip Codes are slightly modified for logical and cartographic purposes."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "zip-codes"

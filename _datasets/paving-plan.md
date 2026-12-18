@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Mike Matela"
 maintainer_email = "michael.matela@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-City of Philadelphia paving plan for 2015 that displays paving project funding, City - Local Funding, City - Federal Funding, and State Funding.\r
-\r
-"""
+notes = "City of Philadelphia paving plan for 2015 that displays paving project funding, City - Local Funding, City - Federal Funding, and State Funding."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "paving-plan"

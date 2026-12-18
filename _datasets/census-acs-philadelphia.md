@@ -67,8 +67,7 @@ For quick, keyless access, Census Reporter (https://censusreporter.org/), a
 third-party project, offers a free API serving the same ACS tables as JSON.
 Query by table ID (e.g. B03002) and geography ID, where 05000US42101 is
 Philadelphia County and 140|05000US42101 is every census tract in it. See
-the Census Reporter example below.
-"""
+the Census Reporter example below."""
 organization = "U.S. Census Bureau"
 schema = "philadelphia"
 slug = "census-acs-philadelphia"

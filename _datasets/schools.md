@@ -9,9 +9,7 @@ metadata_modified = "2026-12-13"
 notes = """
 Data includes points identifying public schools, charter schools, many private schools, school annexes, and athletic fields and facilities. The types of data were extended from previous schools layers in order to assist the Streets Department in their school signage and crosswalk initiatives.  \r
 \r
-__The schools layer provides information on public, private, charter and archdiocesan schools. Please keep in mind that this data, particularly with regards to enrollment, is constantly changing or is not publicly available. If you have specific questions about a school, please contact that facility directly.__\r
-\r
-"""
+__The schools layer provides information on public, private, charter and archdiocesan schools. Please keep in mind that this data, particularly with regards to enrollment, is constantly changing or is not publicly available. If you have specific questions about a school, please contact that facility directly.__"""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "schools"

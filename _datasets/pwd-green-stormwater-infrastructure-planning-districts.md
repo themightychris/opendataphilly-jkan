@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Phil Pierdomenico"
 maintainer_email = "raymond.pierdomenico@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-District planning areas for Green City, Clean Waters stormwater management strategic planning. \r
-\r
-"""
+notes = "District planning areas for Green City, Clean Waters stormwater management strategic planning."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "pwd-green-stormwater-infrastructure-planning-districts"

@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Philadelphia Department of Public Health"
 maintainer_email = "epi@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Vital Statistics tables that contain aggregate metrics on the natality (births)  of Philadelphia residents. Included in these datasets are natality metrics by planning district or citywide. You can find [mortality (deaths) metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths), and [social determinants of health metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh) at the city and planning district levels of geography as well. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics) are provided at the city, planning district, and census tract levels of geography. Please refer to the metadata links below for variable definitions and [this technical notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/) to access detailed technical notes about the datasets.\r
-\r
-"""
+notes = "Vital Statistics tables that contain aggregate metrics on the natality (births)  of Philadelphia residents. Included in these datasets are natality metrics by planning district or citywide. You can find [mortality (deaths) metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-mortality-deaths), and [social determinants of health metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh) at the city and planning district levels of geography as well. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics) are provided at the city, planning district, and census tract levels of geography. Please refer to the metadata links below for variable definitions and [this technical notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/) to access detailed technical notes about the datasets."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-vital-statistics-natality-births"

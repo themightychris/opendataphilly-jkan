@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Parks & Recreation"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Polygon boundaries of Philadelphia Parks and Recreation (PPR) operational districts as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff. These boundaries were revised from boundaries that were in place in prior years.\r
-\r
-"""
+notes = "Polygon boundaries of Philadelphia Parks and Recreation (PPR) operational districts as established by PPR's GIS staff and reviewed, revised, and approved by PPR's executive staff. These boundaries were revised from boundaries that were in place in prior years."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "parks-recreation-districts"

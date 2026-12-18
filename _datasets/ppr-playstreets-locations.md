@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Chris Park"
 maintainer_email = "chris.park@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-The streets involved in the PPR Playstreets Program.  This program closes designated streets to traffic so that kids have a safe place to play when school is out. A key feature of the program are the nutritious meals and snacks provided to children. This is important during the summer months when school meals are not available. Two datasets are provided:  one based on the center point of platystreet blocks and one that represents the  road centerline segment (a line). \r
-\r
-"""
+notes = "The streets involved in the PPR Playstreets Program.  This program closes designated streets to traffic so that kids have a safe place to play when school is out. A key feature of the program are the nutritious meals and snacks provided to children. This is important during the summer months when school meals are not available. Two datasets are provided:  one based on the center point of platystreet blocks and one that represents the  road centerline segment (a line)."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "ppr-playstreets-locations"

@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-These layers illustrate 10 correctional facilities in the City, administered by the Philadelphia Prisons System.\r
-\r
-"""
+notes = "These layers illustrate 10 correctional facilities in the City, administered by the Philadelphia Prisons System."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "correctional-facilities-locations"

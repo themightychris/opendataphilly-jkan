@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-To identify boundaries for City Leaf Collection Services.\r
-\r
-"""
+notes = "To identify boundaries for City Leaf Collection Services."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "leaf-collection-areas"

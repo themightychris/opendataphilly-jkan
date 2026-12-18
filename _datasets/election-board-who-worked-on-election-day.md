@@ -6,10 +6,7 @@ license = "City of Philadelphia License"
 maintainer = "Seth Bluestein"
 maintainer_email = "seth.bluestein@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-This data reflects which Election Board Officials worked on Election Day and received payment for their services.\r
-\r
-"""
+notes = "This data reflects which Election Board Officials worked on Election Day and received payment for their services."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "election-board-who-worked-on-election-day"

@@ -6,10 +6,7 @@ license = "City of Philadelphia License"
 maintainer = "Dan Whaland"
 maintainer_email = "daniel.whaland@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Locations and basic information on public art that is part of the Percent for Art program. Updated as needed. \r
-\r
-"""
+notes = "Locations and basic information on public art that is part of the Percent for Art program. Updated as needed."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "percent-for-art-locations"

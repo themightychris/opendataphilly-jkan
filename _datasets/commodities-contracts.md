@@ -9,9 +9,7 @@ metadata_modified = "2026-12-17"
 notes = """
 Commodities contracts are bid and awarded by the Procurement Department, for supplies, equipment, non-professional services, and public works.  Each data set includes information regarding contracts that were renewed or received payment during the given quarter.\r
 \r
-When you click on a file below and it opens in a new tab, simple right click on the page, and choose 'save as.' When the save as dialog box appears, make sure the 'save as type' is Microsoft Excel Comma Separated Values File. You should then be able to open in excel.\r
-\r
-"""
+When you click on a file below and it opens in a new tab, simple right click on the page, and choose 'save as.' When the save as dialog box appears, make sure the 'save as type' is Microsoft Excel Comma Separated Values File. You should then be able to open in excel."""
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "commodities-contracts"

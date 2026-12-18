@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Philadelphia Department of Public Health"
 maintainer_email = "epi@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Vital Statistics tables that contain aggregate metrics on the mortality (deaths) of Philadelphia residents. Included in these datasets are mortality  metrics by planning district or citywide. You can find [natality (births) metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births), and [social determinants of health metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh) at the city and planning district levels of geography as well. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics) are provided at the city, planning district, and census tract levels of geography. Please refer to [this technical notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/) to access detailed technical notes and variable definitions.\r
-\r
-"""
+notes = "Vital Statistics tables that contain aggregate metrics on the mortality (deaths) of Philadelphia residents. Included in these datasets are mortality  metrics by planning district or citywide. You can find [natality (births) metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-natality-births), and [social determinants of health metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-social-determinants-of-health-sdoh) at the city and planning district levels of geography as well. [Population metrics](https://www.opendataphilly.org/datasets/philadelphia-vital-statistics-population-metrics) are provided at the city, planning district, and census tract levels of geography. Please refer to [this technical notes document](https://metadata.phila.gov/index.html#home/datasetdetails/61c23fb963d616001ef54695/) to access detailed technical notes and variable definitions."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "philadelphia-vital-statistics-mortality-deaths"

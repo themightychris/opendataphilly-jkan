@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Dominick Cassise"
 maintainer_email = "dominick.cassise@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-This data includes curb edges with cartways and curb edges without cartways to represent travelways within the City of Philadelphia and it aids in placement of street centerline.\r
-\r
-"""
+notes = "This data includes curb edges with cartways and curb edges without cartways to represent travelways within the City of Philadelphia and it aids in placement of street centerline."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "curbs"

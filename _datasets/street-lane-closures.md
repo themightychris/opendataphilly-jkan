@@ -6,10 +6,7 @@ maintainer = "Max Steinbrenner"
 maintainer_email = "max.steinbrenner@phila.gov"
 maintainer_phone = "(215) 686-5560"
 metadata_modified = "2026-12-13"
-notes = """
-Street lane closures for general public use. This is the master layer depicting the Lane Closures due to permitted road work. This layer shows the type and purpose of working being done, the effective dates of the permits issued, as well the status of the work.\r
-\r
-"""
+notes = "Street lane closures for general public use. This is the master layer depicting the Lane Closures due to permitted road work. This layer shows the type and purpose of working being done, the effective dates of the permits issued, as well the status of the work."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "street-lane-closures"

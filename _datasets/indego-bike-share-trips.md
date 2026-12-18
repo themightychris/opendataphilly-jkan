@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = ""
 maintainer_email = ""
 metadata_modified = "2026-12-13"
-notes = """
-Data relating to the Indego BikeShare program, including station locations and the number of available bikes. More information about the program is available at: https://www.rideindego.com/about/data/\r
-\r
-"""
+notes = "Data relating to the Indego BikeShare program, including station locations and the number of available bikes. More information about the program is available at: https://www.rideindego.com/about/data/"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "indego-bike-share-trips"

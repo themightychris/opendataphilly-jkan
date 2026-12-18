@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "publicsafetygis@phila.gov"
 maintainer_email = "publicsafetygis@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-There are currently 65 Police Service Areas (PSA) boundaries in Philadelphia with two to four per District. These boundaries replaced a much smaller boundary, Sectors in 2009. In several Districts, PSA's split Sector boundaries and therefore a historical comparison would not necessarily be accurate.\r
-\r
-"""
+notes = "There are currently 65 Police Service Areas (PSA) boundaries in Philadelphia with two to four per District. These boundaries replaced a much smaller boundary, Sectors in 2009. In several Districts, PSA's split Sector boundaries and therefore a historical comparison would not necessarily be accurate."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "police-service-areas"

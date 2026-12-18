@@ -6,10 +6,7 @@ license = "City of Philadelphia License"
 maintainer = "Nicholas Jann"
 maintainer_email = "nicholas.jann@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-Economic Opportunity Plans (EOP)\r
-\r
-"""
+notes = "Economic Opportunity Plans (EOP)"
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "economic-opportunity-plans"

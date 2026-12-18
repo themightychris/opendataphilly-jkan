@@ -5,10 +5,7 @@ license = "City of Philadelphia License"
 maintainer = "Larry Szarek"
 maintainer_email = "larry.szarek@phila.gov"
 metadata_modified = "2026-12-13"
-notes = """
-This layer shows point representation of all the dams in Philadelphia with latitude and longitude coordinates.\r
-\r
-"""
+notes = "This layer shows point representation of all the dams in Philadelphia with latitude and longitude coordinates."
 organization = "City of Philadelphia"
 schema = "philadelphia"
 slug = "dams"
