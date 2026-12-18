@@ -1,7 +1,9 @@
----
-name: Boundaries
-logo: "/img/categories/boundaries.svg"
-# spell-checker: disable
-logo_credit: Robert Cheetham
-featured: true
----
++++
+featured = true
+logo = "/img/categories/boundaries.svg"
+logo_credit = "Robert Cheetham"
+name = "Boundaries"
+slug = "boundaries"
++++
+
+

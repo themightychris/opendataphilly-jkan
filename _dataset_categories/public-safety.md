@@ -1,7 +1,9 @@
----
-name: Public Safety
-logo: "/img/categories/public-safety.svg"
-# spell-checker: disable
-logo_credit: Rohith M S from the Noun Project
-featured: true
----
++++
+featured = true
+logo = "/img/categories/public-safety.svg"
+logo_credit = "Rohith M S from the Noun Project"
+name = "Public Safety"
+slug = "public-safety"
++++
+
+

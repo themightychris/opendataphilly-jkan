@@ -1,7 +1,9 @@
----
-name: Transportation
-logo: "/img/categories/transportation.svg"
-# spell-checker: disable
-logo_credit: Dmitry Baranovskiy from the Noun Project
-featured: true
----
++++
+featured = true
+logo = "/img/categories/transportation.svg"
+logo_credit = "Dmitry Baranovskiy from the Noun Project"
+name = "Transportation"
+slug = "transportation"
++++
+
+

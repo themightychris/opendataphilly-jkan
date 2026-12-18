@@ -1,7 +1,9 @@
----
-name: Parks / Recreation
-logo: "/img/categories/parks-recreation.svg"
-# spell-checker: disable
-logo_credit: Pipe Rosas Licht from the Noun Project
-featured: true
----
++++
+featured = true
+logo = "/img/categories/parks-recreation.svg"
+logo_credit = "Pipe Rosas Licht from the Noun Project"
+name = "Parks / Recreation"
+slug = "parks-recreation"
++++
+
+

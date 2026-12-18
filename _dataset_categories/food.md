@@ -1,6 +1,9 @@
----
-name: Food
-logo: "/img/categories/food.svg"
-logo_credit: Creative Stall from the Noun Project
-featured: true
----
++++
+featured = true
+logo = "/img/categories/food.svg"
+logo_credit = "Creative Stall from the Noun Project"
+name = "Food"
+slug = "food"
++++
+
+
