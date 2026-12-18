@@ -1,0 +1,33 @@
+# The categories datasets name in `category`, one record each. A category's
+# description, when it has one, is the markdown body.
+[gitsheet]
+root = "_dataset_categories"
+path = "${{ slug }}"
+
+[gitsheet.format]
+type = "markdown"
+body = "description"
+
+[gitsheet.schema]
+type = "object"
+required = ["slug", "name"]
+
+[gitsheet.schema.properties.slug]
+type = "string"
+pattern = "^[a-z0-9]+([-_][a-z0-9]+)*$"
+
+[gitsheet.schema.properties.name]
+type = "string"
+minLength = 1
+
+[gitsheet.schema.properties.description]
+type = "string"
+
+[gitsheet.schema.properties.logo]
+type = "string"
+
+[gitsheet.schema.properties.logo_credit]
+type = "string"
+
+[gitsheet.schema.properties.featured]
+type = "boolean"

@@ -1,0 +1,38 @@
+# The publishers datasets name in `organization`, one record each.
+[gitsheet]
+root = "_organizations"
+path = "${{ slug }}"
+
+[gitsheet.format]
+type = "markdown"
+body = "body"
+
+[gitsheet.schema]
+type = "object"
+required = ["slug", "title"]
+
+[gitsheet.schema.properties.slug]
+type = "string"
+pattern = "^[a-z0-9æ]+([-_][a-z0-9æ]+)*$"
+
+[gitsheet.schema.properties.title]
+type = "string"
+minLength = 1
+
+[gitsheet.schema.properties.description]
+type = "string"
+
+[gitsheet.schema.properties.logo]
+type = "string"
+
+[gitsheet.schema.properties.website]
+type = "string"
+
+[gitsheet.schema.properties.schema]
+type = "string"
+
+[gitsheet.schema.properties.tags]
+type = "array"
+
+[gitsheet.schema.properties.tags.items]
+type = "string"

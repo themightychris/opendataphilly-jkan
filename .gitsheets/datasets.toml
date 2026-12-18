@@ -1,0 +1,13 @@
+# The dataset catalog as a gitsheets sheet. See docs/datasets.md.
+[gitsheet]
+root = "_datasets"
+path = "${{ slug }}"
+
+[gitsheet.format]
+type = "markdown"
+body = "body"
+
+# The record's shape. scripts/python/sync_dataset_schema.py keeps its
+# license and area lists in step with the site.
+[gitsheet.schema]
+"$ref" = "../_data/schemas/dataset.schema.json"
