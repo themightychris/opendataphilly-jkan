@@ -21,4 +21,4 @@ name = "SEPTA Real Time Locator"
 url = "https://skookul.com/transportation/"
 +++
 
-The SEPTA Real Time Locator on Skookul Philadelphia provides real time access to data on the current location of SEPTA buses, trains, and trolleys. Data can be accessed via mobile, desktop, and laptop devices. Users can bookmark specific data requests such as a bus route (https://skookul.com/transportation/#bus-9) or train route (https://skookul.com/transportation/#train-airport).   
+The SEPTA Real Time Locator on Skookul Philadelphia provides real time access to data on the current location of SEPTA buses, trains, and trolleys. Data can be accessed via mobile, desktop, and laptop devices. Users can bookmark specific data requests such as a bus route (https://skookul.com/transportation/#bus-9) or train route (https://skookul.com/transportation/#train-airport).

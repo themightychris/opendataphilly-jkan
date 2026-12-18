@@ -35,4 +35,4 @@ name = "PA State Senate Districts 2024 Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=PaSenatorial2026_07.xml"
 +++
 
-Data includes polygon boundaries of Pennsylvania Senate Legislative Districts, along with name and party affiliation of each district's legislator.  
+Data includes polygon boundaries of Pennsylvania Senate Legislative Districts, along with name and party affiliation of each district's legislator.

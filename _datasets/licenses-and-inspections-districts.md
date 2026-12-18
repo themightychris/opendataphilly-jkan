@@ -73,5 +73,4 @@ name = "L&I Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55676856609f65a12174370b/representationdetails/5567692969e261cf61e0d589/"
 +++
 
-District Boundaries for the Department of Licenses & Inspections are pre 2014.
-Districts Broad refers to the five districts which contain their own district offices and are a method the department uses to assign and analyze work.
+District Boundaries for the Department of Licenses & Inspections are pre 2014. Districts Broad refers to the five districts which contain their own district offices and are a method the department uses to assign and analyze work.

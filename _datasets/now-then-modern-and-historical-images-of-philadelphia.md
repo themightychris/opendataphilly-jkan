@@ -20,4 +20,4 @@ name = "Now & Then: Modern and Historical Images of Philadelphia"
 url = "https://skookul.com/now-and-then/"
 +++
 
-Now & Then provides access to historic and contemporary photographs of Philadelphia. When accessed via a location-aware web browser, the app loads photographs taken near the user's location. Historic photographs are from the PhillyHistory.org database. Contemporary photographs are from Panaramio.com. 
+Now & Then provides access to historic and contemporary photographs of Philadelphia. When accessed via a location-aware web browser, the app loads photographs taken near the user's location. Historic photographs are from the PhillyHistory.org database. Contemporary photographs are from Panaramio.com.

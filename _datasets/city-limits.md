@@ -45,4 +45,4 @@ name = "City Limits (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543868820583086178c4f89/representationdetails/55438ada9b989a05172d0d92/"
 +++
 
-To provide a base for very generalized maps or used as an outline in conjunction with other data layers.  Establishes City Limits for City's Standard Boundary Format. This layer was updated on July 22, 2012.
+To provide a base for very generalized maps or used as an outline in conjunction with other data layers. Establishes City Limits for City's Standard Boundary Format. This layer was updated on July 22, 2012.

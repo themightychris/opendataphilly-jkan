@@ -36,4 +36,4 @@ name = "Railroad Lines (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/d43c3672eef54e0fa6fbc388ebb2a6ed_0/about"
 +++
 
-This data represents the railroad centerlines for Chester County.  The railroad centerlines data layer was originally based on aerial photographs taken April 7, 1993.  Updates to the layer have been made based on additional research and aerial photograph taken in spring 2000.
+This data represents the railroad centerlines for Chester County. The railroad centerlines data layer was originally based on aerial photographs taken April 7, 1993. Updates to the layer have been made based on additional research and aerial photograph taken in spring 2000.

@@ -293,6 +293,6 @@ url = "https://metadata.phila.gov/#home/datasetdetails/5543868920583086178c4f8e/
 
 Crime incidents from the Philadelphia Police Department. Part I crimes include violent offenses such as aggravated assault, rape, arson, among others. Part II crimes include simple assault, prostitution, gambling, fraud, and other non-violent offenses.
 
-**Please note that this is a very large dataset. To see all incidents, download all datasets for all years.** 
+**Please note that this is a very large dataset. To see all incidents, download all datasets for all years.**
 
 **If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**

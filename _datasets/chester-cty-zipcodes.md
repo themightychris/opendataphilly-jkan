@@ -36,4 +36,4 @@ name = "Zip Codes (Metadata)"
 url = "https://chester-county-s-gis-hub-chesco.hub.arcgis.com/datasets/98861f4883634b28a2dbe95e41f6deaf_0/about"
 +++
 
-Zip codes for Chester County and surrounding area.  Clipped from ESRI USA Zip Code Areas.  Zip code boundaries are from2020.
+Zip codes for Chester County and surrounding area. Clipped from ESRI USA Zip Code Areas. Zip code boundaries are from2020.

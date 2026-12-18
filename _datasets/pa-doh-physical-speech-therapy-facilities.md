@@ -35,4 +35,4 @@ name = "PA Physical Speech Therapy Facilities Metadata"
 url = "https://www.pasda.psu.edu/uci/FullMetadataDisplay.aspx?file=DOH_PhysicalSpeechTherapyFacilities202512.xml"
 +++
 
-The PA Physical Speech Therapy Facilities dataset includes facilities where the assessment and treatment for communication problems and speech disorders are performed. When possible, efforts were made to confirm the rooftop location of each physical speech therapists. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99"). 
+The PA Physical Speech Therapy Facilities dataset includes facilities where the assessment and treatment for communication problems and speech disorders are performed. When possible, efforts were made to confirm the rooftop location of each physical speech therapists. The accuracy of geocoding is available in Geocoding Certainty attribute field (Geocoding Certainty: Rooftop="00", Street="01", Zip Centroid="04", Not geocoded="99").

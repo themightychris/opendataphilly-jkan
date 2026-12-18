@@ -43,4 +43,4 @@ name = "Choice Neighborhoods (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/55808d24dfcdf42045114d25/representationdetails/55808dbff83b8f5a79560eea/"
 +++
 
-The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD).  It supports locally driven strategies to address struggling neighborhoods with distressed public or HUD-assisted housing through a comprehensive approach to neighborhood transformation. 
+The Choice Neighborhoods program is administered by the U.S. Department of Housing and Urban Development (HUD). It supports locally driven strategies to address struggling neighborhoods with distressed public or HUD-assisted housing through a comprehensive approach to neighborhood transformation.

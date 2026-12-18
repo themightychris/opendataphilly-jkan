@@ -25,4 +25,4 @@ name = "Zillow API Documentation"
 url = "https://www.zillowgroup.com/developers/"
 +++
 
-Searchable online database of homes for sale, rent, and not currently on the market, with value estimator, market report, and real-estate trend tool. Users search by location (neighborhood, city, zip code, address) and parameters, such as property specifications, pricing, and keyword. Registration allows for favorite listing saving, customized property e-mail alerts, and other privileges. Users can also access real-estate listing data through an API. 
+Searchable online database of homes for sale, rent, and not currently on the market, with value estimator, market report, and real-estate trend tool. Users search by location (neighborhood, city, zip code, address) and parameters, such as property specifications, pricing, and keyword. Registration allows for favorite listing saving, customized property e-mail alerts, and other privileges. Users can also access real-estate listing data through an API.

@@ -20,4 +20,4 @@ name = "Online Weather Data"
 url = "https://www.weather.gov/wrh/Climate?wfo=phi"
 +++
 
-The purpose of this dataset is to record weather to help people get quick access to climate data. Additionally, this dataset is useful for background information or looking at yearly differences. 
+The purpose of this dataset is to record weather to help people get quick access to climate data. Additionally, this dataset is useful for background information or looking at yearly differences.

@@ -226,6 +226,6 @@ url = "https://metadata.phila.gov/#home/datasetdetails/5543ca7a5c4ae4cd66d3ff86/
 
 Violations issued by the Department of Licenses and Inspections in reference to the Philadelphia Building Construction and Occupancy Code.
 
-**Please note that L&I Violations is a very large dataset. To see all violations, download all datasets for all years.** 
+**Please note that L&I Violations is a very large dataset. To see all violations, download all datasets for all years.**
 
 **If you are comfortable with APIs, you can also use the API links to access this data. You can learn more about how to use the API at Carto’s SQL API site and in the Carto guide in the section on making calls to the API.**

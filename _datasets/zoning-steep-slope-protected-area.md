@@ -43,4 +43,4 @@ name = "Zoning Steep Slope Protection Area (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/557f30c6dcec614c29ce8b6f/representationdetails/557f30e3c579ea311699bb4c/"
 +++
 
-Boundaries of the City's Steep Slope Overlay district enacted under Section 14-704(2) of the Zoning Code of December 2011 and made effective August 22, 2012. See code for further details. 
+Boundaries of the City's Steep Slope Overlay district enacted under Section 14-704(2) of the Zoning Code of December 2011 and made effective August 22, 2012. See code for further details.

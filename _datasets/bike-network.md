@@ -50,4 +50,4 @@ name = "Bike Network (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543867620583086178c4f44/representationdetails/55438ac89b989a05172d0d77/"
 +++
 
-Line data includes the network of both streets with bike lanes and streets considered bicycle-friendly. Also known as the bicycle network. 
+Line data includes the network of both streets with bike lanes and streets considered bicycle-friendly. Also known as the bicycle network.

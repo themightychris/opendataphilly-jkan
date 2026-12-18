@@ -105,5 +105,4 @@ name = "SPR - All Available Years"
 url = "https://cdn.philasd.org/offices/performance/Open_Data/School_Performance/School_Progress_Report/SPR_Data_All_Years.zip"
 +++
 
-School Progress Report on Education and Equity (SPREE). Example metrics include: Student Attendance, Graduation Rates, and PSSA/Keystone results. Use the link in the sidebar to view more information about the SPREE.
-SPR files (discontinued) structured as one row per school-report from the School Progress Report. Example Metrics include: PSSA Math Prof/Adv, Retention, Out of School Suspension, Graduate, Attendance.
+School Progress Report on Education and Equity (SPREE). Example metrics include: Student Attendance, Graduation Rates, and PSSA/Keystone results. Use the link in the sidebar to view more information about the SPREE. SPR files (discontinued) structured as one row per school-report from the School Progress Report. Example Metrics include: PSSA Math Prof/Adv, Retention, Out of School Suspension, Graduate, Attendance.

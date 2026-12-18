@@ -6,7 +6,6 @@ path = "${{ slug }}"
 [gitsheet.format]
 type = "markdown"
 body = "description"
-normalize = false # for this move only: keep each body byte for byte
 
 [gitsheet.schema]
 type = "object"

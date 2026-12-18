@@ -9,4 +9,4 @@ website = "https://www.walkscore.com/"
 
 Walk Score's mission is to promote walkable neighborhoods. Walkable neighborhoods are one of the simplest and best solutions for the environment, our health, and our economy. https://www.walkscore.com/
 
-  https://www.redfin.com/how-walk-score-works
+https://www.redfin.com/how-walk-score-works

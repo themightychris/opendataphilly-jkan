@@ -23,5 +23,4 @@ name = "SEPTA Bus Detours API"
 url = "https://www3.septa.org/api/BusDetours/index.php"
 +++
 
-Provides access to current SEPTA bus detours via an API. All detours for all routes can be accessed at https://www3.septa.org/api/BusDetours/.<br>
-To specify detours for a specific route, add the parameter: route number to the URL. <br> Example: https://www3.septa.org/api/BusDetours/23 
+Provides access to current SEPTA bus detours via an API. All detours for all routes can be accessed at https://www3.septa.org/api/BusDetours/.<br> To specify detours for a specific route, add the parameter: route number to the URL. <br> Example: https://www3.septa.org/api/BusDetours/23

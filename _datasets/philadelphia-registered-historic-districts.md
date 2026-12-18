@@ -44,6 +44,6 @@ name = "Philadelphia Registered Historic Districts (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5953c707a00b875468083217/"
 +++
 
-Historic districts listed on the Philadelphia Register. Data was updated by the Philadelphia City Planning Commission in August 2017.  The public can confirm a property’s historic status by contacting the Historical Commission at 215-686-7660.
+Historic districts listed on the Philadelphia Register. Data was updated by the Philadelphia City Planning Commission in August 2017. The public can confirm a property’s historic status by contacting the Historical Commission at 215-686-7660.
 
 You can also download a dataset of the [Historic sites](https://www.opendataphilly.org/datasets/philadelphia-registered-historic-properties).

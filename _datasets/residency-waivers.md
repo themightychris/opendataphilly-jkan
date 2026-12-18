@@ -33,6 +33,4 @@ url = "https://metadata.phila.gov/#home/datasetdetails/63065d27c87ca20022c50942/
 
 The table below shows which job positions have received a waiver from the following residency requirements.
 
-To get a job with the City, you must fulfill certain residency requirements:
--Exempt positions: You must move to Philadelphia within six months after your appointment date.
--Civil service positions: you must live in Philadelphia for one year before your appointment date.
+To get a job with the City, you must fulfill certain residency requirements: -Exempt positions: You must move to Philadelphia within six months after your appointment date. -Civil service positions: you must live in Philadelphia for one year before your appointment date.

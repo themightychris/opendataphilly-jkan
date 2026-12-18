@@ -35,4 +35,4 @@ name = "RSS feed of GTFS data releases"
 url = "https://github.com/septadev/GTFS/releases.atom"
 +++
 
-SEPTA schedule and location information in GTFS format.  Additional information can be found on GitHub (https://github.com/septadev/GTFS/) or Google group (https://groups.google.com/forum/#!forum/septadev)
+SEPTA schedule and location information in GTFS format. Additional information can be found on GitHub (https://github.com/septadev/GTFS/) or Google group (https://groups.google.com/forum/#!forum/septadev)

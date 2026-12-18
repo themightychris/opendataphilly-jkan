@@ -23,4 +23,4 @@ name = "African American Historic Sites database"
 url = "https://preservationalliance.com/wp-content/uploads/2023/01/African-American-Historic-Sites.pdf"
 +++
 
-An inventory compiled by the Preservation Alliance for Greater Philadelphia containing all the known African American historic sites in Philadelphia. Data fields for each site include Site Name, Address, Neighborhood, Significance, Site Type, Date Built, and Architect.   This inventory of 400+ structures includes churches, schools, businesses, homes, clubs, benevolent associations, and more.
+An inventory compiled by the Preservation Alliance for Greater Philadelphia containing all the known African American historic sites in Philadelphia. Data fields for each site include Site Name, Address, Neighborhood, Significance, Site Type, Date Built, and Architect. This inventory of 400+ structures includes churches, schools, businesses, homes, clubs, benevolent associations, and more.

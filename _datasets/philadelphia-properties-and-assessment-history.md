@@ -85,8 +85,8 @@ name = "Property Assessment History (Metadata)"
 url = "https://metadata.phila.gov/#home/datasetdetails/5543865f20583086178c4ee5/representationdetails/55d62f07ee9c74144746ccfd/"
 +++
 
-***Some of the information in the open data files below may not yet reflect the data used to calculate the most recent tax year’s property value. If you see missing or incorrect info about your property, [use this form](https://phila.formstack.com/forms/property_feedback_form) to contact OPA to report the issue.***
+_**Some of the information in the open data files below may not yet reflect the data used to calculate the most recent tax year’s property value. If you see missing or incorrect info about your property, [use this form](https://phila.formstack.com/forms/property_feedback_form) to contact OPA to report the issue.**_
 
-Property characteristic and assessment history from the Office of Property Assessment for all properties in Philadelphia. See more information on [how OPA assesses property and their reports](https://www.phila.gov/departments/office-of-property-assessment/resources/) on the quality of assessments. 
+Property characteristic and assessment history from the Office of Property Assessment for all properties in Philadelphia. See more information on [how OPA assesses property and their reports](https://www.phila.gov/departments/office-of-property-assessment/resources/) on the quality of assessments.
 
-***This data updates nightly. Please ignore the 'created by' date below - the date of August 2015 shows when this webpage, not the data, was created.*** 
+_**This data updates nightly. Please ignore the 'created by' date below - the date of August 2015 shows when this webpage, not the data, was created.**_
