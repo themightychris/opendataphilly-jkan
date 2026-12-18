@@ -91,14 +91,17 @@ The `datasets` job in `.github/workflows/ci.yml` runs on every pull request:
 ## Previewing locally
 
 Nothing changes: `bundle install`, then `bundle exec jekyll serve`. The
-plugin in `_plugins/toml_front_matter.rb` lets Jekyll read the TOML block,
-and gives it the text below the block as `notes`.
+[jekyll-gitsheets](https://github.com/JarvusInnovations/jekyll-gitsheets)
+plugin, in the Gemfile, lets Jekyll read the TOML block and gives it the
+text below the block as `notes`. It is set up in `_config.yml` under
+`gitsheets:`.
 
 ## Trade-offs
 
-This adds a second front matter format to a Jekyll site, a 119-line Ruby
-plugin (66 lines of code) that patches how Jekyll reads files (Jekyll has no official hook for
-this, so a future Jekyll release could break it), and a Node dev dependency
+This adds a second front matter format to a Jekyll site, a plugin gem
+(jekyll-gitsheets, pinned to a commit until it has a release) that patches
+how Jekyll reads files (Jekyll has no official hook for this, so a future
+Jekyll release could break it), and a Node dev dependency
 for the checks. Contributors who know YAML have to learn a little TOML, and
 the GitHub web editor does not check TOML as you type. Decap CMS
 (`editor/`) is still set up for YAML and would need changes before it is

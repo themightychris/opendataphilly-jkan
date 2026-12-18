@@ -155,6 +155,13 @@ twittercard:
 opengraph:
   enabled: true
 
+# jekyll-gitsheets (Gemfile, jekyll_plugins group) reads _datasets/ as the
+# gitsheets sheet declared in .gitsheets/datasets.toml.
+# CI checks records with the gitsheets CLI; `validate: true` here would also
+# check them at build time.
+gitsheets:
+  content: false # a dataset's markdown body is page.notes; layouts render it from there
+
 # Plugins
 plugins:
   - "jekyll-github-metadata"
