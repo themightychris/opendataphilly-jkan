@@ -162,4 +162,4 @@ For complete variable lists and definitions, see the Census Variable Search Tool
 
 Since May 2026, the Census Data API requires a free API key on every data request; requests without an API key will redirect to a "missing key" page. Request a key at https://api.census.gov/data/key_signup.html, then replace YOUR_KEY at the end of each example URL below with your key. Variable lists and documentation pages do not need a key.
 
-For quick, keyless access, Census Reporter (https://censusreporter.org/), a third-party project, offers a free API serving the same ACS tables as JSON. Query by table ID (e.g. B03002) and geography ID, where 05000US42101 is Philadelphia County and 140|05000US42101 is every census tract in it. See the Census Reporter example below.
+For quick, keyless access, Census Reporter (https://censusreporter.org/), a third-party project, offers a free API serving the same ACS tables as JSON. Query by table ID (e.g. B03002) and geography ID, where 05000US42101 is Philadelphia County and 140\|05000US42101 is every census tract in it. See the Census Reporter example below.
