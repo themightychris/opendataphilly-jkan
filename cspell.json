@@ -36,6 +36,18 @@
         "venv",
         "Wisniewski",
         "wordprocessingml",
-        "XSLX"
+        "XSLX",
+        // category logo credits, once kept out of the check by YAML comments that TOML records do not carry
+        "Baranovskiy",
+        "Fecteau",
+        "Licht",
+        "Nouth",
+        "Patutin",
+        "Rohith",
+        "Rosas"
+    ],
+    // ignorePaths - generated from the site's own lists of names
+    "ignorePaths": [
+        "_data/schemas/dataset.schema.json"
     ]
 }

@@ -30,3 +30,44 @@ jobs:
           npm ci
           npm run build
           git diff --exit-code
+
+  gitsheets:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: "npm"
+      - run: npm ci
+
+      # Every record of each sheet against its schema, and every reference
+      # (a dataset's organization and categories) against the records it
+      # names. Fails with one line per problem: "<record>: <field>: <message>".
+      - name: Check datasets, organizations and categories
+        run: |
+          npx gitsheets check datasets
+          npx gitsheets check organizations
+          npx gitsheets check categories
+
+      # Rewrites any record not in canonical form on a throwaway branch and
+      # lists those files as warnings. Warnings do not fail the check, so an
+      # edit made in the GitHub web UI is never blocked by spacing or key order.
+      - name: Check record files are in canonical form
+        run: |
+          git switch --quiet --create ci-normalize
+          before=$(git rev-parse HEAD)
+          for sheet in datasets organizations categories; do
+            npx gitsheets normalize "$sheet" --author-name CI --author-email ci@example.invalid --message "CI normalize $sheet" > /dev/null
+          done
+          for file in $(git diff --name-only "$before" HEAD); do
+            echo "::warning file=$file::Not in canonical form. Fix with: npx gitsheets check <sheet> $file --fix"
+          done
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.11.2"
+      - name: Check the schema's license and area lists match the site
+        run: uv run scripts/python/sync_dataset_schema.py --check
