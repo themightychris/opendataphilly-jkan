@@ -128,6 +128,7 @@
               "KML",
               "KMZ",
               "LAS",
+              "Parquet",
               "PDF",
               "PNG",
               "RSS",
